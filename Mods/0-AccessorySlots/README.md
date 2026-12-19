@@ -13,7 +13,10 @@ Worn accessories work like armor:
   On Death**, **Degrade Items On Death**: if armor drops, so do they; if armor stays on you, so do they;
 - other players see what you wear (it is synced like armor), and the server counts it too (loot stage, for example);
 - an item can show on your character while worn - a ring on your finger, a pendant on your chest - if the mod that
-  adds it gives it a model (see "A model on the character").
+  adds it gives it a model (see "A model on the character"), and you can hide any of those models, or all of them,
+  while still wearing the item (see "Show or hide");
+- an item can switch on and off with **F**, the flashlight key, like a helmet light - a waist lamp, say - if the mod
+  that adds it makes it switchable (see "Switch it with F").
 
 **This is a framework.** On its own it adds no items. Install it for a mod that uses it.
 
@@ -26,7 +29,7 @@ Server **and** every client. DLL mod, so the game must be launched with **EAC of
 cannot join a server that has it (the game refuses the connection with an unknown-package message). A player
 with it can still join servers that do not have it; the tab just stays hidden there.
 
-Game V3.0.0 - V3.3.0.
+Game V3.2.0 - V3.5.0 (3.5 tested on experimental b10).
 
 What you wear is saved inside your own player save. If you uninstall the mod, saves still load and only the
 worn accessories are lost - take them off first to keep them. If you uninstall a mod that ADDED a slot, what
@@ -35,8 +38,24 @@ was in that slot is kept, hidden, and comes back if you reinstall it.
 ## Using it
 
 Open the character screen and pick the tab with the armor-and-plus icon (next to Gear). Drag an accessory onto its
-slot, or shift-click it in your backpack while the character screen is open. Click a worn accessory for its
-details and to Modify it, like worn armor.
+slot, or shift-click it in your backpack while the character screen is open. Or, without opening the character
+screen, click an accessory in your backpack and press **Wear**, as you would for armor (0.10.2+): it goes into the
+first empty slot it fits, or swaps with what is worn there. Click a worn accessory for its details and to Modify it,
+like worn armor.
+
+### Show or hide
+
+(0.11.0+) A worn accessory that shows on your character has a small **eye** in the top right corner of its slot.
+Click it to hide that accessory's model; click it again to show it. The item stays worn and keeps its bonuses: only
+the look changes. Hide the necklace and keep the rings, for example.
+
+The eye at the top right of the tab, beside the first heading, hides **every** accessory model at once - handy when
+you switch to a custom avatar the accessories don't fit. Click it again and each accessory goes back to what its own
+eye says, so a "rings only" look comes back as it was.
+
+What you hide is saved with your character and other players see it the same way. An empty slot you hid keeps its
+crossed-out eye, so the next item you put there also starts hidden until you click it. A hidden lamp still lights,
+as a lamp under a coat does.
 
 ## For server admins
 
@@ -48,6 +67,20 @@ Change the slots from your own small mod's `Config/accessoryslots.xml`, e.g. fou
     <remove xpath="/accessoryslots/slot[@name='bracelet']"/>
 </configs>
 ```
+
+A slot can have up to 24 copies; once the tab has more than 6 rows of slots it scrolls. Give each copy its own
+`bone` too, or every copy past the list hangs its model on the last bone, on top of each other. A ring on every
+finger and thumb, for example (names as `acs model bones` lists them in game):
+
+```xml
+<configs>
+    <set xpath="/accessoryslots/slot[@name='ring']/@count">10</set>
+    <set xpath="/accessoryslots/slot[@name='ring']/@bone">LeftHandRing1,RightHandRing1,LeftHandIndex1,RightHandIndex1,LeftHandMiddle1,RightHandMiddle1,LeftHandPinky1,RightHandPinky1,LeftHandThumb1,RightHandThumb1</set>
+</configs>
+```
+
+An item's model offset is placed once, on the ring finger, and reused on every finger, so a ring may sit a little
+loose on a thinner finger or tight on the thumb.
 
 Lowering a count never deletes anything: what was in a slot that no longer exists stays in the player's save,
 does nothing, and comes back when the slot does. `keep_on_death="true"` exempts a slot from the death rules.
@@ -105,7 +138,7 @@ add their bonuses together. An item that gives its bonus by adding a buff on `on
 |---|---|
 | `name` | required; no `#` or `,`. Items claim the slot by this name. |
 | `aliases` | other names for the same slot, comma-separated: an item claiming one goes in this slot, and anything saved under one moves here. A name that some slot declares is never an alias. |
-| `count` | how many (keys `name#1` ... `name#count`), default 1, max 8 |
+| `count` | how many (keys `name#1` ... `name#count`), default 1, max 24. Past 6 rows of slots the tab scrolls. |
 | `group`, `order` | layout: Accessory Slots' own slots always come first, then slots mods add, grouped by `group` (sorted by name), then by `order` |
 | `icon` | ItemIconAtlas sprite for the empty slot |
 | `label` | localization key for the empty slot's tooltip |
@@ -167,13 +200,80 @@ Making the model:
   forward 5 cm).
 - A rigid model: it follows the bone but does not bend. Clothing that bends with the body is the game's own gear
   system, not this.
+- **Male and female bodies** are shaped differently - a necklace that lies on his shoulders floats above hers.
+  Put `{sex}` in the prefab name and make one of each:
+  `#@modfolder:Resources/myjewelry.unity3d?Pendant{sex}` shows `PendantMale` on a male character and
+  `PendantFemale` on a female one (0.7.0+; the game's own gear paths use the same word).
 - Colliders and rigidbodies in the prefab are removed - it is a picture, so bullets and walls ignore it.
 - On your own player it is hidden in first person (the third-person body stands still there, so the model would
   hang beside the camera). The character-screen preview does not show it.
 - A model that will not load, or a bone that does not exist, writes one warning to the log; the item still works.
 
+### Clothes that cover accessories
+
+Armor or a cosmetic can hide the models it covers, so a necklace does not poke through a shirt. List the slots on
+the piece that covers them (0.9.0+):
+
+```xml
+<item name="myShirtOutfit">
+    ...
+    <property name="HidesAccessories" value="necklace,bracelet"/>
+</item>
+```
+
+- **It only changes what is drawn.** The accessory stays worn, and its bonuses, saves and slot do not change.
+- **It counts while that piece is drawn:** the cosmetic if the game draws one in that armor slot (it needs real armor
+  under it), otherwise the armor itself. A piece hidden under a cosmetic hides nothing.
+- Every copy of a listed slot is hidden (`ring` = all the rings). Aliases work (`neck`, `wrist`, `finger`); a name no
+  slot has is ignored. Pieces add up. A slot another mod adds works too (`glider`), but list it only if your piece
+  really covers it.
+- An item that `Extends` yours inherits the list; to leave it out, add `HidesAccessories` to its `Extends` `param1`.
+- Your mod does not need Accessory Slots for this. Without it, or with a version before 0.9.0, the property does
+  nothing and the models stay visible. Each player's own game decides what that player sees.
+- `HideModel` (below) is separate: a model shows only when neither hides it. `acs model` says which one does.
+
+### Switch it with F
+
+A worn accessory can switch on and off with **F**, the flashlight key, exactly like a helmet light or a gun light
+(0.10.0+). There is no special property: like vanilla, an item is switchable when it has a `triggered_effect` on
+`onSelfItemActivate`, and a mod part on it can be too.
+
+```xml
+<item name="myWaistLamp">
+    <property name="AccessorySlot" value="belt"/>
+    <property name="AccessoryModel" value="#@modfolder:Resources/mygear.unity3d?WaistLamp"/>
+    <property name="LightValue" value=".4"/>   <!-- how much a lit lamp gives you away, like a helmet light -->
+    <effect_group tiered="false">
+        <triggered_effect trigger="onSelfItemActivate" action="PlaySound" silent_on_equip="true" target="self" sound="flashlight_toggle" play_in_head="false"/>
+        <triggered_effect trigger="onSelfItemDeactivate" action="PlaySound" silent_on_equip="true" target="self" sound="flashlight_toggle" play_in_head="false"/>
+    </effect_group>
+</item>
+```
+
+- **Tap F** switches the first thing on the list, **hold F** shows them all on the radial. Worn accessories come
+  after what you hold and your armor, so with a lit gun or helmet around, hold F and pick the accessory.
+- **Lights in the model follow the switch.** Every `Light` in the item's `AccessoryModel` prefab shines only while
+  the item is on - for you and for everyone who sees you. Ship the prefab with them enabled. In your own first person
+  the body's model is hidden, so copies of those lights hang on the camera instead, pointing where you look:
+  `AccessoryLightOffsetFPV` (metres from the camera, `x,y,z` = right, up, ahead; default `0,-0.55,0.15`, the belt)
+  moves them. A model whose item cannot be switched keeps its lights as the prefab has them.
+- **Parts that change with the switch** (0.10.1+): a GameObject in the prefab whose name ends in `_On` shows only
+  while the item is on, one ending in `_Off` only while it is off - a glowing lens and a dark one, a lit lantern glass
+  and a clear one. Ship both active; Accessory Slots switches them.
+- **Any effect works**, not just light: `AddBuff` / `RemoveBuff`, `ModifyCVar`, sounds - whatever you hang on
+  `onSelfItemActivate` / `onSelfItemDeactivate`. Vanilla's jump-jet mod is built the same way.
+- It behaves like armor's switches: the on/off state is saved with the item and synced to every player, an item put
+  on fires the event its state says, one taken off is switched off first, and a lit item counts in the light level
+  that stealth reads (`LightValue`, as for a helmet light).
+- **Armor-style XML works as it is** (0.10.3+): `<requirement name="IsEquipped"/>` is true for an item worn in an
+  accessory slot (and for a mod part on one), and `onSelfEquipChanged` fires when it goes on, as for armor. So a light
+  copied from the vanilla helmet light (`modArmorHelmetLight`: `AddPartFPV`/`AddPartTPV` on `onSelfEquipChanged`,
+  `SetPartActive` on the switch) works in an accessory slot. Give its part a name of its own - not `HeadLight` -
+  or F on the accessory switches the helmet's lamp instead.
+
 Every client needs your bundle, so a mod with models is installed on clients like any mod with assets. Mods that
-already hang things on the body with the game's own `AddPart` triggered effect on `onSelfEquipStart` keep working,
+already hang things on the body with the game's own `AddPart` triggered effect on `onSelfEquipStart` (or, since
+0.10.3, `onSelfEquipChanged`) keep working,
 and since 0.6.0 those parts come back after switching between first and third person too.
 
 **From code** - reference `AccessorySlots.dll` (your mod's folder must sort after `0-AccessorySlots`):
@@ -210,7 +310,7 @@ model on the character (see above).
 
 ## Compatibility
 
-Languages: English and Russian. The tab, its headings, the jewelry slot names and its messages follow the
+Languages: English, German and Russian. The tab, its headings, the jewelry slot names and its messages follow the
 game's language; the name of an item, or of a slot another mod adds, comes from that mod's own
 `Localization.csv`.
 
@@ -218,6 +318,10 @@ The tab is added with two XML appends. The only vanilla values it changes are th
 tab icons and the movement toggle, moved 20 px right so every icon on the header is evenly spaced, and only
 while they are still where vanilla puts them. A UI overhaul that replaces the whole character window can still
 hide the tab; slots, bonuses and saves keep working regardless.
+
+Other mods that add a character tab (Packwisely, for one) share the same row of icons. When the icons collide,
+sit too close to hover cleanly, or run under the Cosmetics button, Accessory Slots lays the row out again so every
+icon fits and stays clickable, shrinking them a little if it has to; a row that already works is left alone.
 
 The slot file is not added to the game's own list of config files: Accessory Slots reads it and sends it to
 clients itself, so it cannot clash with another mod that rewrites the game's config-sending code.

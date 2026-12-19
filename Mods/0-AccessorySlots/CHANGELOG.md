@@ -1,5 +1,114 @@
 # Changelog
 
+## 0.12.0 — 2026-12-14
+
+- **German.** With the game set to German, the Accessories tab, its headings, the necklace, bracelet and ring slot
+  names, the show/hide eyes and the slot messages are in German. Requested by a player. No other change.
+
+## 0.11.0 — 2026-12-05
+
+- **Game 3.5 (experimental) support.** 3.5 changed the game's error-logging call, which stopped every DLL mod built
+  for 3.4 from loading; this build works on both. Same download for V3.2.0 - V3.5.0.
+
+- **Show or hide each accessory on your character.** A worn accessory that has a model gets an eye in the corner of
+  its slot: click it to hide the model while the item stays worn (its bonuses still count), click again to show it.
+  An eye at the top of the tab hides every accessory model at once, for switching to a custom avatar, and puts back
+  each slot's own setting when clicked again - so "only the rings" survives the switch. Saved with your character
+  and synced, so other players see the same. Requested by a player.
+- Saves stay compatible both ways: the hidden slots ride after the items in the same save block, which earlier
+  versions skip (they load every item and simply show every model).
+
+## 0.10.3 — 2026-12-03
+
+- **A light written like the vanilla helmet light now works in an accessory slot.** Its XML checks
+  `<requirement name="IsEquipped"/>`, which only looked at armor, and hangs its lamp on `onSelfEquipChanged`, which
+  accessory slots never fired - so the lamp never appeared and F switched nothing, unless a helmet light was worn
+  too (then F switched the helmet's lamp). An item worn in an accessory slot, or a mod part on one, now counts as
+  equipped, and `onSelfEquipChanged` fires when it goes on, when its mod parts change and when the body is rebuilt
+  (first/third person), as for armor. Reported by a player.
+
+## 0.10.2 — 2026-12-03
+
+- **Wear an accessory straight from your backpack.** Click it and press **Wear**, as you would for armor: no need to
+  open the character screen first. It goes into the first empty slot it fits, or swaps with what is worn there (the
+  swapped-out accessory comes back to the backpack). Before, an accessory had no Wear button, and shift-click with
+  only the backpack open sent it to the toolbelt.
+
+## 0.10.1 — 2026-12-03
+
+- **A switchable accessory's model can look different on and off.** Parts named `..._On` show only while it is
+  switched on, parts named `..._Off` only while it is off: a lens that glows when lit, a lantern glass that is clear
+  when not. Modders: see "Switch it with F" in the README.
+
+## 0.10.0 — 2026-12-02
+
+- **Accessories can switch on and off with F**, the flashlight key, like a helmet light: a waist lamp, say. An item
+  is switchable the same way vanilla's are (a `triggered_effect` on `onSelfItemActivate`); tap F for the first thing
+  on the list, hold F to pick from the radial. The on/off state saves and syncs to other players, a lit item counts
+  in the light level stealth reads, and one taken off is switched off first.
+- **Lights in a switchable accessory's model follow the switch**, for you and for everyone who sees you. In your
+  own first person, copies of them shine from the camera instead (`AccessoryLightOffsetFPV` places them).
+  Modders: see "Switch it with F" in the README.
+
+## 0.9.1 — 2026-12-02
+
+- **Works beside Packwisely 3.3.3 and newer again.** Packwisely now spaces the character screen's tab icons
+  itself, and with both mods installed its spacing pushed the movement-mode button (Stats 2 tab) under the
+  Cosmetics button, where a click opened Cosmetics instead. Accessory Slots now also steps in when icons sit too
+  close to hover cleanly or run under the Cosmetics button, and lays the row out so every icon and the movement
+  button can be clicked. A row that already works, including one another UI mod arranged, is still left alone.
+
+## 0.9.0 — 2026-12-01
+
+- **Clothes can hide the jewelry they cover.** A necklace under a buttoned shirt, or a bracelet under a cuff, used to
+  poke through the cloth. An outfit can now say which slots it covers, and the models in those slots are not drawn
+  while that piece shows on the character - on you and on every player you see. They come back when it comes off.
+- Only the picture changes: a hidden accessory stays in its slot and its bonuses keep working.
+- What counts is the piece you see in each armor slot: the cosmetic when one is drawn, otherwise the armor itself.
+- Nothing is hidden unless an item asks for it. For modders: `HidesAccessories` on the armor or cosmetic (README
+  "Clothes that cover accessories"). `HideModel` works as before; a model shows only when neither hides it.
+
+## 0.8.1 — 2026-11-09
+
+- **Shift-click from the toolbelt sends an accessory to its slot again on game 3.3 and 3.4.** With the character
+  screen open, shift-clicking a ring or other accessory in the toolbelt moved it into the backpack instead of
+  wearing it (the backpack worked). Game 3.3 renumbered the inventory locations and the toolbelt check still used
+  3.2's numbers; it now looks them up by name, so it is right on 3.2, 3.3 and 3.4 alike.
+
+## 0.8.0 — 2026-11-07
+
+- **Up to 24 of one slot** (was 8) - asked for by a player who wanted more rings: a ring on every finger and thumb
+  is already 10. Set it the usual way, `<set xpath="/accessoryslots/slot[@name='ring']/@count">10</set>`, and give
+  each copy a `bone` so the models don't pile up on one finger (README has the ten-finger line).
+- **The Accessories tab scrolls.** Past 6 rows of slots it used to cut the rest off; now a scrollbar shows, the same
+  one the 3.3+ backpack uses, and the mouse wheel scrolls it. With 6 rows or fewer nothing changes - no bar. It has
+  room for 72 of Accessory Slots' own slots and 96 from other mods. On 3.2 the bar, when it shows, covers the
+  right edge of the last column: 3.2's character window is 13 pixels narrower.
+
+## 0.7.0 — 2026-11-05
+
+- **A model can be shaped for a male or a female character.** Put `{sex}` in an item's `AccessoryModel` prefab name -
+  `...unity3d?Pendant{sex}` - and the slot shows `PendantMale` on a male character and `PendantFemale` on a female one,
+  the same word the game's own gear uses. The two bodies share a skeleton but not a shape: a necklace laid on his
+  shoulders floats a few centimetres above hers. Items without `{sex}` work as before.
+
+## 0.6.2 — 2026-11-04
+
+- **No empty wear bar left under an item that has none.** Swapping an item with quality (one with a wear bar) for
+  one without it in the same slot - a quality ring for a plain ring, say - left a dark empty bar along the bottom of
+  the slot. The game's own redraw hides the bar but not the dark strip under it; armor always has a bar, so the game
+  never hits that case, a jewelry slot does. The slot now hides the strip too.
+- **Game V3.2.0 - V3.4.0.** Versions 3.0 and 3.1 are dropped from the claim: Steam no longer offers them, for the game
+  or the dedicated server, so they can't be installed or tested. Keep 0.6.1 if you are still on one of them.
+
+## 0.6.1 — 2026-10-29
+
+- **No more Harmony warnings in the log.** Every start printed a column of `[MODS][Harmony] AccessTools.DeclaredProperty`
+  / `DeclaredField: Could not find ... ItemValue ... Modifications` (and `CosmeticMods`) lines - six on game 3.3 and
+  3.4, more on 3.0-3.2 - and game 3.3+ printed one more when accessories dropped at death. They were harmless: the
+  mod asks for each item field under its old and its new (3.3) name and uses whichever the game has, and Harmony
+  logged every name that was not there. The mod now asks without Harmony, so nothing is printed. Nothing else changes.
+
 ## 0.6.0 — 2026-10-26
 
 - **Models on the character.** An item can now show on the player while it is worn - a ring on a finger, a

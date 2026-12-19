@@ -23,7 +23,7 @@
 		name           required; letters/digits, no '#' or ','. Items claim it by this name.
 		aliases        other names for this slot, comma-separated. An item claiming an alias goes in this slot,
 		               and anything saved under one moves here. A name some <slot> declares is never an alias.
-		count          how many of this slot (keys name#1..name#count). Default 1, max 8.
+		count          how many of this slot (keys name#1..name#count). Default 1, max 24 (the tab scrolls).
 		group, order   layout. The slots in this file come first; then slots other mods add; then slots no file
 		               declares. Within each: by group (name order), then order. Defaults "other", 1000.
 		icon           ItemIconAtlas sprite drawn in the empty slot.

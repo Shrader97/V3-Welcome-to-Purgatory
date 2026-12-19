@@ -35,10 +35,38 @@ has probably already done it:
 | Gate a patch on another modlet being installed | `SphereII Peace of Mind/Config/blocks.xml`, or any `Config/XUi_InGame/windows.xml` contributing a help section |
 | Read and display a value off a skill row | `0-SCore/Features/LearnByDoing/Harmony/`, consumed by `SphereII Learn By Doing/Config/XUi_InGame/templates.xml` |
 | Turn SCore features on without writing anything new | `SphereII A Round World/Config/blocks.xml` |
+| Write a rescue quest: spawn a captive in a POI, free it, escort it out | `0-SCore/Features/QuestRescue/Tutorial.md` (three complete examples), and the commented sample quest `score_tier1_rescue` in `0-SCore/Config/quests.xml` |
+| Rebuild a quest's POI from a variant prefab (e.g. a bandit version) | `0-SCore/Features/QuestPOIVariants/Tutorial.md` |
+| Turn a rescue POI into an outpost with a trader when the quest is turned in | `0-SCore/Features/POIOutposts/ReadMe.md` |
 
 Note the load-order rule that governs all of the above: modlets are applied in **alphabetical order
 of folder name**, and a modlet patching a file or node that does not exist yet is skipped in full,
 silently. A modlet that others extend has to sort ahead of them.
+
+### Example Quests (SphereII Quest Examples)
+
+The `SphereII Quest Examples` modlet holds the working test quests behind the quest tutorials.
+Install it next to 0-SCore and 0-XNPCCore, follow a tutorial, and copy what you need into your own
+modlet. Its own `README.md` lists every file.
+
+| Quest | Shows | Tutorial |
+| ----------- | ----------- | ----------- |
+| `test_poi_variant_bandit` | The rally point rebuilds `cabin_01` as `cabin_01_bandit`. | `Features/QuestPOIVariants/Tutorial.md` |
+| `test_rescue_captive` | A captive with its own entity class and dialog, who joins the player. | `Features/QuestRescue/Tutorial.md` (Example 1) |
+| `test_rescue_captive_marker` | The captive spawns at a marker block in `cabin_01_captive`. | `Features/QuestRescue/Tutorial.md` (Example 2) |
+| `test_rescue_npcpack` | The captive is a stock 0-XNPCCore civilian. | `Features/QuestRescue/Tutorial.md` (Example 3) |
+| `test_rescue_timed` | `test_rescue_captive` with a 5-minute `time_limit` on the escort. | `Features/QuestRescue/Tutorial.md` (Example 4) |
+| `test_rescue_outpost` | Turning the rescue in rebuilds the cabin as `cabin_01_outpost` with a trader in it. | `Features/POIOutposts/ReadMe.md` |
+
+- The vanilla test trader (`traderTest`) offers them in job slots 7 to 12, or give one from the
+  console, e.g. `givequest test_rescue_captive`.
+- Turn on **Enemy Spawning**; with it off, quests with `ClearSleepers` are refused at the rally point.
+- Every quest goes to the nearest `cabin_01`. On a small world with only one, turn on
+  `ReusePOILocations` (`AdvancedQuests` in `Config/blocks.xml`) so a quest can send you back to it.
+- The variant prefabs keep `cabin_01`'s `QuestTags` and `DifficultyTier`, and have `Tags` emptied so
+  random world generation doesn't place them.
+- Its patches that depend on 0-XNPCCore check that its classes exist first. Copied into a modlet
+  whose folder name sorts before `0-XNPCCore`, they're skipped silently.
 
 ### Change Logs
 Summary for 2.0 Update:
@@ -85,12 +113,966 @@ This release of 0-SCore introduces significant enhancements across several core 
 		  base they no longer stamp a phantom duplicate one cell above, so a
 		  cube declared "1,1,1" now genuinely occupies one cell.
 
+Version: 3.5.8.1508
+	Game Version: v3.5.0 (b16)
+
+	[ Game Version 3.5 ]
+		- Ported to 7 Days To Die V 3.5 (b10). The version is now 3.5.<day>.<time>,
+		  counted from 2026-12-02.
+		- Rebuilt against 3.5 stable (b16). SCore 3.5.5.x and earlier don't
+		  work on 3.5 b13 or later: b13 changed the game's Log.Error
+		  overloads, so older builds throw MissingMethodException at the
+		  main menu and when saving. Mods built against 3.5 b10-b12 need the
+		  same rebuild. Nothing in b13-b16 changed code that SCore patches,
+		  and SCore's XPath patches still match the updated items.xml and
+		  buffs.xml.
+		- Fixed: the OnBuffAdded event patch no longer bound. 3.5 added a
+		  trailing string parameter (_instigatorItemName) to EntityBuffs.AddBuff,
+		  so the patch's overload no longer existed. Harmony stops at the first
+		  patch it can't apply, so on 3.5 this would also have silently dropped
+		  the SCore patches that came after it. The patch now targets the new
+		  overload, which every AddBuff call still passes through.
+		- Checked, no change needed:
+			- SCore compiles against 3.5 with no errors.
+			- Every Harmony patch target resolves: 369 found, 0 broken. The 7
+			  that pick their target at runtime were checked by hand.
+			- The 6 transpiler targets (ItemValue constructor and ReadData,
+			  the trader buy and sell prices, the combine grid, multi-block
+			  child placement) are unchanged, so their IL patterns still
+			  apply.
+			- Every XPath patch in SCore's Config still matches the 3.5
+			  vanilla XML, and every Extends parent still exists.
+			- The other mod DLLs in this repo and NPC Core's DLL bind cleanly.
+		- Vanilla 3.5 changes that affect SCore content:
+			- Block damage from attacks: in 3.4, NPCs and bandits did no block
+			  damage when the server's player block damage setting was 0%.
+			  In 3.5 the player setting only applies to players. Zombies
+			  use the AI setting, and other entities, SCore NPCs included,
+			  are scaled by the AI setting. A server with player block
+			  damage 0% will now see NPCs damage blocks unless AI block
+			  damage is 0% too.
+			- Launchers: vanilla now tops up a launcher's projectile on
+			  every holding update. ItemActionLauncherSDX still works as
+			  before.
+			- 3.5 tags toolbelt changes for its analytics. Three SCore
+			  patches replace vanilla code without that tagging: remote
+			  crafting's ingredient removal, custom scrap items, and the
+			  missing-transform chunk check. This only affects TFP's
+			  telemetry; gameplay is unchanged.
+
+	[ SphereII Quest Examples ]
+		- Fixed: the modlet never loaded. Its ModInfo Name had spaces, which
+		  the game rejects, so it was skipped at startup. The Name is now
+		  SphereII_Quest_Examples.
+		- Fixed: the example outpost trader used trader_info id 6500. The game
+		  only holds ids 0-255, so once the modlet loaded, traders.xml failed
+		  ("Index was outside the bounds of the array") and no trader got
+		  stock. It now uses id 250. The POI Outposts ReadMe shows the new id
+		  and explains the limit.
+
+	[ Custom Quality Levels - Loot Quality Ranges ]
+		- Fixed quality ranges in loot quality templates, such as
+		  <loot quality="7,9" prob="0.5"/>, being thrown away. Any item built
+		  with a min and max quality that differed was rolled across the whole
+		  QualityLevels range, so a 7-9 entry could come out at 2 or 650. This
+		  hit quest rewards and container loot alike.
+		- Only vanilla's 1,6 "any quality" pair is widened to QualityLevels
+		  now. Any other range is rolled as written. Single values such as
+		  quality="7" were never affected.
+		- Note for modders: the sandbox "Loot Max Tier" and "Trader Max Tier"
+		  options only go up to 6. Anything other than Default caps loot or
+		  trader quality at that value, so leave them on Default when using
+		  CustomQualityLevels.
+		- Note for modders: in quest reward templates (questT1QualTemplate and
+		  the like), each qualitytemplate's level is matched against the
+		  reward's loot tier, which is the value on the LootItem reward. It is
+		  not matched against the player's gamestage. Put higher-quality
+		  entries in level bands that reward tier actually reaches, or they
+		  never roll:
+			<lootqualitytemplate name="questT3QualTemplate">
+				<qualitytemplate level="6,7" default_quality="7">
+					<loot quality="7,9" prob="1"/>
+				</qualitytemplate>
+			</lootqualitytemplate>
+
+	[ Custom Quality Levels - Workstations ]
+		- Fixed workstation crafts above quality 255 coming out wrong when the
+		  player leaves the workstation before the craft finishes: a QL400 stone
+		  axe came out QL144.
+		- Cause: the workstation queue stores quality in a byte, so SCore
+		  carries the real quality packed into the crafter's entity id. The
+		  closed-workstation crafting loop built the item from the byte, and the
+		  game copied that item into the output slot before AddCraftComplete
+		  could fix it.
+		- Also fixed: reopening a workstation mid-craft loaded the wrapped
+		  quality into the window, so a craft that finished with the window
+		  open came out wrong too, and wasn't credited to the player.
+		- Qualities of 255 and below are unchanged.
+
+	[ Custom Quality Levels - Item Stat Rolls ]
+		- Fixed items above quality 6 never getting boosted stat rolls from an
+		  item's <stats> block.
+		- Each <stat name="X" value="quality,lootstage,chance,min,max"/> row
+		  is rolled when loot, a trader or the creative menu creates the item.
+		  Quality 0 rows give the base roll. The boosted roll comes from rows
+		  whose quality equals the item's exactly. Vanilla only has rows for
+		  0-6, so a QL144 item only got the base roll. Rows written at 100,
+		  200 ... 600 didn't help, because 144 matches none of them.
+		- With CustomQualityLevels on, the boosted roll now looks up:
+			- a row for the exact quality, if there is one.
+			- a vanilla-style table (rows 1-6): the item's colour tier, so
+			  QL144 rolls the Q1 row with QualityPerTier 100. Quality in the
+			  grey band gets no boosted roll.
+			- a table written in raw quality: the highest row at or below the
+			  item's quality, so a 100,200,...,600 table rolls the 100 row
+			  for QL144.
+		- The base roll is unchanged. Rolls already on items keep their
+		  values; new loot and trader items roll with this. Crafted items
+		  have no rolls, in vanilla or here.
+
+	[ Item Degradation - Workstation Tools ]
+		- New setting RecipeToolOnly, under ConfigFeatureBlock/ItemDegradation,
+		  default false. Set it to true to wear only the tool the recipe needs
+		  (its craft_tool):
+			<set xpath="/blocks/block[@name='ConfigFeatureBlock']/property[@class='ItemDegradation']/property[@name='RecipeToolOnly']/@value">true</set>
+		- false keeps the old behaviour: with the workstation open, every
+		  degradable tool in the tool slots wears on every craft, and any fully
+		  worn tool stops crafting. With it closed, only the recipe's tool wears.
+		- true: only the recipe's tool wears, or stops crafting, whether the
+		  workstation is open or closed. A recipe with no craft_tool wears
+		  nothing. Effects using DegradeItemValueMod on the tool need no change.
+		- Fixed: with the workstation open, a fully worn tool stopped the craft
+		  but the timer kept counting into negative numbers. Once the tool was
+		  repaired or swapped, that built-up time paid out as a burst of
+		  instant crafts. The timer now holds at 0 until the tool is usable.
+
+	[ NPC Needs ]
+		- New feature (Features/NPCNeeds), off by default: hired NPCs get
+		  hungry and thirsty. Turn it on with NPCNeeds/Enabled, or install the
+		  SphereII NPC Needs modlet, which holds the buffs, settings and a
+		  help screen.
+		- Food and water (cvars npcFood / npcWater, 0-100) drop with in-game
+		  time, scaled by the sandbox Hunger / Thirst multipliers. Settings:
+		  FoodPerDay 50, WaterPerDay 75, HungryThreshold 30, ThirstyThreshold
+		  30.
+		- NPCs eat any consumable, vanilla or modded. They get the same
+		  $foodAmountAdd / $waterAmountAdd a player would.
+		- Buffs buffNPCHungry / buffNPCThirsty mark a low need.
+		  buffNPCNeedsUnmet and the cvar npcNeedsUnmetSince mark a need at 0.
+		  NPC mods decide what neglect means. NPCNeeds.GetUnmetDays(entity)
+		  gives the days a need has been unmet.
+		- Dismissing an NPC pauses its needs instead of resetting them. On
+		  re-hire they resume, plus RecoverPerDay (100) for each day unhired,
+		  so a dismiss and re-hire no longer refills a hungry NPC.
+		- Fixed for every NPC, with or without the feature: an NPC eating
+		  vanilla food threw a NullReferenceException on every buff update.
+		  buffHealFood / buffHealWaterMax read Stats.Food / Stats.Water, which
+		  NPCs don't have. buffProcessConsumables now keeps them for players.
+		- Console command npcneeds: list, show, set food or water, eat an
+		  item, start, reset, and rehire.
+
+	[ NPC Re-hire Cooldown ]
+		- New setting AdvancedNPCFeatures/RehireCooldownHours, default 0 (off):
+		  for that many in-game hours after a dismissal, an NPC turns a paid
+		  hire down. This applies to every SCore NPC, so a dismiss and re-hire
+		  can't reset an NPC mod's salary or trust either.
+		- Choosing Hire in the NPC's dialog closes the conversation instead of
+		  opening the hire window. It shows "ask me again in N hours"
+		  (localization key npcRehireCooldown) with the denied sound. The
+		  Hire command and the hire window refuse too. Rescue, RecallFarmer and
+		  spawners are not blocked.
+		- For NPC mods:
+			- buffNPCRehireRefused on the NPC: append a voice line or emote
+			  to it.
+			- C# event NPCRehireCooldown.OnRehireRefused (npc, player, hours
+			  left).
+			- Dialog requirement RehireCooldownSDX, SCore: true while the NPC
+			  is cooling down, or with value="not", while it isn't.
+			- NPCRehireCooldown.HoursLeft(entity).
+
+	[ NPC Fixes - Moved from NPC Core ]
+		- Fixes NPC Core had been patching around, now in SCore itself:
+			- A V4 NPC that died during PostInit, for example one a client
+			  received already dead, no longer throws. The death is
+			  replayed once PostInit finishes.
+			- The cached leader is checked against the Leader / Owner cvars,
+			  so a dismissed NPC no longer keeps its old leader in dialogs.
+			- Picked-up NPCs keep their cvars exactly: values are written as
+			  round-trip, culture-invariant text. Before, values of
+			  10,000,000 or more were rounded, and some locales lost the
+			  decimals.
+			- Stun no longer throws on an NPC without a capsule collider.
+			- The NPC pack's title is localized.
+			- V4 NPCs drop their class's loot bag on death, and raise
+			  EntityAliveSDXV4.OnDeathLootBagDropped. An NPC mod that drops
+			  the bag itself should remove that code, or the NPC drops two.
+			- A client no longer falls back to the default weapon on its
+			  own. The server sends the weapon the NPC actually holds.
+		- Fixes with a switch in AdvancedNPCFeatures, on by default:
+			- SkipTraderAreaCheck: NPCs skip the vanilla trader-area scan,
+			  unless the trader has open hours.
+			- DropRootHitBox: an NPC's root hitbox is turned off once its
+			  body-part hitboxes exist.
+			- FixDuplicateSpawn: a client that receives a spawn for an
+			  entity id it already has removes the stale copy first.
+		- Opt-in switches, off by default:
+			- KeepClassSpeedOnHire: hiring no longer copies the leader's
+			  speeds onto the NPC.
+			- UseMeleeMaxRange: InWeaponRange uses the melee weapon's real
+			  reach.
+			- IgnoreSleepingEnemies: EnemyNear / EnemyNotNear skip sleeping
+			  enemies. The consideration's ignore_sleepers parameter
+			  overrides it.
+			- TargetBarShowsNPCName: the target bar shows the NPC's name.
+			- SaveHeldItem: a V4 NPC's held item, including the ammo in its
+			  magazine, survives a save and reload. Leave it off if an NPC
+			  mod already saves the magazine, or the ammo is given twice.
+		- V4 NPC names now travel in the sync data, so clients show a
+		  picked-up and redeployed NPC's own name. This adds a field to the
+		  V4 sync data, so client and server need matching SCore versions.
+
+	[ NPC Pickup Item ]
+		- Fixed: a picked-up NPC could not be placed. spherePickUpNPC's
+		  placement preview pointed at Entities/Vehicles/minibike_Prefab,
+		  which the game no longer ships, so holding the item threw
+		  "The Object you want to instantiate is null" in
+		  ItemActionSpawnVehicle.StartHolding and no spot was ever valid.
+		  It now uses the vanilla minibike placeable's prefab,
+		  Entities/Vehicles/VBikeMini/VBikeMiniP.prefab. Pickup items that
+		  extend spherePickUpNPC and set their own Meshfile were not
+		  affected.
+		- Fixed: a picked-up NPC was locked in the backpack or toolbelt and
+		  could not be moved, dropped or placed. spherePickUpNPC was flagged
+		  IsQuestItem, and the game quest-locks quest items in those slots.
+		  NPC packs that redefined spherePickUpNPC never saw it; packs whose
+		  pickup items extend SCore's did. The flag is removed, so packs no
+		  longer need to set IsQuestItem to false.
+		- New item tag: nostorage. An item with the tag cannot be put into
+		  storage: loot containers, storage blocks, vehicle and drone bags.
+		  It is the same check as the NoStorage metadata already stamped on
+		  every picked-up NPC, so the same tooltip shows (the item's
+		  DisallowedKey, or ItemCannotBePlaced). spherePickUpNPC carries
+		  the tag.
+				<property name="Tags" value="nostorage" />
+		- Fixed: shift-clicking an item from the backpack into a vehicle or
+		  drone bag, or using the stash buttons on one, skipped the
+		  NoStorage check, so a picked-up NPC could be put in a bag. Both
+		  are blocked now. The stash buttons skip such items without a
+		  tooltip. Items still go into the player's dropped backpack on
+		  death.
+
+Version:3.4.34.641
+	Game Version: v3.4.0 (b10)
+
+	[ Shared Reading ]
+		- The shared-reading tooltip no longer shows a raw localization key,
+		  such as perkLuckyLooterAmmunitionLongDesc for Lucky Looter Vol 2.
+		  When the perk's keys don't follow its name, the tooltip now uses
+		  the desc_key or long_desc_key from progression.xml, and failing
+		  that the book's own name.
+
+	[ NPC Interaction Prompt ]
+		- Fixed a NullReferenceException in PlayerMoveControllerUpdate,
+		  logged repeatedly when the crosshair was on an entity that had
+		  just been removed, such as bodies despawning after a group of
+		  bandits was killed.
+
+Version: 3.4.30.612
+	Game Version: v3.4.0 (b10)
+
+	[ Custom Quality Levels - Trader Prices ]
+		- Fixed trader prices still ignoring quality above 6. The 3.4.28.720
+		  fix never took effect: a quality 32 and a quality 576 item sold for
+		  the same price.
+		- Cause: the patch checked CustomQualityLevels when Harmony applied
+		  it, as the mod loads. The XML, and so the config block, is not
+		  loaded until later, so the check always read "off" and the patch
+		  left vanilla pricing in place.
+		- The patch is now always applied, and checks CustomQualityLevels
+		  each time a price is worked out. With the feature off, prices are
+		  vanilla.
+
+	[ Trader - Alt Currency Scale ]
+		- Fixed changes to CurrencyScale, or to a trader's alt_currency, being
+		  ignored until the game was restarted. Both were cached the first
+		  time they were read and never cleared, but the XML is read again
+		  every time a world loads. They are now reset when traders.xml is
+		  read.
+
+	[ Blood Moon - Bandits in Hordes ]
+		- Bandits can now be part of a blood moon horde. Entities spawned by
+		  the blood moon director no longer target each other: zombies leave
+		  the bandits alone, bandits leave the zombies alone, and stray hits
+		  don't start a fight. Both still attack players and NPCs.
+		- This covers zombies (EAI) and bandits using either UAI or EAI.
+		- It only applies to blood moon horde spawns. Bandits in POIs and
+		  elsewhere still fight zombies as before, including ones that spawn
+		  while a blood moon is active.
+		- The bandit must use Karl's class:
+			<property name="Class" value="EntityNPCBandit, SCore"/>
+		  The blood moon director only accepts enemy classes, so V4 NPCs
+		  (EntityAliveSDXV4, built on EntityTrader) can't be spawned there.
+		- No faction changes are needed. Keep the bandits in the "bandits"
+		  faction. Putting them in "undead" changes how they behave outside
+		  blood moons.
+		- To add a bandit to horde night as a special entity, the way the
+		  demolition zombie is added, append it to the horde groups that
+		  already contain the demolition zombie:
+			<append xpath="/entitygroups/entitygroup[starts-with(@name,'feralHordeStageGS') and e[@n='zombieDemolition']]">
+				<e n="yourBanditEntity" p="0.1"/>
+			</append>
+		  In vanilla those groups start at gamestage 147. To add bandits at
+		  every gamestage, remove " and e[@n='zombieDemolition']". The p
+		  value sets how often the bandit is picked.
+
+	[ Custom Quality Levels - QualityMin Items ]
+		- Fixed the cooking pot, grill, anvil and bellows losing quality when
+		  a save is reloaded. Any quality above 255 wrapped around (300 became
+		  44, 600 became 88).
+		- Cause: vanilla raises an item's quality to its QualityMin property
+		  on load, and casts the result to a byte. Only items that set
+		  QualityMin are affected.
+		- Items already loaded and saved at the lower quality are not
+		  restored.
+
+Version: 3.4.28.720
+	Game Version: v3.4.0 (b10)
+
+	[ Trader - Alt Currency Scale ]
+		- New CurrencyScale property on an alt_currency item. Traders using
+		  that currency multiply their prices by it:
+			<property name="CurrencyScale" value="0.1"/>
+		- One value scales buying and selling; value="buy,sell" scales them
+		  separately.
+		- Applied after the trader markup and the bartering perks, so perks
+		  still work. OverrideBuyMarkup / OverrideSellMarkdown on the trader
+		  disable the bartering perks in vanilla, so use CurrencyScale for
+		  currency conversion instead.
+		- Buy prices round up (minimum 1); sell prices round down.
+		- See Features/Trader/ReadMe.md.
+
+	[ Custom Quality Levels - Trader Prices ]
+		- Fixed trader prices ignoring quality above 6 with CustomQualityLevels
+		  on. A quality 155 and a quality 555 steel club sold for the same.
+		- Cause: vanilla scales price with (quality - 1) / 5, hardcoded for
+		  1-6, in two places per method: one for items with their own
+		  TraderQualityMinMod/MaxMod and one for the global TraderInfo mods.
+		  The sell price patch only rewrote the first, so items priced by the
+		  global mods (most weapons and tools) capped at quality 6. The buy
+		  price patch rewrote both, but kept the "- 1" and so slightly
+		  mis-scaled the range.
+		- Both buy and sell now place the quality within the configured
+		  QualityLevels range, so price rises smoothly from the lowest
+		  quality to the highest. A warning is logged if a game update moves
+		  the code the patch looks for.
+
+	[ NPC Vision - Players in Vehicles ]
+		- Fixed hostile NPCs losing track of a player who is driving or
+		  riding a vehicle. Bandits rammed by a vehicle would get up and
+		  stand around rather than fighting back.
+		- Cause: the line-of-sight raycast toward a seated player hits the
+		  vehicle's collider, which resolves to the EntityVehicle (itself an
+		  EntityAlive), not the player. CanSee rejected that as "something
+		  else in the way", so beyond point-blank range the player was
+		  invisible to the NPC.
+		- A ray that lands on the vehicle the target is attached to now
+		  counts as seeing the target. Applies to both the UAI and NPCv4
+		  vision checks. Stealth, view cone and see-distance still apply.
+		- Fixed bandits leaving a POI to attack an empty, parked vehicle
+		  while the player was still inside. A vehicle has no Faction, so it
+		  falls into faction "none", which the vanilla bandits faction hates
+		  through its "*" rule. Only EntityNPC classes skipped vehicles, and
+		  EntityNPCBandit is an EntityBandit, so it picked them as targets.
+		- NPCs no longer treat any vehicle as an enemy; they fight the
+		  driver instead. This only changes target selection: shots that hit
+		  a vehicle still damage it as before.
+
+	[ Item Degradation - Durability Bar ]
+		- Fixed the durability bar staying full while an SCore-degraded item
+		  wore down, then emptying all at once when it broke. The degradation
+		  itself was tracking correctly - ItemPercentUsed requirements, and
+		  any Weak / Critical buffs built on them, fired at the right times -
+		  only the bar was wrong.
+		- Cause: since the perma-degradation change, the game draws the bar
+		  as (MaxUseTimes - UseTimes) / MaxUseTimesUI, and MaxUseTimesUI
+		  reads MaxUseTimesBase. SCore only patched MaxUseTimes, so the
+		  denominator stayed at the vanilla DegradationMax passive effect,
+		  which is 0 for items that use SCore's DegradationMaxUse property.
+		- SCore now patches MaxUseTimesBase instead, so MaxUseTimes,
+		  MaxUseTimesUI and the bar all agree with DegradationMaxUse. The
+		  game's perma-degradation DurabilityModifier still applies on top.
+		- Affects any item using DegradationMaxUse: item modifiers, and
+		  equipment degraded through DegradeSpecificItemValueMod (e.g.
+		  insulated clothing).
+
+	[ Item Degradation - DegradeOverride ]
+		- DegradeItemValueMod and DegradeSpecificItemValueMod now accept the
+		  DegradeOverride attribute under either spelling. Earlier notes
+		  documented it as "DegradeOveride", which the code silently ignored.
+		  Both spellings work and are case-insensitive:
+			<triggered_effect trigger="onSelfItemDegrade" action="DegradeItemValueMod, SCore" DegradeOverride="50"/>
+		- Note for modders: DegradeSpecificItemValueMod degrades every
+		  matching item in the listed slots each time it fires. If several
+		  worn items each carry the trigger with a shared tag, one hit
+		  degrades each of them once per item. Use item_name, or a single
+		  trigger in a shared buff, to degrade each item once.
+
+	[ Fire Manager - Dedicated Server Sync ]
+		- Fixed fires never going out on clients. Fires that burned out,
+		  self-extinguished, touched water or downgraded their block were
+		  removed on the server, but the removal was never sent.
+		- Fixed fires reappearing on clients after the server had removed
+		  them, and the block changes being sent twice every cycle.
+		- Fixed a block that was put out once never burning again on a
+		  client, and smoke never clearing on clients. Clients now expire
+		  smoke and the "recently extinguished" list themselves. The server
+		  also expires that list when nothing is burning.
+		- Clients now show the fires the server sends as they are, without
+		  re-checking them locally, and no longer send each one back.
+		- Players joining a server are sent everything that is burning.
+		- If the server rejects a fire a client started, the client's copy is
+		  removed.
+		- A burning block destroyed on the server is now removed for clients
+		  that did not have that chunk loaded.
+		- FirePersists: saved fires are restored as their chunks load. Before,
+		  they were read before any chunk was loaded and dropped. Only the
+		  server loads and saves fire state.
+		- Fire no longer writes the old block back when a burning block was
+		  upgraded or replaced; the fire goes out instead. Changes to the
+		  block made while it burns are kept.
+		- The BigFire challenge now receives the fire count on clients, and
+		  the StartFire challenge no longer counts each fire twice.
+		- Large fire batches are split into packets of 1000 positions.
+
+Version: 3.4.25.925
+	Game Version: v3.4.0 (b10)
+
+	[ Advanced Prefab Features - No Region Reset ]
+		- New prefab property, SCoreNoRegionReset. Add it to a POI's own
+		  prefab XML (the file next to its .tts, not the world's
+		  prefabs.xml) and the timed region reset skips that POI:
+		    <property name="SCoreNoRegionReset" value="True" />
+		- Every chunk the POI occupies gets the same protection the game
+		  gives trader compounds. Unlike TraderArea, there are no gameplay
+		  side effects: blocks stay breakable, building is allowed, and
+		  there's no trader waypoint or closing hours.
+		- Works for POIs that fit in one chunk, and in every reset grouping
+		  mode. In GroupedPOIs mode the whole chunk group is protected, so a
+		  POI that overlaps another isn't half reset.
+		- Each prefab reads only its own XML; there's no inheritance.
+		  Setting it on cabin_bandit.xml protects every placed cabin_bandit
+		  and nothing else. Numbered variants (cabin_01, cabin_02) each
+		  need it.
+		- POIs swapped by Quest POI Variants or POI Outposts use the
+		  variant's XML while swapped. To protect an outpost, set it in the
+		  outpost variant, e.g. cabin_01_outpost.xml.
+		- Anything players change in a protected POI is permanent, since it
+		  never resets.
+		- The admin regionreset command still resets these POIs in its
+		  no-protection mode, as it does traders.
+		- The server log prints "[SCore] SCoreNoRegionReset: protecting N
+		  POI(s) from region reset." whenever the count changes.
+		- Note: an unprotected POI that's swapped to a variant comes back
+		  as the variant after a region reset, not the original, because
+		  the game regenerates it from the POI's current prefab. An
+		  outpost that resets comes back as the outpost, minus player
+		  changes and its settler (a new settler moves in if
+		  settler_respawn is on).
+		- Details: Harmony/PrefabFeatures/ReadMe.md
+
+	[ NPCs (V4) - Fixes reported by xyth ]
+		- Fixed a downed or ragdolled hire leaving an invisible wall where
+		  she had been standing. The leader proximity check turned her
+		  collisions back on mid-ragdoll whenever no ally was close by. It
+		  now leaves them alone until she gets up.
+		- Fixed a dead hire keeping her Leader and Owner cvars. SetDead now
+		  clears both, the way the Dismiss order does, and drops her from
+		  the leader cache.
+		- The leader proximity check now reaches 2 blocks each way, as
+		  documented; it only reached 1 before. A hire stops blocking
+		  allied players from 2 blocks away.
+		- IsEnemyNearby(self, distance) now searches the full distance in
+		  every direction. It only reached half the distance before, so
+		  the default 20 found enemies within 10 m. This affects both the
+		  SCore UtilityAI and V4 versions: NPCs now notice enemies twice
+		  as far away as before. Remote Crafting's DistanceEnemy check is
+		  unchanged, so existing configs behave the same.
+
+Version: 3.4.21.802
+	Game Version: v3.4.0 (b10)
+
+	[ Quest POI Variants - Variant Name Everywhere ]
+		- A POI swapped to a variant now shows the variant's name, tier and
+		  tags for every player. Before, the name only changed in single
+		  player, only after leaving and re-entering the POI, and went back
+		  to the original after a reload. On a dedicated server it never
+		  changed.
+		- The HUD location name and the "entering" banner update as soon as
+		  the rally point is activated, even for players already inside.
+		- Swaps are saved with the world (SCore_POIVariants.xml in the save
+		  folder) and restored on startup. The server sends each swap to
+		  clients as it happens, and the full list when a player joins.
+		  Clients need the variant prefab installed; one without it keeps
+		  the original's name and logs a warning.
+		- Give each variant a Localization entry keyed by its prefab name,
+		  e.g. cabin_01_bandit,Bandit Cabin. Without one the HUD shows the
+		  raw prefab name.
+		- A variant without its own .mesh now uses the original's distant
+		  model instead of vanishing from a distance once swapped.
+		- POIs swapped on an older build aren't in the save file; they show
+		  the original's name until a quest resets them again.
+
+	[ Advanced Lock Picking ]
+		- Fixed the lock minigame staying on screen (and keeping its
+		  controls) after a successful pick, running out of lock picks, or
+		  pressing Escape. Sometimes it stayed even on the main menu, until
+		  the game was closed.
+		- The lock is now destroyed when its window closes instead of
+		  hidden, and a failure while unlocking the block no longer skips
+		  closing it. A lock left on screen for any other reason removes
+		  itself and logs "[SCore] Lock picking: removing a lock left on
+		  screen (reason)". Please send a Player.log if you see it.
+		- Fixed a stack overflow when activating the pick command on an
+		  unlocked container the player is allowed to use.
+		- Removed a debug "Command: ..." log line written on every block
+		  activation.
+
+	[ SphereII Quest Examples ]
+		- New modlet with the working test quests for Quest POI Variants,
+		  Quest Rescue and POI Outposts. Install it next to 0-SCore and
+		  0-XNPCCore. See "Example Quests" near the top of this ReadMe for
+		  the quest list and setup.
+		- Added Config/Localization.csv with HUD names for its variant
+		  prefabs: "Willy's Cabin (Bandit Camp)", "(Captive)" and
+		  "(Outpost)". With the variant-name fix above, the HUD would
+		  otherwise show the raw prefab name once a quest swaps the cabin.
+
+Version: 3.4.16.1447
+	Game Version: v3.4.0 (b10)
+
+	[ Quest Rescue - Escort Time Limit ]
+		- EscortNPCSDX has a new optional property, time_limit. If the escort
+		  isn't done in time, the quest fails and the captive leaves, even
+		  with on_complete="join". This stops a player keeping a rescued
+		  captive as a free hire to clear other POIs or fight hordes before
+		  turning the quest in.
+		    <property name="time_limit" value="600"/>   (real seconds)
+		    <property name="time_limit" value="day"/>   (one in-game day)
+		- The clock starts when the escort does (captive freed and POI
+		  cleared), and the time left shows in the quest tracker.
+		- The deadline is saved with the quest as a world time, so a reload
+		  doesn't reset it. It's checked even when the captive is too far
+		  away to be loaded.
+		- New localization key: ObjectiveEscortNPCSDX_outOfTime.
+		- Example: test_rescue_timed in "SphereII Quest Examples". See
+		  Features/QuestRescue/Tutorial.md, Example 4.
+
+Version: 3.4.15.632
+	Game Version: v3.4.0 (b10)
+
+	[ Custom Quality Levels - Tooltips ]
+		- Fixed item and mod tooltips showing the first value of a
+		  display_value tier list at every quality. A list written in raw
+		  quality, e.g.
+		    <display_value name="dMagazineSize" value=".55,.6,.65,.7,.8,.9,1"
+		                   tier="1,100,200,300,400,500,600"/>
+		  was read against the 1-6 colour tier instead of the quality, so
+		  every drum mod showed +55%. The applied stats were always right;
+		  only the tooltip was wrong.
+		- A tier list that goes above the top colour tier (6) is now read
+		  against raw quality, the same way passive_effect reads it, so the
+		  tooltip matches what the item actually applies. A quality 350 mod
+		  with the list above now shows +75%.
+		- Lists written as tier="1,2,3,4,5,6" still use the colour tier, as
+		  before.
+		- Values between every neighbouring pair of levels now interpolate,
+		  matching passive_effect. Vanilla's display lookup only used fixed
+		  pairs (1-100, 200-300, ...), so quality 100-200 or 300-400 showed 0.
+
+	[ Quest Tutorials ]
+		- The test quests for Quest POI Variants, Quest Rescue and POI
+		  Outposts are now in a new modlet, "SphereII Quest Examples", with
+		  their dialogs, NPCs, marker blocks and variant prefabs. Install it
+		  next to 0-SCore and 0-XNPCCore to play them. The tutorials now
+		  point to it instead of the private debugging modlet.
+		- Quest Rescue tutorial: added "What the POI needs". A rescue quest
+		  needs no "rescue" tag, only "clear" in the POI's QuestTags.
+
+Version: 3.4.14.1542
+	Game Version: v3.4.0 (b10)
+
+	[ Quest POI Variants - Signs ]
+		- Sign canvases in a variant POI (e.g. a _bandit or _outpost
+		  conversion) now keep their signs after a restart. A prefab's signs
+		  live in <prefab>_signs.xml and the game only loads that file when
+		  it loads the prefab; variants aren't in prefabs.xml, so after a
+		  restart each canvas logged "references sign ..., which has no data
+		  but is not recorded as deleted" and showed blank. SCore now loads
+		  the missing library when the canvas loads.
+		- When a quest swaps a POI to its variant, the variant's signs are now
+		  sent to players already on the server. Before, only players who
+		  joined afterwards could see them.
+		- If a variant has sign canvases but no _signs.xml shipped next to
+		  it, the server logs one warning naming the prefab. Prefab authors:
+		  ship the _signs.xml the editor saves alongside the prefab.
+
+	[ Traders ]
+		- Fixed the in-game UI failing to load (no toolbelt, no looting
+		  window, errors every frame) when used with SMX. The alt_currency
+		  patch on TraderInfo.CurrencyItem ran while the UI was being built,
+		  before the world existed, and threw. It now falls back to the
+		  normal currency until a world and player exist.
+
+Version: 3.4.12.1054
+	Game Version: v3.4.0 (b10)
+
+	[ POI Outposts - New Feature ]
+		- New quest action ConvertPOISDX. With on_complete="true" it runs
+		  when the quest is turned in, and turns the quest's POI into a
+		  permanent outpost: the POI is rebuilt from a variant prefab (its
+		  name plus poi_variant_suffix, e.g. cabin_01_outpost) and a settler
+		  NPC is stationed in it, at a random settler_block marker.
+		- The rebuild waits until the POI is loaded and no player is within
+		  10 blocks of it, so it happens out of sight, usually while the
+		  player is back at the trader.
+		- Outposts are saved with the world (SCore_POIOutposts.xml). Quests
+		  never pick an outpost again (vanilla quests, RandomTaggedPOIGotoSDX
+		  and GotoPOISDX), and any reset rebuilds it as the outpost.
+		- The settler can be a trader: give its npc_info a trader_id with
+		  stock, and a dialog with the Trader action. If it dies or leaves,
+		  a new one moves in (settler_respawn, default true).
+		- New console command: outposts list / outposts remove <n>.
+		- Quest POI Variants: a reset can now rebuild each POI from its own
+		  variant, and suffixes used only by ConvertPOISDX are recognised.
+		- Documentation and a worked example: Features/POIOutposts/ReadMe.md.
+
+	[ Quests ]
+		- RandomTaggedPOIGotoSDX now honours poi_tier, as vanilla's
+		  RandomPOIGoto does. It used to always search POIs of the quest's
+		  difficulty_tier, so infested quests looked one tier too high, and
+		  a tier 6 infested quest (vanilla uses poi_tier 5, as there are no
+		  tier 6 POIs) never found a POI. This lets tier 6 infested clear
+		  quests use POI variants such as _bandit on vanilla tier 5 POIs.
+		- biome_filter_type SameBiome now works as in vanilla: the POI must be
+		  in the quest giver's biome. It only filtered when biome_filter was
+		  also set, so SDX quests with an empty biome_filter picked POIs in
+		  any biome. A non-empty biome_filter is still allowed as well.
+
+Version: 3.4.12.1040
+	Game Version: v3.4.0 (b10)
+
+	[ Quest Rescue - New Feature ]
+		- New quest objective RescueNPCSDX. Once the rally point has
+		  rebuilt the POI, the server spawns a captive NPC inside it (from
+		  entity_group, a group or a single entity class). The objective
+		  completes when the captive is freed, and the quest fails if the
+		  captive dies first.
+		- A group's "none" entries are skipped, so a biome spawn group
+		  padded with "none" (as most NPC pack groups are) still always
+		  spawns a captive.
+		- The captive spawns at a random spawn_block marker in the POI
+		  (comma list of block names), else at a random sleeper spawn
+		  point, else at the POI's center. captive_buff is applied at
+		  spawn (e.g. to make it invulnerable until freed), and nav_object
+		  puts a compass marker on it.
+		- Until freed, the captive has the Stay order, guards its spawn
+		  point and doesn't despawn. Party members share one captive. If
+		  the quest fails or is abandoned before it's freed, the captive
+		  is removed, unless a party member is still on the quest. The
+		  captive's ID is saved with the quest, so it survives a restart.
+		- New dialog action FreeCaptiveSDX and requirement IsCaptiveSDX.
+		  Freeing hires the captive at no cost (leader, owner, Follow
+		  order), removes the captive_buff and completes the objective for
+		  everyone on the quest. It follows the player for the rest of the
+		  quest, but only stays hired if the quest opts in (see
+		  on_complete below).
+		- New quest objective EscortNPCSDX for the turn-in phase. The freed
+		  captive must get to safety: distance blocks (default 10) outside
+		  the POI, or within distance of the quest giver (see escort_to
+		  below). The quest fails if the captive dies. While it runs, the
+		  captive has the cvar RescueEscort = 1.
+		- EscortNPCSDX's on_complete chooses what happens next: "leave"
+		  (default) dismisses the captive when the escort completes, and
+		  removes it leave_delay seconds later (default 10) unless a player
+		  hires it again; "join" keeps it hired. If the quest fails or is
+		  abandoned during the escort, the captive leaves either way.
+		- In a quest without an EscortNPCSDX, the freed captive leaves when
+		  the quest ends (completed, failed or abandoned), after
+		  RescueNPCSDX's leave_delay. A captive never stays hired unless a
+		  completed quest opted in with "join".
+		- EscortNPCSDX's escort_to chooses where the escort ends: "poi"
+		  (distance blocks outside the POI) or "quest_giver". It defaults
+		  to "poi" for a captive that leaves, so a captive that isn't
+		  meant to stay goes away once it's out of the POI, and to
+		  "quest_giver" for one that joins.
+		- An escort to the quest giver in a quest with no quest giver
+		  (givequest) completes once the captive is out of the POI.
+		- New AI packages NPCModRescueEscort (V3 tasks) and
+		  NPCModRescueEscortV4. Add one to the captive's AIPackages: it
+		  keeps the captive following during the escort, where the normal
+		  hired follow actions stop whenever an enemy is near.
+		- Works with Quest POI Variants: a variant prefab can hold the
+		  spawn markers.
+		- Documentation is in Features/QuestRescue/ReadMe.md. Three complete
+		  examples are in Features/QuestRescue/Tutorial.md: a custom captive
+		  that joins the player, an SDCS test baker that spawns at marker
+		  blocks in a POI variant and leaves, and a stock NPC-pack civilian
+		  that leaves.
+		- Example XML in SCore's Config: a commented-out sample quest,
+		  score_tier1_rescue, in quests.xml; IsCaptiveSDX and FreeCaptiveSDX
+		  in the dialogs.xml reference; NPCModRescueEscort and
+		  NPCModRescueEscortV4 in utilityai.xml.
+		- Requested by bdubyah, via arramus.
+
+	[ UAI Follow (FollowSDX, FollowSDXV4) - followers sharing state ]
+		- The game keeps one copy of each AI package for every NPC that
+		  uses it, so the follow task's leader and stuck timers were shared
+		  between NPCs. With two followers on the same package, one could
+		  pick up the other's leader (a different player in multiplayer),
+		  or teleport on the other's stuck timer. Each NPC now keeps its
+		  own state.
+		- Followers no longer sprint all the time. The task forced panic
+		  speed every tick, overriding the walk/run matching. They now walk
+		  when the leader walks and run when the leader runs, or to catch
+		  up when farther behind than the new run_distance parameter
+		  (default 10).
+
+	[ UAI Considerations - HasOrder and FailOnDistanceToLeader ]
+		- HasOrder / NotHasOrder (and V4): an order list such as
+		  order="Follow,Loot" didn't work; the check for a comma was
+		  backwards, so a list was parsed as one order name. Single orders
+		  are unchanged.
+		- FailOnDistanceToLeader (and V4): a FailOnDistance cvar on a
+		  leader or NPC overwrote the package's max_distance for every NPC
+		  using that package. It now applies only to that NPC.
+
+	[ Quest POI Variants - Reusing Completed POIs ]
+		- RandomTaggedPOIGotoSDX has a new property, reuse_completed_pois.
+		  When true, the quest can pick POIs the player already completed
+		  for the trader.
+		- Vanilla traders skip a POI the player completed there for 7 days,
+		  or until every POI of that tier near the trader has been done.
+		  That record is saved with the game, so a restart or a new day
+		  doesn't clear it. With only a few POIs that have a bandit
+		  variant, a require_poi_variant quest ran out after one or two
+		  runs, and the log filled with "has already been used" and
+		  "Unable to find POI for quest clear!".
+		- Only the completed POIs are dropped. POIs locked by another
+		  quest, and POIs already taken by another quest in the same job
+		  list, are still skipped.
+		- Reported by arramus.
+
+	[ AdvancedQuests - ReusePOILocations ]
+		- ReusePOILocations worked backwards. It is documented as "true
+		  allows POIs to be reused", but GotoPOISDX only skipped visited
+		  POIs when it was true, and reused them when it was false.
+		- It now matches the documentation. Note that this changes the
+		  default: with the shipped value of false, GotoPOISDX now skips
+		  POIs the player has already been sent to, where before it
+		  reused them. Set it to true to keep the old behaviour.
+		- Test setups with only one matching POI (for example one cabin_01
+		  in Playtest) should set it to true, or the quest drops out of
+		  the job list after the first run:
+			<set xpath="/blocks/block[@name='ConfigFeatureBlock']/property[@class='AdvancedQuests']/property[@name='ReusePOILocations']/@value">true</set>
+
+Version: 3.4.11.1559
+	Game Version: v3.4.0 (b10)
+
+	[ Quest POI Variants - New Feature ]
+		- A quest can now rebuild its POI from a variant prefab when the
+		  rally point resets it. Add poi_variant_suffix to the quest, e.g.
+		  "_bandit", and a POI named cabin_01 is rebuilt from
+		  cabin_01_bandit: a reinforced version with bandit sleepers and
+		  different loot, or anything else built in the prefab editor.
+		- The variant must have the same footprint (x and z) as the
+		  original. It may be taller or shorter, and is built at the
+		  original's base height.
+		- The swap is not reverted on its own. The POI keeps the variant
+		  until another quest resets it; a quest without the suffix
+		  rebuilds the original. Blocks are rebuilt on the server, so every
+		  player sees the same building.
+		- Nothing is saved. Every reset of a POI that has a variant first
+		  removes all sleeper and trigger volumes in the POI's column, and
+		  clears blocks above the prefab being built up to the tallest
+		  variant, so leftovers from a different version can't survive a
+		  restart or a shorter rebuild. Anything players built in that
+		  space above the POI is removed too.
+		- RandomTaggedPOIGotoSDX has a new property, require_poi_variant.
+		  When true, the quest picks only POIs at its tier that have a
+		  variant for its poi_variant_suffix, so adding a variant prefab is
+		  all it takes to add a POI to the quest. No PrefabName or POI tags
+		  are needed.
+		- Documentation and a step-by-step example, including the test
+		  quest, trader and dialog setup, are in
+		  Features/QuestPOIVariants/ReadMe.md and Tutorial.md.
+		- Requested and tested by arramus.
+
+	[ POI Goto Objectives - Playtest and Missing Biomes ]
+		- GotoPOISDX and RandomTaggedPOIGotoSDX now work in Playtest. There
+		  the POI sits on 0,0 with no terrain height, so the quest position
+		  came out as 0,0,0, which the game reads as "no POI found". The
+		  quest was left out of the trader's list, and once accepted it
+		  showed no marker. Both objectives now fall back to the POI's own
+		  height.
+		- GotoPOISDX no longer throws a NullReferenceException in
+		  QuestUtils.FindClosesPrefabs when there is no biome data, as in
+		  Playtest. The biome filter is skipped when there is nothing to
+		  filter on.
+
+	[ Custom Quality Levels - Skills Window Next Quality ]
+		- The skills window's "next quality" now shows what the next unlock
+		  actually grants. It used to show the current quality plus one
+		  colour band (QualityPerTier, 100 by default), capped at the
+		  maximum. On a skill whose levels craft 1, then 100, the level that
+		  crafts 1 listed 101 as next, while reaching that level showed and
+		  crafted 100.
+		- The next value is now the recipe's crafting tier evaluated at the
+		  next unlock_level, resolved and clamped the same way as the current
+		  value. Once every unlock is reached, it shows the current quality.
+		- Reported by bdubyah.
+
+Version: 3.4.11.645
+	Game Version: v3.4.0 (b10)
+
+	[ UAI Target Filters - cached instead of rebuilt on every rescore ]
+		- Each rescore looked up every package's and action's
+		  entity_filter / waypoint_filter from scratch: a key string, an
+		  XML read, a type lookup by name and a new filter object, for
+		  every action of every NPC.
+		- The filter type is now resolved once per package and action,
+		  and each NPC keeps the filters it built. They are dropped when
+		  the NPC unloads, and the cache is cleared when the UAI XML
+		  reloads. Behaviour is unchanged.
+		- Measured by xyth: the filter lookup cost dropped about 90%
+		  (single player 4.99 -> 0.65 ms/s, dedicated server
+		  14.54 -> 1.95 ms/s, 25 bandits + 25 zombies).
+
+	[ UAI Debug Text - not built on dedicated servers ]
+		- The UAI debug nameplate text (action, task, target) was built
+		  for every NPC on every frame on a dedicated server, which has
+		  no nameplates to show it. The "debug view off" check only
+		  applied to non-dedicated games.
+		- A dedicated server now skips it. Single player and clients are
+		  unchanged. Applies to the V4 NPCs' copy too.
+
+	[ Containers - "is it open?" now asks LockManager ]
+		- TileEntity.IsUserAccessing() is now a local flag, set only by this
+		  machine's loot window, and is being replaced by LockManager. SCore
+		  no longer uses it or SetUserAccessing().
+		- New StorageLockUtils: on the server it reports any player's lock on
+		  a container; on a client, only the local player's.
+		- Drop box sorting, and remote crafting adding to containers, skip any
+		  container with a lock.
+		- Remote crafting no longer takes from or adds to a container another
+		  player has open, when run on the host. That used to be undone or
+		  duplicated when they closed it. A client can't see other players'
+		  locks, so this check only works on the host.
+		- NPC loot containers are not in the world, so they can't be locked.
+		  For them SCore checks whether the local loot window is showing that
+		  container: the harvest window's "in use" check, and corpse-block
+		  drop on death.
+
+	[ SCore Constants - early access no longer breaks NPC AI ]
+		- AdvancedNPCFeatures/BlockedTime and BlockTimeToJump were parsed
+		  the first time anything touched SCoreConstants. If another mod
+		  touched it during startup, before the blocks were loaded, or a
+		  patch removed either property, parsing threw. The class then
+		  stayed broken for the session, and NPC AI that checks BlockedTime
+		  failed on every use.
+		- They now start at their defaults (0.19 and 0.2) and are read from
+		  the config when each game starts. A missing or bad value keeps
+		  its default and logs a warning.
+		- They are still fields, so mods compiled against them keep working.
+
+	[ UAI Weapon Range - errors on position targets ]
+		- InWeaponRange and NotInWeaponRange (and their V4 versions)
+		  handled position (Vector3) targets, but with a ranged weapon
+		  they then ran the shooting check against a null entity. That
+		  threw an Entity Exception on every AI tick, so the NPC could
+		  not choose an action while the position was in its target list.
+		- Stock SCore adds no position targets, so this only hit mods
+		  that add UAI waypoint targets, such as block positions to
+		  bash or burn.
+		- Position targets now get a plain distance-to-range check.
+		  SCoreUtils.CanShoot and VisionUtils.CanShoot return false if
+		  either entity is null.
+
+Version: 3.4.3.826
+	Game Version: v3.4.0 (b6)
+
+	[ NPC Harvest Window - lost and duplicated items on dedicated servers ]
+		- A remote player opening a trader-type NPC's harvest window got a
+		  copy of it, and closing the window replaced the whole server
+		  container with that copy. Anything the server changed meanwhile
+		  was undone: crops harvested by the NPC disappeared, and ammo an
+		  NPC used reloading came back.
+		- Two players could also open the same NPC at once and both take
+		  the same items, or one player's close put back what the other
+		  took.
+		- Only one player at a time can now have an NPC's harvest window
+		  open. A second player, or the host, gets the "in use" message.
+		  A player's hold is released when they close the window or leave
+		  the game.
+		- On close, the server applies only what the player changed, by
+		  item and count, on top of what the container holds now. If the
+		  server changed nothing, the player's layout is kept as is.
+		  Items the player added that no longer fit are dropped at the NPC.
+		- If a player leaves the game with the window open, nothing they
+		  did in it is applied: the container keeps its contents as the
+		  server last had them.
+		- Server and clients need the same SCore build: the harvest
+		  window's network message changed.
+
+	[ NPC Item Saving - item details were lost ]
+		- Items saved by SCore's item string lost details: loaded rounds,
+		  the Activated state, selected ammo type, seed, cosmetic mods,
+		  item metadata and paint/texture. Mods inside items lost the same.
+		  This hit the harvest window on dedicated servers (every open and
+		  close), HarvestManager.bin, and picking up an NPC.
+		- The format now keeps all of these. Durability is written in a
+		  format that reads back exactly.
+		- The new fields are added at the end, so strings saved by older
+		  builds still load. Item names are still used rather than the
+		  game's numeric item ids, which change when the mod list does.
+
+	[ Harvest Container - partial stacks duplicated on overflow ]
+		- When a harvested item partly stacked into the container and the
+		  rest did not fit, the whole stack was dropped on the ground, so
+		  the part that stacked was duplicated. Now only the rest drops.
+
+	[ Drop Box - items duplicated on dedicated servers ]
+		- On a dedicated server, every item put in a drop box was sorted
+		  twice: 2 pistols in, 4 pistols out. Stackables and tool parts too.
+		  Single player and a host's own boxes were not affected.
+		- Cause: in 3.4 the game tracks open containers in its new
+		  LockManager only. The server's copy of a box no longer knows a
+		  player has it open, so the timed sort emptied the box while the
+		  player was still filling it. Closing the box then sent the
+		  player's copy, still full, back to the server, and everything
+		  was sorted again.
+		- The drop box sort now waits while anyone has the box open, by
+		  also checking LockManager on the server
+		  (RemoteCraftingUtils.IsStorageInUse).
+		- The sort also skips target chests another player has open.
+		  Before, that player's close could overwrite the sorted items.
+		- With ReadFromContainers on, remote clients no longer sort when
+		  they close the box. The server sorts instead, once the player
+		  closes it (patch on TEFeatureStorage.OnUnlockedServer). This
+		  also covers blocks that only have the DropBox property.
+		- Behavior change: on a dedicated server, the close-time sort now
+		  searches around the box for its owner, not around the player who
+		  closed it. A box with no owner does not sort for remote players.
+		- Sorted slots are now cleared in place. Replacing the slot, as the
+		  old code did, cut it off from its container in 3.4.
+		- The timed sort only sends a network update when something moved,
+		  instead of every tick for every drop box.
+
 Version: 3.4.1.1453
 	Game Version: v3.4.0 (b6)
 
 	[ Game 3.4 Update ]
 		- SCore now builds against 7 Days To Die V3.4 (b6). Version numbers
-		  restart at 3.4.1 (Properties/AssemblyInfo.tt).
+		  restart at 3.4.1 
 		- No code changes were needed to compile. Every Harmony patch target
 		  was checked against the 3.4 game DLL and still matches.
 

@@ -16,6 +16,30 @@ public static class QualityUtils
         return range.y;
     }
     
+    /// <summary>
+    /// Reads the quality of a workstation craft.
+    /// <para>
+    /// RecipeQueueItem.Quality is a byte, so a quality above 255 does not survive in it (400 comes
+    /// back as 144). XUiCWorkstationWindowGroupSyncTEFromUI packs the real quality into the top 16
+    /// bits of StartingEntityId instead, with the player's entity id in the bottom 16. This undoes
+    /// that: it returns the packed quality and the real player id when the id is packed, and the
+    /// byte quality and the id unchanged when it is not.
+    /// </para>
+    /// </summary>
+    public static int UnpackCraftQuality(int startingEntityId, int byteQuality, out int playerEntityId)
+    {
+        playerEntityId = startingEntityId;
+
+        // -1 means no crafter; a negative id is never packed.
+        if (startingEntityId < 0) return byteQuality;
+
+        var packedQuality = (startingEntityId >> 16) & 0xFFFF;
+        if (packedQuality == 0) return byteQuality;
+
+        playerEntityId = startingEntityId & 0xFFFF;
+        return packedQuality;
+    }
+
     public static int GetQualityStage()
     {
         var qualityStage = Configuration.GetPropertyValue(AdvFeatureClass, "QualityStages");
@@ -95,5 +119,22 @@ public static class QualityUtils
     {
         var tier = Mathf.Min(CalculateTier(quality), QualityInfo.hexColors.Length - 1);
         return QualityInfo.hexColors[tier];
+    }
+
+    /// <summary>
+    /// Where a quality sits in the configured QualityLevels range, from 0 (lowest) to 1 (highest).
+    /// Trader pricing uses this in place of vanilla's hardcoded (quality - 1) / 5, which assumes 1-6
+    /// and pins every quality of 6 and above to the top price. With CustomQualityLevels off it
+    /// returns the vanilla value, since the trader patch that calls it is always applied.
+    /// </summary>
+    public static float GetTraderQualityFraction(float quality)
+    {
+        if (!Configuration.CheckFeatureStatus(AdvFeatureClass, "CustomQualityLevels"))
+            return (quality - 1f) / 5f;
+
+var min = GetMinQuality();
+        var max = GetMaxQuality();
+        if (max <= min) return 1f;
+        return (quality - min) / (max - min);
     }
 }

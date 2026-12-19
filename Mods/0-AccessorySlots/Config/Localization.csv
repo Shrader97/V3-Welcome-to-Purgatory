@@ -1,10 +1,15 @@
-Key,File,Type,UsedInMainMenu,NoTranslate,english,russian
-lblAccessoriesTab,UI,XUI,,,Accessories,Аксессуары
-lblAccessorySlotNecklace,UI,XUI,,,Necklace,Ожерелье
-lblAccessorySlotBracelet,UI,XUI,,,Bracelet,Браслет
-lblAccessorySlotRing,UI,XUI,,,Ring,Кольцо
-ttAccessorySlotWrongItem,UI,Tooltip,,,That does not go in this slot.,Этот предмет не подходит для этого слота.
-ttAccessorySlotUnique,UI,Tooltip,,,You are already wearing one of those.,На вас уже надет такой предмет.
-lblAccessorySectionBuiltin,UI,XUI,,,Jewelry,Украшения
-lblAccessorySectionOther,UI,XUI,,,From other mods,Из других модов
-lblAccessorySlotUnusable,UI,XUI,,,{0}: no installed mod adds one yet,{0}: пока ни один установленный мод не добавляет такой предмет
+Key,File,Type,UsedInMainMenu,NoTranslate,english,russian,german
+lblAccessoriesTab,UI,XUI,,,Accessories,Аксессуары,Accessoires
+lblAccessorySlotNecklace,UI,XUI,,,Necklace,Ожерелье,Halskette
+lblAccessorySlotBracelet,UI,XUI,,,Bracelet,Браслет,Armband
+lblAccessorySlotRing,UI,XUI,,,Ring,Кольцо,Ring
+ttAccessorySlotWrongItem,UI,Tooltip,,,That does not go in this slot.,Этот предмет не подходит для этого слота.,Das gehört nicht in diesen Slot.
+ttAccessorySlotUnique,UI,Tooltip,,,You are already wearing one of those.,На вас уже надет такой предмет.,Du trägst schon so einen.
+lblAccessorySectionBuiltin,UI,XUI,,,Jewelry,Украшения,Schmuck
+lblAccessorySectionOther,UI,XUI,,,From other mods,Из других модов,Aus anderen Mods
+lblAccessorySlotUnusable,UI,XUI,,,{0}: no installed mod adds one yet,{0}: пока ни один установленный мод не добавляет такой предмет,{0}: noch kein installierter Mod fügt so etwas hinzu
+ttAccessoryHide,UI,Tooltip,,,Hide on your character (still worn),Скрыть на персонаже (остаётся надетым),Am Charakter ausblenden (bleibt angelegt)
+ttAccessoryShow,UI,Tooltip,,,Hidden: show on your character,Скрыто: показать на персонаже,Ausgeblendet: am Charakter anzeigen
+ttAccessoryHideAll,UI,Tooltip,,,Hide all accessories on your character (still worn),Скрыть все аксессуары на персонаже (остаются надетыми),Alle Accessoires am Charakter ausblenden (bleiben angelegt)
+ttAccessoryShowAll,UI,Tooltip,,,All accessories hidden: show them,Все аксессуары скрыты: показать,Alle Accessoires ausgeblendet: wieder anzeigen
+ttAccessoryAllHidden,UI,Tooltip,,,All accessories are hidden (eye at the top),Все аксессуары скрыты (глаз вверху),Alle Accessoires sind ausgeblendet (Auge oben)

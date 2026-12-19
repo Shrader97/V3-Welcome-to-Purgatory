@@ -25,6 +25,13 @@
 				<!-- The slot's name, only while it is empty and the game has no picture for it (XUiC_AccessorySlot.ShowLabel),
 				     so such a slot is not a blank box. Centred: it is the only thing in the cell then. -->
 				<label depth="9" name="slotLabel" pos="3,-30" width="77" height="22" text="" font_size="18" color="[white]" justify="center" overflow="shrinkcontent" effect="outline" effect_distance="1,1" effect_color="0,0,0,200"/>
+				<!-- Show / hide this slot's model on your character (0.11.0). Only on a cell whose item has a model, or
+				     that is hidden. Top right, clear of lockTypeIcon (top left) and the wear bar (bottom). hoverscale is
+				     kept small: the default 1.25 scales the collider too, onto the cell's own click area.
+				     Two buttons, one picture each, and code shows one: changing a shown button's sprite at runtime drew
+				     the old picture again after a tab switch (rig h34c), the two pictures can sit on different atlas pages. -->
+				<button depth="10" name="hideToggle" pos="68,-15" width="24" height="24" pivot="center" style="press" sprite="accessorySlotsEye" hoverscale="1.1" defaultcolor="[white]" hovercolor="[hoverColor]" sound="[paging_click]" snap="false" gamepad_selectable="false" visible="false"/>
+				<button depth="10" name="showToggle" pos="68,-15" width="24" height="24" pivot="center" style="press" sprite="accessorySlotsEyeOff" hoverscale="1.1" defaultcolor="[white]" hovercolor="[hoverColor]" sound="[paging_click]" snap="false" gamepad_selectable="false" visible="false"/>
 			</rect>
 		</accessory_slot>
 	</append>

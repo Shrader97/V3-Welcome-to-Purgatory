@@ -1,4 +1,4 @@
-﻿using GamePath;
+using GamePath;
 using Platform;
 using System;
 using System.Collections.Generic;
@@ -15,20 +15,21 @@ namespace UAI
         private static readonly string Feature = "UtilityAILoggingMin";
         public static void DisplayDebugInformation(Context _context, string prefix = "", string postfix = "")
         {
-            if (!GameManager.IsDedicatedServer)
-            {
-                if (!GamePrefs.GetBool(EnumGamePrefs.DebugMenuShowTasks) || _context.Self.IsDead())
-                {
-                    if (EntityUtilities.GetLeaderOrOwner(_context.Self.entityId) == null)
-                        _context.Self.DebugNameInfo = String.Empty;
-                    else
-                    {
-                        if (string.IsNullOrEmpty(_context.Self.DebugNameInfo))
-                            _context.Self.DebugNameInfo = _context.Self.EntityName;
-                    }
+            // A dedicated server draws no nameplates, so the debug text is never seen there.
+            if (GameManager.IsDedicatedServer)
+                return;
 
-                    return;
+            if (!GamePrefs.GetBool(EnumGamePrefs.DebugMenuShowTasks) || _context.Self.IsDead())
+            {
+                if (EntityUtilities.GetLeaderOrOwner(_context.Self.entityId) == null)
+                    _context.Self.DebugNameInfo = String.Empty;
+                else
+                {
+                    if (string.IsNullOrEmpty(_context.Self.DebugNameInfo))
+                        _context.Self.DebugNameInfo = _context.Self.EntityName;
                 }
+
+                return;
             }
 
             var message = $" ( {_context.Self.entityId} ) {prefix}\n";
@@ -311,6 +312,9 @@ namespace UAI
 
         public static bool CanShoot(EntityAlive sourceEntity, EntityAlive targetEntity, float maxDistance = -1)
         {
+            if (sourceEntity == null || targetEntity == null)
+                return false;
+
             var headPosition = sourceEntity.getHeadPosition();
             var headPosition2 = targetEntity.getHeadPosition();
             var direction = headPosition2 - headPosition;
@@ -414,6 +418,11 @@ namespace UAI
             }
 
             var component = hitRootTransform.GetComponent<EntityAlive>();
+            // A player in a vehicle sits inside the vehicle's collider, and the ray resolves to the
+            // EntityVehicle (itself an EntityAlive). Seeing the vehicle you're riding in is seeing you,
+            // otherwise NPCs lose sight of a driver the moment they're out of point-blank range.
+            if (component != null && component != targetEntity && targetEntity.AttachedToEntity == component)
+                component = targetEntity;
             if (component == null || !component.IsAlive() || targetEntity != component)
             {
                 AdvLogging.DisplayLog(AdvFeatureClass, Feature, $"\tSource sees something, but it's not an entity alive, and or it's dead, or its not the same target. False");
@@ -523,6 +532,14 @@ namespace UAI
         private static readonly List<Entity> _enemySearchBuffer = new List<Entity>();
 
         public static bool IsEnemyNearby(EntityAlive self, float distance = 20f)
+            => IsEnemyNearby(self, distance, false);
+
+        /// <summary>
+        /// As <see cref="IsEnemyNearby(EntityAlive, float)"/>; with <paramref name="ignoreSleepers"/>
+        /// an enemy that is still asleep does not count (a woken one does). EnemyNotNear passes it
+        /// when AdvancedNPCFeatures / IgnoreSleepingEnemies is on.
+        /// </summary>
+        public static bool IsEnemyNearby(EntityAlive self, float distance, bool ignoreSleepers)
         {
             // Do we have a revenge target at any distance? If so, stay paranoid.
             var revengeTarget = self.GetRevengeTarget();
@@ -530,7 +547,8 @@ namespace UAI
                 return true;
 
             // Search in the bounds area to find hostile entities.
-            var bb = new Bounds(self.position, new Vector3(distance, distance, distance));
+            // Bounds takes the full size, so twice the distance reaches distance each way.
+            var bb = new Bounds(self.position, new Vector3(distance, distance, distance) * 2f);
 
             _enemySearchBuffer.Clear();
             self.world.GetEntitiesInBounds(typeof(EntityAlive), bb, _enemySearchBuffer);
@@ -540,6 +558,7 @@ namespace UAI
                 if (x == null) continue;
                 if (x == self) continue;
                 if (x.IsDead()) continue;
+                if (ignoreSleepers && x.IsSleeping) continue;
 
                 // Check to see if they are our enemy first, before deciding if we should see them.
                 if (!EntityTargetingUtilities.IsEnemy(self, x)) continue;
@@ -1021,6 +1040,8 @@ namespace UAI
             UAIPackage package,
             XElement element)
         {
+            // An XML reload builds new package and action objects: drop the old factories.
+            _filterFactories.Clear();
             var key = GetKey(package, null);
             if (key != null)
                 _storedElements[key] = element;
@@ -1044,6 +1065,8 @@ namespace UAI
             UAIAction action,
             XElement element)
         {
+            // An XML reload builds new package and action objects: drop the old factories.
+            _filterFactories.Clear();
             var key = GetKey(package, action);
             if (key != null)
                 _storedElements[key] = element;
@@ -1081,11 +1104,61 @@ namespace UAI
             return $"{package?.Name}-{action?.Name}";
         }
 
+        // The filter factory per (package, action, attribute): the key string, the XML read,
+        // the type lookup by name and the constructor lookup happen once; a miss (no filter
+        // attribute, an unknown filter) is cached too, as null. Cleared by StoreAttributes,
+        // since an XML reload builds new package and action objects.
+        private static readonly Dictionary<(UAIPackage, UAIAction, string), Func<EntityAlive, object>> _filterFactories =
+            new Dictionary<(UAIPackage, UAIAction, string), Func<EntityAlive, object>>();
+
+        // One built filter per entity and (package, action, attribute). Every filter holds only
+        // a readonly reference to the entity it was built for, so a reused one answers exactly as
+        // a new one would. Keyed by entity id and checked against the live entity on every read
+        // (ids are reused); an entity's entry is dropped when it unloads (ForgetEntityFilters).
+        private sealed class EntityFilters
+        {
+            public EntityAlive Owner;
+            public readonly Dictionary<(UAIPackage, UAIAction, string), object> Filters =
+                new Dictionary<(UAIPackage, UAIAction, string), object>();
+        }
+
+        private static readonly Dictionary<int, EntityFilters> _filtersByEntity = new Dictionary<int, EntityFilters>();
+
         private static IUAITargetFilter<T> GetTargetFilter<T>(
             UAIPackage package,
             UAIAction action,
             EntityAlive self,
             string attribute)
+        {
+            var cacheKey = (package, action, attribute);
+            if (!_filterFactories.TryGetValue(cacheKey, out var factory))
+            {
+                factory = BuildFilterFactory(package, action, attribute);
+                _filterFactories[cacheKey] = factory;
+            }
+
+            if (factory == null)
+                return null;
+
+            if (self == null)
+                return factory(null) as IUAITargetFilter<T>;
+
+            if (!_filtersByEntity.TryGetValue(self.entityId, out var perEntity) || !ReferenceEquals(perEntity.Owner, self))
+            {
+                perEntity = new EntityFilters { Owner = self };
+                _filtersByEntity[self.entityId] = perEntity;
+            }
+
+            if (!perEntity.Filters.TryGetValue(cacheKey, out var filter))
+            {
+                filter = factory(self);
+                perEntity.Filters[cacheKey] = filter;
+            }
+
+            return filter as IUAITargetFilter<T>;
+        }
+
+        private static Func<EntityAlive, object> BuildFilterFactory(UAIPackage package, UAIAction action, string attribute)
         {
             var key = GetKey(package, action);
             if (key == null)
@@ -1105,7 +1178,21 @@ namespace UAI
             if (type == null)
                 return null;
 
-            return Activator.CreateInstance(type, new object[] {self}) as IUAITargetFilter<T>;
+            var ctor = type.GetConstructor(new[] { typeof(EntityAlive) });
+            if (ctor == null)
+                return null;
+
+            return entity => ctor.Invoke(new object[] { entity });
+        }
+
+        // An entity's built filters go with it (the Entity.OnEntityUnload postfix in
+        // Harmony/UtilityAI/UAIPackage.cs: the end of every removal).
+        internal static void ForgetEntityFilters(Entity entity)
+        {
+            if (entity == null)
+                return;
+            if (_filtersByEntity.TryGetValue(entity.entityId, out var perEntity) && ReferenceEquals(perEntity.Owner, entity))
+                _filtersByEntity.Remove(entity.entityId);
         }
 
         private static readonly string EntityFilterAttribute = "entity_filter";

@@ -14,8 +14,10 @@ public class SCoreModEvents {
         ModletChecks();
         ModEvents.GameStartDone.RegisterHandler(CheckExternalParticles);
         ModEvents.GameStartDone.RegisterHandler(EntityPool);
+        ModEvents.GameStartDone.RegisterHandler(SCoreConstants.Load);
         ModEvents.GameStartDone.RegisterHandler(HarvestManager.Load);
         ModEvents.GameShutdown.RegisterHandler(new ModEvents.ModEventHandlerDelegate<ModEvents.SGameShutdownData>(HarvestManager.Save));
+        ModEvents.PlayerDisconnected.RegisterHandler(HarvestManager.OnPlayerDisconnected);
 
         VersionCheck.LoadConfig();
         ModEvents.GameStartDone.RegisterHandler(VersionCheck.OnGameStartDone);
@@ -24,6 +26,8 @@ public class SCoreModEvents {
         ModEvents.PlayerSpawnedInWorld.RegisterHandler(AddTriggeredEvents);
 
         SCoreEntityKilled.Init();
+        POIOutpostManager.Init();
+        QuestPOIVariantSync.Init();
 
         // When player starts a game
         // ModEvents.GameShutdown.RegisterHandler(new Action(FireManager.Instance.CleanUp));

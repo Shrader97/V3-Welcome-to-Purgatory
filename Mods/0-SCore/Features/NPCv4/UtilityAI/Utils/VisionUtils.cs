@@ -104,6 +104,11 @@ namespace UAI
             }
 
             var component = hitRoot.GetComponent<EntityAlive>();
+            // A player in a vehicle sits inside the vehicle's collider, and the ray resolves to the
+            // EntityVehicle (itself an EntityAlive). Seeing the vehicle you're riding in is seeing you,
+            // otherwise NPCs lose sight of a driver the moment they're out of point-blank range.
+            if (component != null && component != targetEntity && targetEntity.AttachedToEntity == component)
+                component = targetEntity;
             if (component == null || !component.IsAlive() || targetEntity != component)
             {
                 AdvLogging.DisplayLog(AdvFeatureClass, Feature,
@@ -173,6 +178,9 @@ namespace UAI
 
         public static bool CanShoot(EntityAlive sourceEntity, EntityAlive targetEntity, float maxDistance = -1f)
         {
+            if (sourceEntity == null || targetEntity == null)
+                return false;
+
             var headPos   = sourceEntity.getHeadPosition();
             var headPos2  = targetEntity.getHeadPosition();
             var direction = headPos2 - headPos;
@@ -250,6 +258,14 @@ namespace UAI
             => IsEnemyNearby(context.Self, distance);
 
         public static bool IsEnemyNearby(EntityAlive self, float distance = AIConstants.DefaultNearbySearchRadius)
+            => IsEnemyNearby(self, distance, false);
+
+        /// <summary>
+        /// As <see cref="IsEnemyNearby(EntityAlive, float)"/>; with <paramref name="ignoreSleepers"/>
+        /// an enemy that is still asleep does not count (a woken one does). EnemyNotNearV4 passes it
+        /// when AdvancedNPCFeatures / IgnoreSleepingEnemies is on.
+        /// </summary>
+        public static bool IsEnemyNearby(EntityAlive self, float distance, bool ignoreSleepers)
         {
             // A revenge target at any distance keeps the entity on alert.
             var revengeTarget = self.GetRevengeTarget();
@@ -259,13 +275,16 @@ namespace UAI
             var buffer = NPCFrameCache.EntityBuffer;
             buffer.Clear();
 
-            var bounds = new Bounds(self.position, new Vector3(distance, distance, distance));
+            // Bounds takes the full size, so twice the distance reaches distance each way.
+            var bounds = new Bounds(self.position, new Vector3(distance, distance, distance) * 2f);
             self.world.GetEntitiesInBounds(typeof(EntityAlive), bounds, buffer);
 
             for (var i = buffer.Count - 1; i >= 0; i--)
             {
                 var other = buffer[i] as EntityAlive;
                 if (other == null || other == self || other.IsDead())
+                    continue;
+                if (ignoreSleepers && other.IsSleeping)
                     continue;
 
                 if (!EntityTargetingUtilities.IsEnemy(self, other))

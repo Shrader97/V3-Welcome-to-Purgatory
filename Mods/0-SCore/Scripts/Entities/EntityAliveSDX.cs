@@ -1386,6 +1386,8 @@ public class EntityAliveSDX : EntityTrader, IEntityOrderReceiverSDX, IEntityAliv
         if (isHirable)
             LeaderUpdate();
 
+        NPCNeeds.PeriodicCheck(this);
+
         CheckStuck();
 
         // SetupAutoPathingBlocks();
@@ -1411,10 +1413,14 @@ public class EntityAliveSDX : EntityTrader, IEntityOrderReceiverSDX, IEntityAliv
         // To catch a null ref.
         try
         {
+            // The trader tick turns the root hitbox back on and may delete this NPC near a trader.
+            NPCTraderTickFixes.BeforeTraderTick(this);
             base.OnUpdateLive();
             if (IsDead()) return;
             // Potential work around for NPC stuck for 3 seconds in crouch after being stunned
-            if (bodyDamage.CurrentStun is EnumEntityStunType.Getup or EnumEntityStunType.Prone)
+            // physicsCapsuleCollider is null on models without an upright capsule (four-legged pets),
+            // and PhysicsSetHeight dereferences it.
+            if (physicsCapsuleCollider != null && bodyDamage.CurrentStun is EnumEntityStunType.Getup or EnumEntityStunType.Prone)
             {
                 SetHeight(this.physicsBaseHeight);
             }
@@ -1580,6 +1586,8 @@ public class EntityAliveSDX : EntityTrader, IEntityOrderReceiverSDX, IEntityAliv
 
     public override void OnEntityUnload()
     {
+        NPCTraderTickFixes.Forget(entityId);
+        NPCMeleeReach.Forget(entityId);
         // Removing a companion refreshes the HUD list. On exit the HUD can already be gone, and an
         // exception here propagates into World.UnloadWorld and aborts the whole world unload
         // (seen as "Disconnecting failed" followed by a crash on exit). Never let it escape.
@@ -1765,8 +1773,13 @@ public class EntityAliveSDX : EntityTrader, IEntityOrderReceiverSDX, IEntityAliv
     {
         if (target == null) return false;
 
-        if (EntityUtilities.GetCurrentOrder(entityId) == EntityUtilities.Orders.Stay) return false;
-        if (EntityUtilities.GetCurrentOrder(entityId) == EntityUtilities.Orders.Guard) return false;
+        // Stay, Guard and Patrol all mean "left there on purpose" - never gather them to the player
+        // (Respawn runs on world load and on leaving a vehicle). Wander counts too, but only when it
+        // was set explicitly: GetCurrentOrder also returns Wander for an entity with no order cvar.
+        var order = EntityUtilities.GetCurrentOrder(entityId);
+        if (order == EntityUtilities.Orders.Stay || order == EntityUtilities.Orders.Guard ||
+            order == EntityUtilities.Orders.Patrol) return false;
+        if (order == EntityUtilities.Orders.Wander && Buffs.HasCustomVar("CurrentOrder")) return false;
 
         var target2i = new Vector2(target.position.x, target.position.z);
         var mine2i = new Vector2(position.x, position.z);
@@ -2363,7 +2376,7 @@ public class EntityAliveSDX : EntityTrader, IEntityOrderReceiverSDX, IEntityAliv
 
     public Vector3i dropCorpseBlock()
     {
-        if (lootContainer != null && lootContainer.IsUserAccessing())
+        if (lootContainer != null && StorageLockUtils.IsOpenInLocalLootWindow(lootContainer))
         {
             return Vector3i.zero;
         }

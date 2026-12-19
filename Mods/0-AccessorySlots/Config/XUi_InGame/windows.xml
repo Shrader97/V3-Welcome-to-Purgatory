@@ -22,24 +22,45 @@
 
 	Two sections, each a heading over a grid: Accessory Slots' own slots (always shown, so players see the
 	jewelry slots are there for mods to fill), then other mods' slots (shown once an item uses them). Each grid
-	is a fixed pool of cells (XUi is built once at startup, before the world's slots are known).
-	XUiC_AccessoryPanel binds the shown ones on open, hides the rest and stacks the sections - the positions
-	below are overwritten at runtime; hide_inactive closes the gaps. The two share 6 rows (the tab is 561 high).
+	is a fixed pool of cells (XUi is built once at startup, before the world's slots are known): 72 for our own
+	slots (necklace, bracelet and ring at the 24-per-slot maximum), 96 for other mods'. XUiC_AccessoryPanel binds
+	the shown ones on open, hides the rest and stacks the sections - the positions below are overwritten at
+	runtime; hide_inactive closes the gaps.
+
+	Both sections sit in one scrollview, laid out the way vanilla's 3.3+ backpack is (windowBackpack: an
+	on_scroll rect holding a defaultscrollbar and a scrollview of item cells), so a tab with more than 6 rows of
+	slots (the tab is 561 high) scrolls. The bar shows only when there is something to scroll to. Only the
+	attributes 3.2's XUiV_ScrollView knows are used (showcondition, maxboundsdepth and resetpositiononopen came
+	in 3.3). The game's own scrollbar template, never a hand-written <scrollbar>: its child sprites were renamed
+	at 3.3 and a wrong name throws while the UI loads. The colours are the backpack's; 3.2 ignores them.
+	On 3.3+ the tab is 340 wide and the bar sits beside the 4 columns (326); 3.2's tab is 327, so there the bar,
+	when it shows, covers the right edge of the last column.
+	The scrollview starts 8 below the tab bar: NGUI lines the top of the content up with the top of the clip, so
+	the first heading's own offset is lost and it sat against the tab icons (Kenny wanted it off them, 2026-09-18).
+	Six rows still fit without scrolling (548 of content in a 553 clip).
 	A grid id must not be "badgeSlots" or "clothingSlots": XUiC_EquipmentStackGrid claims cells under
 	those ids and indexes them into the 12-wide Equipment arrays.
 -->
 <config>
 	<append xpath="/windows/window[@name='CharacterFrameWindow']//rect[@name='tabsContents']">
 		<rect controller="TabSelectorTab" tab_key="accessories" tab_caption_key="lblAccessoriesTab" tab_sprite="accessorySlotsTab">
-			<rect name="accessoryPanel" controller="AccessorySlots.XUiC_AccessoryPanel, AccessorySlots">
-				<label name="builtinHeading" depth="2" pos="6,-8" width="312" height="22" font_size="20" color="[white]" justify="left" effect="outline" effect_distance="1,1" effect_color="0,0,0,200" text_key="lblAccessorySectionBuiltin"/>
-				<grid name="accessorySlots" pos="0,-28" rows="3" cols="4" cell_width="81" cell_height="83" repeat_content="true" hide_inactive="true" arrangement="horizontal">
-					<accessory_slot />
-				</grid>
-				<label name="otherHeading" depth="2" pos="6,-121" width="312" height="22" font_size="20" color="[white]" justify="left" effect="outline" effect_distance="1,1" effect_color="0,0,0,200" text_key="lblAccessorySectionOther"/>
-				<grid name="otherAccessorySlots" pos="0,-141" rows="5" cols="4" cell_width="81" cell_height="83" repeat_content="true" hide_inactive="true" arrangement="horizontal">
-					<accessory_slot />
-				</grid>
+			<rect name="accessoryPanel" controller="AccessorySlots.XUiC_AccessoryPanel, AccessorySlots" on_scroll="true" snap="false" gamepad_selectable="false">
+				<defaultscrollbar thumb_color_hover="[hoverColor]" thumb_color_active="[white]" thumb_color_inactive="[darkGrey]" border_color_active="[black]" border_color_inactive="[black]" background_color_active="[mediumGrey]" background_color_inactive="[mediumGrey]" />
+				<scrollview name="accessoryScroll" pos="0,-8" width="${parentinnerwidth}" height="${parentinnerheight-8}" depth="2">
+					<label name="builtinHeading" depth="2" pos="6,-8" width="312" height="22" font_size="20" color="[white]" justify="left" effect="outline" effect_distance="1,1" effect_color="0,0,0,200" text_key="lblAccessorySectionBuiltin"/>
+					<!-- Hide / show every accessory model at once (0.11.0); kept beside the first shown heading at runtime.
+					     Each cell's own eye keeps its setting underneath, so showing them again brings back that look. -->
+					<!-- Two buttons, one picture each (see the cell's eye in templates.xml): hide all / show them again. -->
+					<button name="hideAllToggle" depth="3" pos="300,-19" width="24" height="24" pivot="center" style="press" sprite="accessorySlotsEye" hoverscale="1.1" defaultcolor="[white]" hovercolor="[hoverColor]" sound="[paging_click]" snap="false" gamepad_selectable="false" visible="false"/>
+					<button name="showAllToggle" depth="3" pos="300,-19" width="24" height="24" pivot="center" style="press" sprite="accessorySlotsEyeOff" hoverscale="1.1" defaultcolor="[white]" hovercolor="[hoverColor]" sound="[paging_click]" snap="false" gamepad_selectable="false" visible="false"/>
+					<grid name="accessorySlots" pos="0,-28" rows="18" cols="4" cell_width="81" cell_height="83" repeat_content="true" hide_inactive="true" arrangement="horizontal">
+						<accessory_slot />
+					</grid>
+					<label name="otherHeading" depth="2" pos="6,-121" width="312" height="22" font_size="20" color="[white]" justify="left" effect="outline" effect_distance="1,1" effect_color="0,0,0,200" text_key="lblAccessorySectionOther"/>
+					<grid name="otherAccessorySlots" pos="0,-141" rows="24" cols="4" cell_width="81" cell_height="83" repeat_content="true" hide_inactive="true" arrangement="horizontal">
+						<accessory_slot />
+					</grid>
+				</scrollview>
 			</rect>
 		</rect>
 	</append>
