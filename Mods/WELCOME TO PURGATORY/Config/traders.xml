@@ -42,9 +42,9 @@
     </append>
 		
 	<append xpath="//trader_item_group[@name='groupRangedAll']">
-		<item name="gunT0GrenadeLauncher" quality="1,5" />
-		<item name="gunT1GrenadeLauncher" quality="1,5" prob="0.4"/>
-		<item name="gunT3GrenadeLauncher" quality="1,5" prob="0.2"/>
+		<item name="gunT0GrenadeLauncher" quality="1,12" />
+		<item name="gunT1GrenadeLauncher" quality="1,12" prob="0.4"/>
+		<item name="gunT3GrenadeLauncher" quality="1,12" prob="0.2"/>
 	</append>
 
 	<append xpath="//trader_item_group[@name='ammoSupplies']">
@@ -58,4 +58,365 @@
 
 
 
+
+
+	<!-- Tier 12: trader stage templates gain quality 7-12 rows -->
+	<remove xpath="/traders/traderstage_templates"/>
+	<append xpath="/traders">
+	<traderstage_templates>
+		<traderstage_template name="baseTier0">
+			<entry min="1" max="999999" quality="0"/>
+			<entry min="999999" max="999999" quality="1"/>
+			<entry min="1" max="10" quality="2"/>
+			<entry min="5" max="15" quality="3"/>
+			<entry min="10" max="20" quality="4"/>
+			<entry min="15" max="20" quality="5"/>
+			<entry min="20" max="25" quality="6"/>
+			<entry min="25" max="30" quality="7"/>
+			<entry min="30" max="35" quality="8"/>
+			<entry min="35" max="40" quality="9"/>
+			<entry min="40" max="45" quality="10"/>
+			<entry min="45" max="50" quality="11"/>
+			<entry min="50" max="55" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="baseTier1">
+			<entry min="1" max="999999" quality="0"/>
+			<entry min="15" max="40" quality="1"/>
+			<entry min="30" max="50" quality="2"/>
+			<entry min="40" max="60" quality="3"/>
+			<entry min="50" max="70" quality="4"/>
+			<entry min="60" max="70" quality="5"/>
+			<entry min="70" max="80" quality="6"/>
+			<entry min="80" max="90" quality="7"/>
+			<entry min="90" max="100" quality="8"/>
+			<entry min="100" max="110" quality="9"/>
+			<entry min="110" max="120" quality="10"/>
+			<entry min="120" max="130" quality="11"/>
+			<entry min="130" max="140" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="baseTier2">
+			<entry min="1" max="999999" quality="0"/>
+			<entry min="50" max="999999" quality="1"/>
+			<entry min="50" max="999999" quality="2"/>
+			<entry min="50" max="999999" quality="3"/>
+			<entry min="50" max="999999" quality="4"/>
+			<entry min="50" max="999999" quality="5"/>
+			<entry min="50" max="999999" quality="6"/>
+			<entry min="50" max="999999" quality="7"/>
+			<entry min="50" max="999999" quality="8"/>
+			<entry min="50" max="999999" quality="9"/>
+			<entry min="50" max="999999" quality="10"/>
+			<entry min="50" max="999999" quality="11"/>
+			<entry min="50" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="baseTier3">
+			<entry min="1" max="999999" quality="0"/>
+			<entry min="100" max="999999" quality="1"/>
+			<entry min="100" max="999999" quality="2"/>
+			<entry min="100" max="999999" quality="3"/>
+			<entry min="100" max="999999" quality="4"/>
+			<entry min="100" max="999999" quality="5"/>
+			<entry min="100" max="999999" quality="6"/>
+			<entry min="100" max="999999" quality="7"/>
+			<entry min="100" max="999999" quality="8"/>
+			<entry min="100" max="999999" quality="9"/>
+			<entry min="100" max="999999" quality="10"/>
+			<entry min="100" max="999999" quality="11"/>
+			<entry min="100" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="midTier0">
+			<entry min="10" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="midTier1">
+			<entry min="20" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="midTier2">
+			<entry min="30" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="midTier3">
+			<entry min="40" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="ammoTier1">
+			<entry min="1" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="ammoTier2">
+			<entry min="25" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="ammoTier3">
+			<entry min="55" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="arrowsTier0">
+			<entry min="1" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="arrowsTier1">
+			<entry min="10" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="arrowsTier2">
+			<entry min="25" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="arrowsTier3">
+			<entry min="40" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="arrowsTier4">
+			<entry min="55" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="bowsTier0">
+			<entry min="999999" max="999999" quality="1"/>
+			<entry min="1" max="10" quality="2"/>
+			<entry min="5" max="15" quality="3"/>
+			<entry min="10" max="25" quality="4"/>
+			<entry min="15" max="25" quality="5"/>
+			<entry min="20" max="30" quality="6"/>
+			<entry min="25" max="35" quality="7"/>
+			<entry min="30" max="40" quality="8"/>
+			<entry min="35" max="45" quality="9"/>
+			<entry min="40" max="50" quality="10"/>
+			<entry min="45" max="55" quality="11"/>
+			<entry min="50" max="60" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="bowsTier1">
+			<entry min="15" max="25" quality="1"/>
+			<entry min="20" max="30" quality="2"/>
+			<entry min="25" max="35" quality="3"/>
+			<entry min="30" max="40" quality="4"/>
+			<entry min="35" max="50" quality="5"/>
+			<entry min="40" max="60" quality="6"/>
+			<entry min="45" max="70" quality="7"/>
+			<entry min="50" max="80" quality="8"/>
+			<entry min="55" max="90" quality="9"/>
+			<entry min="60" max="100" quality="10"/>
+			<entry min="65" max="110" quality="11"/>
+			<entry min="70" max="120" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="bowsTier2">
+			<entry min="30" max="50" quality="1"/>
+			<entry min="40" max="60" quality="2"/>
+			<entry min="50" max="70" quality="3"/>
+			<entry min="60" max="999999" quality="4"/>
+			<entry min="70" max="999999" quality="5"/>
+			<entry min="80" max="999999" quality="6"/>
+			<entry min="90" max="999999" quality="7"/>
+			<entry min="100" max="999999" quality="8"/>
+			<entry min="110" max="999999" quality="9"/>
+			<entry min="120" max="999999" quality="10"/>
+			<entry min="130" max="999999" quality="11"/>
+			<entry min="140" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="bowsTier3">
+			<entry min="50" max="70" quality="1"/>
+			<entry min="60" max="80" quality="2"/>
+			<entry min="70" max="90" quality="3"/>
+			<entry min="80" max="999999" quality="4"/>
+			<entry min="90" max="999999" quality="5"/>
+			<entry min="100" max="999999" quality="6"/>
+			<entry min="110" max="999999" quality="7"/>
+			<entry min="120" max="999999" quality="8"/>
+			<entry min="130" max="999999" quality="9"/>
+			<entry min="140" max="999999" quality="10"/>
+			<entry min="150" max="999999" quality="11"/>
+			<entry min="160" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="modsTier1">
+			<entry min="1" max="999999" quality="0"/>
+			<entry min="1" max="999999" quality="1"/>
+			<entry min="5" max="999999" quality="2"/>
+			<entry min="10" max="999999" quality="3"/>
+			<entry min="15" max="999999" quality="4"/>
+			<entry min="20" max="999999" quality="5"/>
+			<entry min="25" max="999999" quality="6"/>
+			<entry min="30" max="999999" quality="7"/>
+			<entry min="35" max="999999" quality="8"/>
+			<entry min="40" max="999999" quality="9"/>
+			<entry min="45" max="999999" quality="10"/>
+			<entry min="50" max="999999" quality="11"/>
+			<entry min="55" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="modsTier2">
+			<entry min="20" max="999999" quality="0"/>
+			<entry min="20" max="999999" quality="1"/>
+			<entry min="25" max="999999" quality="2"/>
+			<entry min="30" max="999999" quality="3"/>
+			<entry min="35" max="999999" quality="4"/>
+			<entry min="40" max="999999" quality="5"/>
+			<entry min="45" max="999999" quality="6"/>
+			<entry min="50" max="999999" quality="7"/>
+			<entry min="55" max="999999" quality="8"/>
+			<entry min="60" max="999999" quality="9"/>
+			<entry min="65" max="999999" quality="10"/>
+			<entry min="70" max="999999" quality="11"/>
+			<entry min="75" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="modsTier3">
+			<entry min="40" max="999999" quality="0"/>
+			<entry min="40" max="999999" quality="1"/>
+			<entry min="45" max="999999" quality="2"/>
+			<entry min="50" max="999999" quality="3"/>
+			<entry min="55" max="999999" quality="4"/>
+			<entry min="60" max="999999" quality="5"/>
+			<entry min="65" max="999999" quality="6"/>
+			<entry min="70" max="999999" quality="7"/>
+			<entry min="75" max="999999" quality="8"/>
+			<entry min="80" max="999999" quality="9"/>
+			<entry min="85" max="999999" quality="10"/>
+			<entry min="90" max="999999" quality="11"/>
+			<entry min="95" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="clothingTier1">
+			<entry min="1" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="clothingTier2">
+			<entry min="25" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="clothingTier3">
+			<entry min="55" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="electricTier1">
+			<entry min="1" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="electricTier2">
+			<entry min="25" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="electricTier3">
+			<entry min="55" max="999999" quality="0"/>
+			<entry min="45" max="999999" quality="1"/>
+			<entry min="55" max="999999" quality="2"/>
+			<entry min="65" max="999999" quality="3"/>
+			<entry min="75" max="999999" quality="4"/>
+			<entry min="85" max="999999" quality="5"/>
+			<entry min="95" max="999999" quality="6"/>
+			<entry min="105" max="999999" quality="7"/>
+			<entry min="115" max="999999" quality="8"/>
+			<entry min="125" max="999999" quality="9"/>
+			<entry min="135" max="999999" quality="10"/>
+			<entry min="145" max="999999" quality="11"/>
+			<entry min="155" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier0">
+			<entry min="1" max="50" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier1">
+			<entry min="25" max="75" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier2">
+			<entry min="50" max="100" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier3">
+			<entry min="75" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier4">
+			<entry min="100" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="vehicleTier5">
+			<entry min="150" max="999999" quality="0"/>
+		</traderstage_template>
+		<traderstage_template name="armorTier1">
+			<entry min="999999" max="999999" quality="0"/>
+			<entry min="1" max="50" quality="1"/>
+			<entry min="10" max="75" quality="2"/>
+			<entry min="25" max="999999" quality="3"/>
+			<entry min="50" max="999999" quality="4"/>
+			<entry min="75" max="999999" quality="5"/>
+			<entry min="100" max="999999" quality="6"/>
+			<entry min="125" max="999999" quality="7"/>
+			<entry min="150" max="999999" quality="8"/>
+			<entry min="175" max="999999" quality="9"/>
+			<entry min="200" max="999999" quality="10"/>
+			<entry min="225" max="999999" quality="11"/>
+			<entry min="250" max="999999" quality="12"/>
+		</traderstage_template>
+		<traderstage_template name="qualityItems">
+			<entry min="999999" max="999999" quality="0"/>
+			<entry min="1" max="50" quality="1"/>
+			<entry min="10" max="75" quality="2"/>
+			<entry min="25" max="999999" quality="3"/>
+			<entry min="50" max="999999" quality="4"/>
+			<entry min="75" max="999999" quality="5"/>
+			<entry min="100" max="999999" quality="6"/>
+			<entry min="125" max="999999" quality="7"/>
+			<entry min="150" max="999999" quality="8"/>
+			<entry min="175" max="999999" quality="9"/>
+			<entry min="200" max="999999" quality="10"/>
+			<entry min="225" max="999999" quality="11"/>
+			<entry min="250" max="999999" quality="12"/>
+		</traderstage_template>
+	</traderstage_templates>
+	</append>
+
+	<!-- Tier 12: trader item quality ranges 1-6 -> 1-12, 2-6 -> 2-12 -->
+	<setattribute xpath="//trader_item_groups//item[@quality='1,6']" name="quality">1,12</setattribute>
+	<setattribute xpath="//trader_item_groups//item[@quality='2,6']" name="quality">2,12</setattribute>
+
+    <!-- Tier 12: quality ranges for tiered item mods and tools that had no quality attribute -->
+    <setattribute xpath="//trader_item_groups//item[@name='meleeToolRepairT3Nailgun' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorBandolier' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorCigar' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorInsulatedLinerT1' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorInsulatedLinerT2' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorInsulatedLinerT3' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArmorTreasureHunter' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modArrowReload' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modFacialPiercings' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modFuelTankLarge' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modFuelTankSmall' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunBowPolymerString' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunCrippleEm' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunDrumMagazineExtender' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunMagazineExtender' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunMeleeRadRemover' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunMeleeTheHunter' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modGunShotgunTubeExtenderMagazine' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modLightWeight' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeBunkerBuster' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeClubBarbedWire' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeClubBurningShaft' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeClubMetalSpikes' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeDiamondTip' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeErgonomicGrip' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeFiremansAxeMod' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeFortifyingGrip' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeGraveDigger' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeIronBreaker' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeSerratedBlade' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeStructuralBrace' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeTemperedBlade' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeWeightedHead' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modMeleeWoodSplitter' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modSpeedLoader' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modVehicleFuelSaver' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='modVehicleReserveFuelTank' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='toolAnvil' and not(@quality)]" name="quality">1,12</setattribute>
+    <setattribute xpath="//trader_item_groups//item[@name='toolBellows' and not(@quality)]" name="quality">1,12</setattribute>
+    <!-- Tier 12: toolCookingPot quality 7-12 in cookingPotsAll -->
+    <append xpath="//trader_item_group[@name='cookingPotsAll']">
+        <item name="toolCookingPot" quality="7"/>
+        <item name="toolCookingPot" quality="8"/>
+        <item name="toolCookingPot" quality="9"/>
+        <item name="toolCookingPot" quality="10"/>
+        <item name="toolCookingPot" quality="11"/>
+        <item name="toolCookingPot" quality="12"/>
+    </append>
+    <!-- Tier 12: solarCell quality 7-12 in traderSolarCells -->
+    <append xpath="//trader_item_group[@name='traderSolarCells']">
+        <item name="solarCell" quality="7"/>
+        <item name="solarCell" quality="8"/>
+        <item name="solarCell" quality="9"/>
+        <item name="solarCell" quality="10"/>
+        <item name="solarCell" quality="11"/>
+        <item name="solarCell" quality="12"/>
+    </append>
+
+
+
+	<!-- ===== merged from zzMrCaveman - Special Candies ===== -->
+
+    <append xpath="/traders/trader_item_groups/trader_item_group[@name='foodCandy']">
+        <item name="drugRockCrushers" count="0,3" prob="0.5"/>
+        <item name="drugBoostRange" count="0,3" prob="0.5"/>
+        <item name="drugLeeching" count="0,3" prob="0.5"/>
+        <item name="drugFasty" count="0,3" prob="0.5"/>
+        <item name="drugManofSteel" count="0,3" prob="0.5"/>
+        <item name="DrugResourceful" count="0,3" prob="0.5"/>
+        <item name="drugHeadShotxp-bonus" count="0,3" prob="0.5"/>
+    </append>
+	<!-- ===== end zzMrCaveman - Special Candies ===== -->
 </configs>

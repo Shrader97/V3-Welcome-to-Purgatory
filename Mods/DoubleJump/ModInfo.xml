@@ -2,9 +2,9 @@
 <xml>
     <Name value="DoubleJump"/>
 	<DisplayName value="DoubleJump"/>
-    <Description value="Added DoubleJump"/>
+    <Description value="Added DoubleJump and mythical Triple Jump, with a custom Kangaroo perk in the Strength tree"/>
     <Author value="igor"/>
-    <Version value="1.0.0.0"/>
+    <Version value="1.1.0.0"/>
 	<Website value="https://ko-fi.com/s/b84b545a13"/>
 	<SkipWithAntiCheat value="false" />
 </xml>

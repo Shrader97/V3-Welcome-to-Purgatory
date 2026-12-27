@@ -1,4 +1,149 @@
 <configs>
+	<!-- ===== merged from MortalTrader ===== -->
+	<!-- Top-tier chest loot (the same group used by the highest tier POI chests) -->
+	<append xpath="/lootcontainers">
+		<lootcontainer name="traderCorpse" count="1" size="8,6" sound_open="UseActions/open_backpack" sound_close="UseActions/close_backpack" open_time="1" loot_quality_template="qualBaseTemplate" destroy_on_close="empty">
+			<item group="groupHardenedChestT5"/>
+		</lootcontainer>
+	</append>
+	<!-- ===== end MortalTrader ===== -->
+
+	<!-- ===== merged from QuestTier10 ===== -->
+
+	<!-- Tier 7 to 10 infested cache loot tables.
+
+	     Each tier is a copy of the vanilla tier 5 infested cache table (groupInfestedT5)
+	     with more ammo, more bundles and mods, a legendary parts chance, and new
+	     max quality (quality 6) weapons. Every tier is better than the tier below it.
+
+	     The loot containers (infestedT7 to infestedT10) are used by the blocks
+	     cntQuestInfestedT7 to cntQuestInfestedT10 in blocks.xml. -->
+	<append xpath="/lootcontainers">
+
+		<!-- Quality 6 weapons and tools for the tier 7 to 10 caches.
+		     Same item list as the vanilla quality 5 group (groupInfestedT5MeleeRanged),
+		     but with the quality 6 template. -->
+		<lootgroup name="groupInfestedEliteMeleeRanged" loot_quality_template="qualTwitchT6Template">
+			<item name="meleeWpnSpearT3SteelSpear"/>
+			<item name="meleeWpnClubT3SteelClub"/>
+			<item name="meleeWpnSledgeT3SteelSledgehammer"/>
+			<item name="meleeWpnKnucklesT3SteelKnuckles"/>
+			<item name="meleeWpnBladeT3Machete"/>
+			<item name="meleeWpnBatonT2StunBaton"/>
+			<item name="meleeToolAxeT2SteelAxe"/>
+			<item name="meleeToolPickT2SteelPickaxe"/>
+			<item name="meleeToolShovelT2SteelShovel"/>
+			<item name="meleeToolAxeT3Chainsaw"/>
+			<item name="meleeToolPickT3Auger"/>
+			<item name="meleeToolRepairT3Nailgun"/>
+			<item name="meleeToolSalvageT3ImpactDriver"/>
+			<item name="gunBowT3CompoundCrossbow"/>
+			<item name="gunRifleT2LeverActionRifle"/>
+			<item name="gunMGT2TacticalAR"/>
+			<item name="gunShotgunT2PumpShotgun"/>
+			<item name="gunHandgunT2Magnum44"/>
+			<item name="gunRifleT3SniperRifle"/>
+			<item name="gunExplosivesT3RocketLauncher"/>
+			<item name="gunShotgunT3AutoShotgun"/>
+			<item name="gunMGT3M60"/>
+			<item name="gunHandgunT3SMG5"/>
+			<item name="gunHandgunT3DesertVulture"/>
+			<item name="gunBotT3JunkDrone"/>
+			<item name="gunBotT2JunkTurret"/>
+			<item name="gunBotT1JunkSledge"/>
+		</lootgroup>
+
+		<!-- Tier 7 infested cache loot (red cache). -->
+		<lootgroup name="groupInfestedT7" count="all">
+			<item group="groupAmmoMunitions" count="3"/>
+			<item group="groupAmmoLarge" count="12"/>
+			<item group="groupInfestedT5MeleeRanged" count="1"/>
+			<item group="groupInfestedEliteMeleeRanged" count="1"/>
+			<item group="groupHardenedChestT5_02" count="1"/>
+			<item group="groupHardenedChestT5_04" count="1"/>
+			<item group="groupHardenedChestT5_05" count="2"/>
+			<item group="groupHardenedChestT5_07" count="1"/>
+			<item group="groupHardenedChestT5_08" count="2"/>
+			<item name="resourceLegendaryParts" count="1" loot_prob_template="low"/>
+			<item group="booksAllScaled" count="1" buffs="buffPerkBookwormSuccess">
+				<requirement class="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="@$perkBookwormChance"/>
+			</item>
+		</lootgroup>
+
+		<!-- Tier 8 infested cache loot (cyan cache). -->
+		<lootgroup name="groupInfestedT8" count="all">
+			<item group="groupAmmoMunitions" count="3"/>
+			<item group="groupAmmoLarge" count="14"/>
+			<item group="groupInfestedT5MeleeRanged" count="1"/>
+			<item group="groupInfestedEliteMeleeRanged" count="1"/>
+			<item group="groupHardenedChestT5_02" count="1"/>
+			<item group="groupHardenedChestT5_04" count="2"/>
+			<item group="groupHardenedChestT5_05" count="2"/>
+			<item group="groupHardenedChestT5_07" count="1"/>
+			<item group="groupHardenedChestT5_08" count="3"/>
+			<item name="resourceLegendaryParts" count="1" loot_prob_template="medLow"/>
+			<item group="booksAllScaled" count="1" buffs="buffPerkBookwormSuccess">
+				<requirement class="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="@$perkBookwormChance"/>
+			</item>
+		</lootgroup>
+
+		<!-- Tier 9 infested cache loot (yellow cache). -->
+		<lootgroup name="groupInfestedT9" count="all">
+			<item group="groupAmmoMunitions" count="4"/>
+			<item group="groupAmmoLarge" count="16"/>
+			<item group="groupInfestedEliteMeleeRanged" count="2"/>
+			<item group="groupHardenedChestT5_02" count="2"/>
+			<item group="groupHardenedChestT5_04" count="2"/>
+			<item group="groupHardenedChestT5_05" count="3"/>
+			<item group="groupHardenedChestT5_07" count="1"/>
+			<item group="groupHardenedChestT5_08" count="4"/>
+			<item group="groupLootChestBonusItems" count="1"/>
+			<item name="resourceLegendaryParts" count="1" loot_prob_template="med"/>
+			<item group="booksAllScaled" count="1" buffs="buffPerkBookwormSuccess">
+				<requirement class="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="@$perkBookwormChance"/>
+			</item>
+		</lootgroup>
+
+		<!-- Tier 10 infested cache loot (pink cache). -->
+		<lootgroup name="groupInfestedT10" count="all">
+			<item group="groupAmmoMunitions" count="4"/>
+			<item group="groupAmmoLarge" count="18"/>
+			<item group="groupInfestedEliteMeleeRanged" count="3"/>
+			<item group="groupHardenedChestT5_02" count="2"/>
+			<item group="groupHardenedChestT5_04" count="3"/>
+			<item group="groupHardenedChestT5_05" count="4"/>
+			<item group="groupHardenedChestT5_07" count="2"/>
+			<item group="groupHardenedChestT5_08" count="4"/>
+			<item group="groupLootChestBonusItems" count="2"/>
+			<item name="resourceLegendaryParts" count="1,2" loot_prob_template="med"/>
+			<item group="booksAllScaled" count="1" buffs="buffPerkBookwormSuccess">
+				<requirement class="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="@$perkBookwormChance"/>
+			</item>
+		</lootgroup>
+
+		<!-- Tier 7 infested cache container. -->
+		<lootcontainer name="infestedT7" count="1" size="8,6" sound_open="UseActions/open_chest" sound_close="UseActions/close_chest" open_time="1" loot_quality_template="qualBaseTemplate" destroy_on_close="empty">
+			<item group="groupInfestedT7"/>
+		</lootcontainer>
+
+		<!-- Tier 8 infested cache container. -->
+		<lootcontainer name="infestedT8" count="1" size="8,7" sound_open="UseActions/open_chest" sound_close="UseActions/close_chest" open_time="1" loot_quality_template="qualBaseTemplate" destroy_on_close="empty">
+			<item group="groupInfestedT8"/>
+		</lootcontainer>
+
+		<!-- Tier 9 infested cache container. -->
+		<lootcontainer name="infestedT9" count="1" size="8,8" sound_open="UseActions/open_chest" sound_close="UseActions/close_chest" open_time="1" loot_quality_template="qualBaseTemplate" destroy_on_close="empty">
+			<item group="groupInfestedT9"/>
+		</lootcontainer>
+
+		<!-- Tier 10 infested cache container. -->
+		<lootcontainer name="infestedT10" count="1" size="8,9" sound_open="UseActions/open_chest" sound_close="UseActions/close_chest" open_time="1" loot_quality_template="qualBaseTemplate" destroy_on_close="empty">
+			<item group="groupInfestedT10"/>
+		</lootcontainer>
+
+	</append>
+	<!-- ===== end QuestTier10 ===== -->
+
   
     <insertAfter xpath="lootcontainers/lootgroup[@name='groupShamwayShelves02']">
         <lootgroup name="groupShradersShamwayShelves" count="0,5">
@@ -547,4 +692,1735 @@
         <item name="itemModsSkillMagazine" count="2"/>
     </append>
 
+
+
+	<append xpath="/lootcontainers">
+	<lootqualitytemplates>
+		<lootqualitytemplate name="qualBaseTemplate">
+			<qualitytemplate level="0,9" default_quality="1">
+				<loot quality="1" prob="0.764"/>
+				<loot quality="2" prob="0.765"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="10,19" default_quality="1">
+				<loot quality="1" prob="0.742"/>
+				<loot quality="2" prob="0.7"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="20,29" default_quality="1">
+				<loot quality="1" prob="0.72"/>
+				<loot quality="2" prob="0.644"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="30,39" default_quality="1">
+				<loot quality="1" prob="0.697"/>
+				<loot quality="2" prob="0.596"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="40,49" default_quality="1">
+				<loot quality="1" prob="0.674"/>
+				<loot quality="2" prob="0.554"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="50,59" default_quality="1">
+				<loot quality="1" prob="0.651"/>
+				<loot quality="2" prob="0.517"/>
+				<loot quality="3" prob="0.404"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="60,69" default_quality="1">
+				<loot quality="1" prob="0.628"/>
+				<loot quality="2" prob="0.484"/>
+				<loot quality="3" prob="0.388"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="70,79" default_quality="1">
+				<loot quality="1" prob="0.604"/>
+				<loot quality="2" prob="0.455"/>
+				<loot quality="3" prob="0.376"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="80,89" default_quality="1">
+				<loot quality="1" prob="0.579"/>
+				<loot quality="2" prob="0.429"/>
+				<loot quality="3" prob="0.366"/>
+				<loot quality="4" prob="0.46"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="90,99" default_quality="1">
+				<loot quality="1" prob="0.555"/>
+				<loot quality="2" prob="0.405"/>
+				<loot quality="3" prob="0.357"/>
+				<loot quality="4" prob="0.457"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="100,109" default_quality="1">
+				<loot quality="1" prob="0.53"/>
+				<loot quality="2" prob="0.383"/>
+				<loot quality="3" prob="0.35"/>
+				<loot quality="4" prob="0.454"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="110,119" default_quality="1">
+				<loot quality="1" prob="0.504"/>
+				<loot quality="2" prob="0.363"/>
+				<loot quality="3" prob="0.344"/>
+				<loot quality="4" prob="0.452"/>
+				<loot quality="5" prob="0.644"/>
+				<loot quality="6" prob="0.9733"/>
+				<loot quality="7" prob="0.9778"/>
+				<loot quality="8" prob="0.9822"/>
+				<loot quality="9" prob="0.9867"/>
+				<loot quality="10" prob="0.9911"/>
+				<loot quality="11" prob="0.9955"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="120,129" default_quality="1">
+				<loot quality="1" prob="0.479"/>
+				<loot quality="2" prob="0.345"/>
+				<loot quality="3" prob="0.339"/>
+				<loot quality="4" prob="0.451"/>
+				<loot quality="5" prob="0.644"/>
+				<loot quality="6" prob="0.9599"/>
+				<loot quality="7" prob="0.9666"/>
+				<loot quality="8" prob="0.9733"/>
+				<loot quality="9" prob="0.98"/>
+				<loot quality="10" prob="0.9867"/>
+				<loot quality="11" prob="0.9933"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="130,139" default_quality="1">
+				<loot quality="1" prob="0.453"/>
+				<loot quality="2" prob="0.329"/>
+				<loot quality="3" prob="0.334"/>
+				<loot quality="4" prob="0.449"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.9465"/>
+				<loot quality="7" prob="0.9554"/>
+				<loot quality="8" prob="0.9643"/>
+				<loot quality="9" prob="0.9732"/>
+				<loot quality="10" prob="0.9821"/>
+				<loot quality="11" prob="0.9911"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="140,149" default_quality="1">
+				<loot quality="1" prob="0.426"/>
+				<loot quality="2" prob="0.313"/>
+				<loot quality="3" prob="0.33"/>
+				<loot quality="4" prob="0.448"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.9331"/>
+				<loot quality="7" prob="0.9442"/>
+				<loot quality="8" prob="0.9554"/>
+				<loot quality="9" prob="0.9665"/>
+				<loot quality="10" prob="0.9777"/>
+				<loot quality="11" prob="0.9888"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="150,159" default_quality="1">
+				<loot quality="1" prob="0.399"/>
+				<loot quality="2" prob="0.299"/>
+				<loot quality="3" prob="0.327"/>
+				<loot quality="4" prob="0.447"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.9197"/>
+				<loot quality="7" prob="0.9331"/>
+				<loot quality="8" prob="0.9465"/>
+				<loot quality="9" prob="0.9598"/>
+				<loot quality="10" prob="0.9732"/>
+				<loot quality="11" prob="0.9866"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,169" default_quality="1">
+				<loot quality="1" prob="0.372"/>
+				<loot quality="2" prob="0.286"/>
+				<loot quality="3" prob="0.324"/>
+				<loot quality="4" prob="0.446"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.9063"/>
+				<loot quality="7" prob="0.9219"/>
+				<loot quality="8" prob="0.9375"/>
+				<loot quality="9" prob="0.9531"/>
+				<loot quality="10" prob="0.9688"/>
+				<loot quality="11" prob="0.9844"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="170,179" default_quality="1">
+				<loot quality="1" prob="0.344"/>
+				<loot quality="2" prob="0.274"/>
+				<loot quality="3" prob="0.321"/>
+				<loot quality="4" prob="0.445"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8929"/>
+				<loot quality="7" prob="0.9107"/>
+				<loot quality="8" prob="0.9286"/>
+				<loot quality="9" prob="0.9465"/>
+				<loot quality="10" prob="0.9643"/>
+				<loot quality="11" prob="0.9821"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="180,189" default_quality="1">
+				<loot quality="1" prob="0.316"/>
+				<loot quality="2" prob="0.262"/>
+				<loot quality="3" prob="0.318"/>
+				<loot quality="4" prob="0.444"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8795"/>
+				<loot quality="7" prob="0.8996"/>
+				<loot quality="8" prob="0.9197"/>
+				<loot quality="9" prob="0.9398"/>
+				<loot quality="10" prob="0.9598"/>
+				<loot quality="11" prob="0.9799"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="190,199" default_quality="1">
+				<loot quality="1" prob="0.287"/>
+				<loot quality="2" prob="0.252"/>
+				<loot quality="3" prob="0.316"/>
+				<loot quality="4" prob="0.443"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8661"/>
+				<loot quality="7" prob="0.8884"/>
+				<loot quality="8" prob="0.9107"/>
+				<loot quality="9" prob="0.9331"/>
+				<loot quality="10" prob="0.9554"/>
+				<loot quality="11" prob="0.9777"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,209" default_quality="1">
+				<loot quality="1" prob="0.258"/>
+				<loot quality="2" prob="0.242"/>
+				<loot quality="3" prob="0.314"/>
+				<loot quality="4" prob="0.443"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8527"/>
+				<loot quality="7" prob="0.8773"/>
+				<loot quality="8" prob="0.9018"/>
+				<loot quality="9" prob="0.9264"/>
+				<loot quality="10" prob="0.9509"/>
+				<loot quality="11" prob="0.9755"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="210,219" default_quality="1">
+				<loot quality="1" prob="0.228"/>
+				<loot quality="2" prob="0.232"/>
+				<loot quality="3" prob="0.312"/>
+				<loot quality="4" prob="0.442"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8394"/>
+				<loot quality="7" prob="0.8661"/>
+				<loot quality="8" prob="0.8929"/>
+				<loot quality="9" prob="0.9197"/>
+				<loot quality="10" prob="0.9465"/>
+				<loot quality="11" prob="0.9732"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="220,229" default_quality="1">
+				<loot quality="1" prob="0.198"/>
+				<loot quality="2" prob="0.224"/>
+				<loot quality="3" prob="0.31"/>
+				<loot quality="4" prob="0.441"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.826"/>
+				<loot quality="7" prob="0.855"/>
+				<loot quality="8" prob="0.884"/>
+				<loot quality="9" prob="0.913"/>
+				<loot quality="10" prob="0.942"/>
+				<loot quality="11" prob="0.971"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="230,239" default_quality="1">
+				<loot quality="1" prob="0.167"/>
+				<loot quality="2" prob="0.215"/>
+				<loot quality="3" prob="0.308"/>
+				<loot quality="4" prob="0.441"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.8126"/>
+				<loot quality="7" prob="0.8438"/>
+				<loot quality="8" prob="0.875"/>
+				<loot quality="9" prob="0.9063"/>
+				<loot quality="10" prob="0.9375"/>
+				<loot quality="11" prob="0.9688"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="240,249" default_quality="1">
+				<loot quality="1" prob="0.136"/>
+				<loot quality="2" prob="0.207"/>
+				<loot quality="3" prob="0.307"/>
+				<loot quality="4" prob="0.44"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.7992"/>
+				<loot quality="7" prob="0.8327"/>
+				<loot quality="8" prob="0.8661"/>
+				<loot quality="9" prob="0.8996"/>
+				<loot quality="10" prob="0.9331"/>
+				<loot quality="11" prob="0.9665"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="1" prob="0.104"/>
+				<loot quality="2" prob="0.2"/>
+				<loot quality="3" prob="0.306"/>
+				<loot quality="4" prob="0.44"/>
+				<loot quality="5" prob="0.643"/>
+				<loot quality="6" prob="0.7858"/>
+				<loot quality="7" prob="0.8215"/>
+				<loot quality="8" prob="0.8572"/>
+				<loot quality="9" prob="0.8929"/>
+				<loot quality="10" prob="0.9286"/>
+				<loot quality="11" prob="0.9643"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="qualPlus1Template">
+			<qualitytemplate level="0,9" default_quality="1">
+				<loot quality="1" prob="0.459"/>
+				<loot quality="2" prob="0.559"/>
+				<loot quality="3" prob="0.769"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="10,19" default_quality="1">
+				<loot quality="1" prob="0.444"/>
+				<loot quality="2" prob="0.533"/>
+				<loot quality="3" prob="0.706"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="20,29" default_quality="1">
+				<loot quality="1" prob="0.43"/>
+				<loot quality="2" prob="0.507"/>
+				<loot quality="3" prob="0.653"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="30,39" default_quality="1">
+				<loot quality="1" prob="0.415"/>
+				<loot quality="2" prob="0.483"/>
+				<loot quality="3" prob="0.606"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="40,49" default_quality="1">
+				<loot quality="1" prob="0.401"/>
+				<loot quality="2" prob="0.46"/>
+				<loot quality="3" prob="0.566"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="50,59" default_quality="1">
+				<loot quality="1" prob="0.386"/>
+				<loot quality="2" prob="0.438"/>
+				<loot quality="3" prob="0.53"/>
+				<loot quality="4" prob="0.454"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="60,69" default_quality="1">
+				<loot quality="1" prob="0.371"/>
+				<loot quality="2" prob="0.416"/>
+				<loot quality="3" prob="0.498"/>
+				<loot quality="4" prob="0.441"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="70,79" default_quality="1">
+				<loot quality="1" prob="0.356"/>
+				<loot quality="2" prob="0.396"/>
+				<loot quality="3" prob="0.47"/>
+				<loot quality="4" prob="0.431"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="80,89" default_quality="1">
+				<loot quality="1" prob="0.342"/>
+				<loot quality="2" prob="0.376"/>
+				<loot quality="3" prob="0.444"/>
+				<loot quality="4" prob="0.422"/>
+				<loot quality="5" prob="0.61"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="90,99" default_quality="1">
+				<loot quality="1" prob="0.326"/>
+				<loot quality="2" prob="0.357"/>
+				<loot quality="3" prob="0.421"/>
+				<loot quality="4" prob="0.416"/>
+				<loot quality="5" prob="0.608"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="100,109" default_quality="1">
+				<loot quality="1" prob="0.311"/>
+				<loot quality="2" prob="0.339"/>
+				<loot quality="3" prob="0.4"/>
+				<loot quality="4" prob="0.41"/>
+				<loot quality="5" prob="0.606"/>
+				<loot quality="6" prob="0.9852"/>
+				<loot quality="7" prob="0.9877"/>
+				<loot quality="8" prob="0.9901"/>
+				<loot quality="9" prob="0.9926"/>
+				<loot quality="10" prob="0.9951"/>
+				<loot quality="11" prob="0.9975"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="110,119" default_quality="1">
+				<loot quality="1" prob="0.296"/>
+				<loot quality="2" prob="0.321"/>
+				<loot quality="3" prob="0.381"/>
+				<loot quality="4" prob="0.405"/>
+				<loot quality="5" prob="0.604"/>
+				<loot quality="6" prob="0.9703"/>
+				<loot quality="7" prob="0.9752"/>
+				<loot quality="8" prob="0.9802"/>
+				<loot quality="9" prob="0.9851"/>
+				<loot quality="10" prob="0.9901"/>
+				<loot quality="11" prob="0.995"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="120,129" default_quality="1">
+				<loot quality="1" prob="0.28"/>
+				<loot quality="2" prob="0.304"/>
+				<loot quality="3" prob="0.363"/>
+				<loot quality="4" prob="0.4"/>
+				<loot quality="5" prob="0.603"/>
+				<loot quality="6" prob="0.9553"/>
+				<loot quality="7" prob="0.9628"/>
+				<loot quality="8" prob="0.9702"/>
+				<loot quality="9" prob="0.9777"/>
+				<loot quality="10" prob="0.9851"/>
+				<loot quality="11" prob="0.9926"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="130,139" default_quality="1">
+				<loot quality="1" prob="0.265"/>
+				<loot quality="2" prob="0.288"/>
+				<loot quality="3" prob="0.347"/>
+				<loot quality="4" prob="0.397"/>
+				<loot quality="5" prob="0.602"/>
+				<loot quality="6" prob="0.9403"/>
+				<loot quality="7" prob="0.9503"/>
+				<loot quality="8" prob="0.9602"/>
+				<loot quality="9" prob="0.9701"/>
+				<loot quality="10" prob="0.9801"/>
+				<loot quality="11" prob="0.99"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="140,149" default_quality="1">
+				<loot quality="1" prob="0.249"/>
+				<loot quality="2" prob="0.272"/>
+				<loot quality="3" prob="0.332"/>
+				<loot quality="4" prob="0.393"/>
+				<loot quality="5" prob="0.601"/>
+				<loot quality="6" prob="0.9252"/>
+				<loot quality="7" prob="0.9377"/>
+				<loot quality="8" prob="0.9501"/>
+				<loot quality="9" prob="0.9626"/>
+				<loot quality="10" prob="0.9751"/>
+				<loot quality="11" prob="0.9875"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="150,159" default_quality="1">
+				<loot quality="1" prob="0.234"/>
+				<loot quality="2" prob="0.257"/>
+				<loot quality="3" prob="0.319"/>
+				<loot quality="4" prob="0.391"/>
+				<loot quality="5" prob="0.6"/>
+				<loot quality="6" prob="0.91"/>
+				<loot quality="7" prob="0.925"/>
+				<loot quality="8" prob="0.94"/>
+				<loot quality="9" prob="0.955"/>
+				<loot quality="10" prob="0.97"/>
+				<loot quality="11" prob="0.985"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,169" default_quality="1">
+				<loot quality="1" prob="0.218"/>
+				<loot quality="2" prob="0.242"/>
+				<loot quality="3" prob="0.306"/>
+				<loot quality="4" prob="0.388"/>
+				<loot quality="5" prob="0.599"/>
+				<loot quality="6" prob="0.8947"/>
+				<loot quality="7" prob="0.9123"/>
+				<loot quality="8" prob="0.9298"/>
+				<loot quality="9" prob="0.9474"/>
+				<loot quality="10" prob="0.9649"/>
+				<loot quality="11" prob="0.9825"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="170,179" default_quality="1">
+				<loot quality="1" prob="0.202"/>
+				<loot quality="2" prob="0.228"/>
+				<loot quality="3" prob="0.294"/>
+				<loot quality="4" prob="0.386"/>
+				<loot quality="5" prob="0.599"/>
+				<loot quality="6" prob="0.8797"/>
+				<loot quality="7" prob="0.8998"/>
+				<loot quality="8" prob="0.9198"/>
+				<loot quality="9" prob="0.9398"/>
+				<loot quality="10" prob="0.9599"/>
+				<loot quality="11" prob="0.9799"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="180,189" default_quality="1">
+				<loot quality="1" prob="0.186"/>
+				<loot quality="2" prob="0.214"/>
+				<loot quality="3" prob="0.283"/>
+				<loot quality="4" prob="0.384"/>
+				<loot quality="5" prob="0.598"/>
+				<loot quality="6" prob="0.8643"/>
+				<loot quality="7" prob="0.8869"/>
+				<loot quality="8" prob="0.9096"/>
+				<loot quality="9" prob="0.9322"/>
+				<loot quality="10" prob="0.9548"/>
+				<loot quality="11" prob="0.9774"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="190,199" default_quality="1">
+				<loot quality="1" prob="0.17"/>
+				<loot quality="2" prob="0.201"/>
+				<loot quality="3" prob="0.273"/>
+				<loot quality="4" prob="0.382"/>
+				<loot quality="5" prob="0.597"/>
+				<loot quality="6" prob="0.8489"/>
+				<loot quality="7" prob="0.8741"/>
+				<loot quality="8" prob="0.8992"/>
+				<loot quality="9" prob="0.9244"/>
+				<loot quality="10" prob="0.9496"/>
+				<loot quality="11" prob="0.9748"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,209" default_quality="1">
+				<loot quality="1" prob="0.153"/>
+				<loot quality="2" prob="0.188"/>
+				<loot quality="3" prob="0.263"/>
+				<loot quality="4" prob="0.38"/>
+				<loot quality="5" prob="0.597"/>
+				<loot quality="6" prob="0.8338"/>
+				<loot quality="7" prob="0.8615"/>
+				<loot quality="8" prob="0.8892"/>
+				<loot quality="9" prob="0.9169"/>
+				<loot quality="10" prob="0.9446"/>
+				<loot quality="11" prob="0.9723"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="210,219" default_quality="1">
+				<loot quality="1" prob="0.137"/>
+				<loot quality="2" prob="0.175"/>
+				<loot quality="3" prob="0.254"/>
+				<loot quality="4" prob="0.378"/>
+				<loot quality="5" prob="0.596"/>
+				<loot quality="6" prob="0.8182"/>
+				<loot quality="7" prob="0.8485"/>
+				<loot quality="8" prob="0.8788"/>
+				<loot quality="9" prob="0.9091"/>
+				<loot quality="10" prob="0.9394"/>
+				<loot quality="11" prob="0.9697"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="220,229" default_quality="1">
+				<loot quality="1" prob="0.12"/>
+				<loot quality="2" prob="0.163"/>
+				<loot quality="3" prob="0.245"/>
+				<loot quality="4" prob="0.377"/>
+				<loot quality="5" prob="0.596"/>
+				<loot quality="6" prob="0.803"/>
+				<loot quality="7" prob="0.8359"/>
+				<loot quality="8" prob="0.8687"/>
+				<loot quality="9" prob="0.9015"/>
+				<loot quality="10" prob="0.9344"/>
+				<loot quality="11" prob="0.9672"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="230,239" default_quality="1">
+				<loot quality="1" prob="0.104"/>
+				<loot quality="2" prob="0.152"/>
+				<loot quality="3" prob="0.237"/>
+				<loot quality="4" prob="0.375"/>
+				<loot quality="5" prob="0.596"/>
+				<loot quality="6" prob="0.7879"/>
+				<loot quality="7" prob="0.8233"/>
+				<loot quality="8" prob="0.8586"/>
+				<loot quality="9" prob="0.894"/>
+				<loot quality="10" prob="0.9293"/>
+				<loot quality="11" prob="0.9647"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="240,249" default_quality="1">
+				<loot quality="1" prob="0.087"/>
+				<loot quality="2" prob="0.14"/>
+				<loot quality="3" prob="0.229"/>
+				<loot quality="4" prob="0.374"/>
+				<loot quality="5" prob="0.595"/>
+				<loot quality="6" prob="0.7722"/>
+				<loot quality="7" prob="0.8102"/>
+				<loot quality="8" prob="0.8481"/>
+				<loot quality="9" prob="0.8861"/>
+				<loot quality="10" prob="0.9241"/>
+				<loot quality="11" prob="0.962"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="1" prob="0.07"/>
+				<loot quality="2" prob="0.129"/>
+				<loot quality="3" prob="0.222"/>
+				<loot quality="4" prob="0.373"/>
+				<loot quality="5" prob="0.595"/>
+				<loot quality="6" prob="0.757"/>
+				<loot quality="7" prob="0.7975"/>
+				<loot quality="8" prob="0.838"/>
+				<loot quality="9" prob="0.8785"/>
+				<loot quality="10" prob="0.919"/>
+				<loot quality="11" prob="0.9595"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="armorQualityTemplate">
+			<qualitytemplate level="0,14" default_quality="1">
+				<loot quality="1" prob="0"/>
+			</qualitytemplate>
+			<qualitytemplate level="15,28" default_quality="1">
+				<loot quality="1" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="29,30" default_quality="1">
+				<loot quality="1" prob="0.85"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="31,32" default_quality="1">
+				<loot quality="1" prob="0.79"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="33,34" default_quality="1">
+				<loot quality="1" prob="0.73"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="35,36" default_quality="1">
+				<loot quality="1" prob="0.68"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="37,38" default_quality="1">
+				<loot quality="1" prob="0.62"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="39,40" default_quality="1">
+				<loot quality="1" prob="0.56"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="41,42" default_quality="1">
+				<loot quality="1" prob="0.5"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="43,44" default_quality="1">
+				<loot quality="1" prob="0.44"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="45,46" default_quality="1">
+				<loot quality="1" prob="0.38"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="47,48" default_quality="1">
+				<loot quality="1" prob="0.33"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="49,50" default_quality="1">
+				<loot quality="1" prob="0.27"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="51,52" default_quality="1">
+				<loot quality="1" prob="0.21"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="53,54" default_quality="1">
+				<loot quality="1" prob="0.15"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="55,56" default_quality="1">
+				<loot quality="1" prob="0.3"/>
+				<loot quality="2" prob="0.85"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="57,58" default_quality="1">
+				<loot quality="1" prob="0.28"/>
+				<loot quality="2" prob="0.79"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="59,60" default_quality="1">
+				<loot quality="1" prob="0.27"/>
+				<loot quality="2" prob="0.73"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="61,62" default_quality="1">
+				<loot quality="1" prob="0.25"/>
+				<loot quality="2" prob="0.68"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="63,64" default_quality="1">
+				<loot quality="1" prob="0.23"/>
+				<loot quality="2" prob="0.62"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="65,66" default_quality="1">
+				<loot quality="1" prob="0.22"/>
+				<loot quality="2" prob="0.56"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="67,68" default_quality="1">
+				<loot quality="1" prob="0.2"/>
+				<loot quality="2" prob="0.5"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="69,70" default_quality="1">
+				<loot quality="1" prob="0.18"/>
+				<loot quality="2" prob="0.44"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="71,72" default_quality="1">
+				<loot quality="1" prob="0.17"/>
+				<loot quality="2" prob="0.38"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="73,74" default_quality="1">
+				<loot quality="1" prob="0.15"/>
+				<loot quality="2" prob="0.33"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="75,76" default_quality="1">
+				<loot quality="1" prob="0.13"/>
+				<loot quality="2" prob="0.27"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="77,78" default_quality="1">
+				<loot quality="1" prob="0.12"/>
+				<loot quality="2" prob="0.21"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="79,80" default_quality="1">
+				<loot quality="1" prob="0.1"/>
+				<loot quality="2" prob="0.15"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="81,82" default_quality="1">
+				<loot quality="2" prob="0.3"/>
+				<loot quality="3" prob="0.85"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="83,84" default_quality="1">
+				<loot quality="2" prob="0.28"/>
+				<loot quality="3" prob="0.79"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="85,86" default_quality="1">
+				<loot quality="2" prob="0.27"/>
+				<loot quality="3" prob="0.73"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="87,88" default_quality="1">
+				<loot quality="2" prob="0.25"/>
+				<loot quality="3" prob="0.68"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="89,90" default_quality="1">
+				<loot quality="2" prob="0.23"/>
+				<loot quality="3" prob="0.62"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="91,92" default_quality="1">
+				<loot quality="2" prob="0.22"/>
+				<loot quality="3" prob="0.56"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="93,94" default_quality="1">
+				<loot quality="2" prob="0.2"/>
+				<loot quality="3" prob="0.5"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="95,96" default_quality="1">
+				<loot quality="2" prob="0.18"/>
+				<loot quality="3" prob="0.44"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="97,98" default_quality="1">
+				<loot quality="2" prob="0.17"/>
+				<loot quality="3" prob="0.38"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="99,100" default_quality="1">
+				<loot quality="2" prob="0.15"/>
+				<loot quality="3" prob="0.33"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="101,102" default_quality="1">
+				<loot quality="2" prob="0.13"/>
+				<loot quality="3" prob="0.27"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="103,104" default_quality="1">
+				<loot quality="2" prob="0.12"/>
+				<loot quality="3" prob="0.21"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="105,106" default_quality="1">
+				<loot quality="2" prob="0.1"/>
+				<loot quality="3" prob="0.15"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="107,108" default_quality="1">
+				<loot quality="3" prob="0.3"/>
+				<loot quality="4" prob="0.85"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="109,110" default_quality="1">
+				<loot quality="3" prob="0.28"/>
+				<loot quality="4" prob="0.79"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="111,112" default_quality="1">
+				<loot quality="3" prob="0.27"/>
+				<loot quality="4" prob="0.73"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="113,114" default_quality="1">
+				<loot quality="3" prob="0.25"/>
+				<loot quality="4" prob="0.68"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="115,116" default_quality="1">
+				<loot quality="3" prob="0.23"/>
+				<loot quality="4" prob="0.62"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="117,118" default_quality="1">
+				<loot quality="3" prob="0.22"/>
+				<loot quality="4" prob="0.56"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="119,120" default_quality="1">
+				<loot quality="3" prob="0.2"/>
+				<loot quality="4" prob="0.5"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="121,122" default_quality="1">
+				<loot quality="3" prob="0.18"/>
+				<loot quality="4" prob="0.44"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="123,124" default_quality="1">
+				<loot quality="3" prob="0.17"/>
+				<loot quality="4" prob="0.38"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="125,126" default_quality="1">
+				<loot quality="3" prob="0.15"/>
+				<loot quality="4" prob="0.33"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="127,128" default_quality="1">
+				<loot quality="3" prob="0.13"/>
+				<loot quality="4" prob="0.27"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="129,130" default_quality="1">
+				<loot quality="3" prob="0.12"/>
+				<loot quality="4" prob="0.21"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="131,132" default_quality="1">
+				<loot quality="3" prob="0.1"/>
+				<loot quality="4" prob="0.15"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="133,134" default_quality="1">
+				<loot quality="4" prob="0.3"/>
+				<loot quality="5" prob="0.85"/>
+				<loot quality="6" prob="0.9758"/>
+				<loot quality="7" prob="0.9798"/>
+				<loot quality="8" prob="0.9839"/>
+				<loot quality="9" prob="0.9879"/>
+				<loot quality="10" prob="0.9919"/>
+				<loot quality="11" prob="0.996"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="135,136" default_quality="1">
+				<loot quality="4" prob="0.28"/>
+				<loot quality="5" prob="0.8"/>
+				<loot quality="6" prob="0.9663"/>
+				<loot quality="7" prob="0.9719"/>
+				<loot quality="8" prob="0.9775"/>
+				<loot quality="9" prob="0.9831"/>
+				<loot quality="10" prob="0.9888"/>
+				<loot quality="11" prob="0.9944"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="137,138" default_quality="1">
+				<loot quality="4" prob="0.27"/>
+				<loot quality="5" prob="0.74"/>
+				<loot quality="6" prob="0.9542"/>
+				<loot quality="7" prob="0.9618"/>
+				<loot quality="8" prob="0.9694"/>
+				<loot quality="9" prob="0.9771"/>
+				<loot quality="10" prob="0.9847"/>
+				<loot quality="11" prob="0.9924"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="139,140" default_quality="1">
+				<loot quality="4" prob="0.25"/>
+				<loot quality="5" prob="0.69"/>
+				<loot quality="6" prob="0.943"/>
+				<loot quality="7" prob="0.9525"/>
+				<loot quality="8" prob="0.962"/>
+				<loot quality="9" prob="0.9715"/>
+				<loot quality="10" prob="0.981"/>
+				<loot quality="11" prob="0.9905"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="141,142" default_quality="1">
+				<loot quality="4" prob="0.24"/>
+				<loot quality="5" prob="0.63"/>
+				<loot quality="6" prob="0.9292"/>
+				<loot quality="7" prob="0.941"/>
+				<loot quality="8" prob="0.9528"/>
+				<loot quality="9" prob="0.9646"/>
+				<loot quality="10" prob="0.9764"/>
+				<loot quality="11" prob="0.9882"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="143,144" default_quality="1">
+				<loot quality="4" prob="0.22"/>
+				<loot quality="5" prob="0.58"/>
+				<loot quality="6" prob="0.9165"/>
+				<loot quality="7" prob="0.9304"/>
+				<loot quality="8" prob="0.9444"/>
+				<loot quality="9" prob="0.9583"/>
+				<loot quality="10" prob="0.9722"/>
+				<loot quality="11" prob="0.9861"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="145,146" default_quality="1">
+				<loot quality="4" prob="0.21"/>
+				<loot quality="5" prob="0.53"/>
+				<loot quality="6" prob="0.9031"/>
+				<loot quality="7" prob="0.9192"/>
+				<loot quality="8" prob="0.9354"/>
+				<loot quality="9" prob="0.9515"/>
+				<loot quality="10" prob="0.9677"/>
+				<loot quality="11" prob="0.9838"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="147,148" default_quality="1">
+				<loot quality="4" prob="0.19"/>
+				<loot quality="5" prob="0.47"/>
+				<loot quality="6" prob="0.8867"/>
+				<loot quality="7" prob="0.9056"/>
+				<loot quality="8" prob="0.9245"/>
+				<loot quality="9" prob="0.9434"/>
+				<loot quality="10" prob="0.9622"/>
+				<loot quality="11" prob="0.9811"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="149,150" default_quality="1">
+				<loot quality="4" prob="0.18"/>
+				<loot quality="5" prob="0.42"/>
+				<loot quality="6" prob="0.8717"/>
+				<loot quality="7" prob="0.8931"/>
+				<loot quality="8" prob="0.9144"/>
+				<loot quality="9" prob="0.9358"/>
+				<loot quality="10" prob="0.9572"/>
+				<loot quality="11" prob="0.9786"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="151,152" default_quality="1">
+				<loot quality="4" prob="0.16"/>
+				<loot quality="5" prob="0.37"/>
+				<loot quality="6" prob="0.8559"/>
+				<loot quality="7" prob="0.8799"/>
+				<loot quality="8" prob="0.9039"/>
+				<loot quality="9" prob="0.9279"/>
+				<loot quality="10" prob="0.952"/>
+				<loot quality="11" prob="0.976"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="153,154" default_quality="1">
+				<loot quality="4" prob="0.15"/>
+				<loot quality="5" prob="0.31"/>
+				<loot quality="6" prob="0.837"/>
+				<loot quality="7" prob="0.8642"/>
+				<loot quality="8" prob="0.8913"/>
+				<loot quality="9" prob="0.9185"/>
+				<loot quality="10" prob="0.9457"/>
+				<loot quality="11" prob="0.9728"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="155,156" default_quality="1">
+				<loot quality="4" prob="0.13"/>
+				<loot quality="5" prob="0.26"/>
+				<loot quality="6" prob="0.8196"/>
+				<loot quality="7" prob="0.8497"/>
+				<loot quality="8" prob="0.8798"/>
+				<loot quality="9" prob="0.9098"/>
+				<loot quality="10" prob="0.9399"/>
+				<loot quality="11" prob="0.9699"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="157,158" default_quality="1">
+				<loot quality="4" prob="0.12"/>
+				<loot quality="5" prob="0.2"/>
+				<loot quality="6" prob="0.799"/>
+				<loot quality="7" prob="0.8325"/>
+				<loot quality="8" prob="0.866"/>
+				<loot quality="9" prob="0.8995"/>
+				<loot quality="10" prob="0.933"/>
+				<loot quality="11" prob="0.9665"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="159,159" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.7801"/>
+				<loot quality="7" prob="0.8167"/>
+				<loot quality="8" prob="0.8534"/>
+				<loot quality="9" prob="0.89"/>
+				<loot quality="10" prob="0.9267"/>
+				<loot quality="11" prob="0.9633"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,199" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.7769"/>
+				<loot quality="7" prob="0.8141"/>
+				<loot quality="8" prob="0.8513"/>
+				<loot quality="9" prob="0.8884"/>
+				<loot quality="10" prob="0.9256"/>
+				<loot quality="11" prob="0.9628"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,249" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.6494"/>
+				<loot quality="7" prob="0.7078"/>
+				<loot quality="8" prob="0.7662"/>
+				<loot quality="9" prob="0.8247"/>
+				<loot quality="10" prob="0.8831"/>
+				<loot quality="11" prob="0.9416"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.49"/>
+				<loot quality="7" prob="0.575"/>
+				<loot quality="8" prob="0.66"/>
+				<loot quality="9" prob="0.745"/>
+				<loot quality="10" prob="0.83"/>
+				<loot quality="11" prob="0.915"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="QLTemplateT0">
+			<qualitytemplate level="0,3" default_quality="1">
+				<loot quality="1" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="4,6" default_quality="1">
+				<loot quality="1" prob="0.5"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="7,9" default_quality="1">
+				<loot quality="1" prob="0.25"/>
+				<loot quality="2" prob="0.5"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="10,12" default_quality="1">
+				<loot quality="1" prob="0.1"/>
+				<loot quality="2" prob="0.35"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="13,15" default_quality="1">
+				<loot quality="2" prob="0.25"/>
+				<loot quality="3" prob="0.5"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="16,18" default_quality="1">
+				<loot quality="2" prob="0.1"/>
+				<loot quality="3" prob="0.35"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="19,21" default_quality="1">
+				<loot quality="3" prob="0.25"/>
+				<loot quality="4" prob="0.5"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="22,24" default_quality="1">
+				<loot quality="3" prob="0.1"/>
+				<loot quality="4" prob="0.35"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="25,27" default_quality="1">
+				<loot quality="4" prob="0.25"/>
+				<loot quality="5" prob="0.5"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="28,30" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.35"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="31,33" default_quality="1">
+				<loot quality="5" prob="0.3"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="34,36" default_quality="1">
+				<loot quality="5" prob="0.25"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="37,99" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="100,129" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.9663"/>
+				<loot quality="7" prob="0.9719"/>
+				<loot quality="8" prob="0.9775"/>
+				<loot quality="9" prob="0.9831"/>
+				<loot quality="10" prob="0.9888"/>
+				<loot quality="11" prob="0.9944"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="130,159" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.865"/>
+				<loot quality="7" prob="0.8875"/>
+				<loot quality="8" prob="0.91"/>
+				<loot quality="9" prob="0.9325"/>
+				<loot quality="10" prob="0.955"/>
+				<loot quality="11" prob="0.9775"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,199" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.7638"/>
+				<loot quality="7" prob="0.8031"/>
+				<loot quality="8" prob="0.8425"/>
+				<loot quality="9" prob="0.8819"/>
+				<loot quality="10" prob="0.9213"/>
+				<loot quality="11" prob="0.9606"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,249" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.6288"/>
+				<loot quality="7" prob="0.6906"/>
+				<loot quality="8" prob="0.7525"/>
+				<loot quality="9" prob="0.8144"/>
+				<loot quality="10" prob="0.8763"/>
+				<loot quality="11" prob="0.9381"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.46"/>
+				<loot quality="7" prob="0.55"/>
+				<loot quality="8" prob="0.64"/>
+				<loot quality="9" prob="0.73"/>
+				<loot quality="10" prob="0.82"/>
+				<loot quality="11" prob="0.91"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="QLTemplateT1">
+			<qualitytemplate level="30,32" default_quality="1">
+				<loot quality="1" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="33,35" default_quality="1">
+				<loot quality="1" prob="0.75"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="36,38" default_quality="1">
+				<loot quality="1" prob="0.5"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="39,41" default_quality="1">
+				<loot quality="1" prob="0.25"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="42,44" default_quality="1">
+				<loot quality="1" prob="0.1"/>
+				<loot quality="2" prob="0.7"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="45,47" default_quality="1">
+				<loot quality="2" prob="0.55"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="48,50" default_quality="1">
+				<loot quality="2" prob="0.4"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="51,53" default_quality="1">
+				<loot quality="2" prob="0.3"/>
+				<loot quality="3" prob="0.7"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="54,56" default_quality="1">
+				<loot quality="2" prob="0.2"/>
+				<loot quality="3" prob="0.55"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="57,59" default_quality="1">
+				<loot quality="2" prob="0.1"/>
+				<loot quality="3" prob="0.45"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="60,62" default_quality="1">
+				<loot quality="3" prob="0.35"/>
+				<loot quality="4" prob="0.85"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="63,65" default_quality="1">
+				<loot quality="3" prob="0.3"/>
+				<loot quality="4" prob="0.7"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="66,68" default_quality="1">
+				<loot quality="3" prob="0.25"/>
+				<loot quality="4" prob="0.6"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="69,71" default_quality="1">
+				<loot quality="3" prob="0.2"/>
+				<loot quality="4" prob="0.55"/>
+				<loot quality="5" prob="0.85"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="72,74" default_quality="1">
+				<loot quality="3" prob="0.15"/>
+				<loot quality="4" prob="0.5"/>
+				<loot quality="5" prob="0.75"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="75,77" default_quality="1">
+				<loot quality="3" prob="0.1"/>
+				<loot quality="4" prob="0.45"/>
+				<loot quality="5" prob="0.7"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="78,80" default_quality="1">
+				<loot quality="4" prob="0.4"/>
+				<loot quality="5" prob="0.65"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="81,83" default_quality="1">
+				<loot quality="4" prob="0.35"/>
+				<loot quality="5" prob="0.6"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="84,86" default_quality="1">
+				<loot quality="4" prob="0.32"/>
+				<loot quality="5" prob="0.55"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="87,89" default_quality="1">
+				<loot quality="4" prob="0.29"/>
+				<loot quality="5" prob="0.5"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="90,92" default_quality="1">
+				<loot quality="4" prob="0.26"/>
+				<loot quality="5" prob="0.45"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="93,95" default_quality="1">
+				<loot quality="4" prob="0.23"/>
+				<loot quality="5" prob="0.4"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="96,98" default_quality="1">
+				<loot quality="4" prob="0.2"/>
+				<loot quality="5" prob="0.35"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="99,101" default_quality="1">
+				<loot quality="4" prob="0.15"/>
+				<loot quality="5" prob="0.3"/>
+				<loot quality="6" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="102,104" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.2"/>
+				<loot quality="6" prob="0.964"/>
+				<loot quality="7" prob="0.97"/>
+				<loot quality="8" prob="0.976"/>
+				<loot quality="9" prob="0.982"/>
+				<loot quality="10" prob="0.988"/>
+				<loot quality="11" prob="0.994"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="105,129" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.9494"/>
+				<loot quality="7" prob="0.9578"/>
+				<loot quality="8" prob="0.9663"/>
+				<loot quality="9" prob="0.9747"/>
+				<loot quality="10" prob="0.9831"/>
+				<loot quality="11" prob="0.9916"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="130,159" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.865"/>
+				<loot quality="7" prob="0.8875"/>
+				<loot quality="8" prob="0.91"/>
+				<loot quality="9" prob="0.9325"/>
+				<loot quality="10" prob="0.955"/>
+				<loot quality="11" prob="0.9775"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,199" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.7638"/>
+				<loot quality="7" prob="0.8031"/>
+				<loot quality="8" prob="0.8425"/>
+				<loot quality="9" prob="0.8819"/>
+				<loot quality="10" prob="0.9213"/>
+				<loot quality="11" prob="0.9606"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,249" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.6288"/>
+				<loot quality="7" prob="0.6906"/>
+				<loot quality="8" prob="0.7525"/>
+				<loot quality="9" prob="0.8144"/>
+				<loot quality="10" prob="0.8763"/>
+				<loot quality="11" prob="0.9381"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.46"/>
+				<loot quality="7" prob="0.55"/>
+				<loot quality="8" prob="0.64"/>
+				<loot quality="9" prob="0.73"/>
+				<loot quality="10" prob="0.82"/>
+				<loot quality="11" prob="0.91"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="QLTemplateT2">
+			<qualitytemplate level="88,90" default_quality="1">
+				<loot quality="1" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="91,93" default_quality="1">
+				<loot quality="1" prob="0.75"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="94,96" default_quality="1">
+				<loot quality="1" prob="0.5"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="97,99" default_quality="1">
+				<loot quality="1" prob="0.25"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="100,102" default_quality="1">
+				<loot quality="1" prob="0.1"/>
+				<loot quality="2" prob="0.7"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="103,105" default_quality="1">
+				<loot quality="2" prob="0.55"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="106,108" default_quality="1">
+				<loot quality="2" prob="0.4"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="109,111" default_quality="1">
+				<loot quality="2" prob="0.3"/>
+				<loot quality="3" prob="0.7"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="112,114" default_quality="1">
+				<loot quality="2" prob="0.2"/>
+				<loot quality="3" prob="0.55"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="115,117" default_quality="1">
+				<loot quality="2" prob="0.1"/>
+				<loot quality="3" prob="0.45"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="118,120" default_quality="1">
+				<loot quality="3" prob="0.35"/>
+				<loot quality="4" prob="0.85"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="121,123" default_quality="1">
+				<loot quality="3" prob="0.3"/>
+				<loot quality="4" prob="0.7"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="124,126" default_quality="1">
+				<loot quality="3" prob="0.25"/>
+				<loot quality="4" prob="0.6"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="127,129" default_quality="1">
+				<loot quality="3" prob="0.2"/>
+				<loot quality="4" prob="0.55"/>
+				<loot quality="5" prob="0.85"/>
+				<loot quality="6" prob="0.9792"/>
+				<loot quality="7" prob="0.9827"/>
+				<loot quality="8" prob="0.9861"/>
+				<loot quality="9" prob="0.9896"/>
+				<loot quality="10" prob="0.9931"/>
+				<loot quality="11" prob="0.9965"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="130,132" default_quality="1">
+				<loot quality="3" prob="0.15"/>
+				<loot quality="4" prob="0.5"/>
+				<loot quality="5" prob="0.75"/>
+				<loot quality="6" prob="0.9625"/>
+				<loot quality="7" prob="0.9688"/>
+				<loot quality="8" prob="0.975"/>
+				<loot quality="9" prob="0.9812"/>
+				<loot quality="10" prob="0.9875"/>
+				<loot quality="11" prob="0.9938"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="133,135" default_quality="1">
+				<loot quality="3" prob="0.1"/>
+				<loot quality="4" prob="0.45"/>
+				<loot quality="5" prob="0.7"/>
+				<loot quality="6" prob="0.9516"/>
+				<loot quality="7" prob="0.9597"/>
+				<loot quality="8" prob="0.9677"/>
+				<loot quality="9" prob="0.9758"/>
+				<loot quality="10" prob="0.9839"/>
+				<loot quality="11" prob="0.9919"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="136,138" default_quality="1">
+				<loot quality="4" prob="0.4"/>
+				<loot quality="5" prob="0.65"/>
+				<loot quality="6" prob="0.9396"/>
+				<loot quality="7" prob="0.9497"/>
+				<loot quality="8" prob="0.9597"/>
+				<loot quality="9" prob="0.9698"/>
+				<loot quality="10" prob="0.9799"/>
+				<loot quality="11" prob="0.9899"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="139,141" default_quality="1">
+				<loot quality="4" prob="0.35"/>
+				<loot quality="5" prob="0.6"/>
+				<loot quality="6" prob="0.9265"/>
+				<loot quality="7" prob="0.9387"/>
+				<loot quality="8" prob="0.951"/>
+				<loot quality="9" prob="0.9633"/>
+				<loot quality="10" prob="0.9755"/>
+				<loot quality="11" prob="0.9878"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="142,144" default_quality="1">
+				<loot quality="4" prob="0.32"/>
+				<loot quality="5" prob="0.55"/>
+				<loot quality="6" prob="0.9123"/>
+				<loot quality="7" prob="0.9269"/>
+				<loot quality="8" prob="0.9415"/>
+				<loot quality="9" prob="0.9561"/>
+				<loot quality="10" prob="0.9708"/>
+				<loot quality="11" prob="0.9854"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="145,147" default_quality="1">
+				<loot quality="4" prob="0.29"/>
+				<loot quality="5" prob="0.5"/>
+				<loot quality="6" prob="0.8969"/>
+				<loot quality="7" prob="0.9141"/>
+				<loot quality="8" prob="0.9312"/>
+				<loot quality="9" prob="0.9484"/>
+				<loot quality="10" prob="0.9656"/>
+				<loot quality="11" prob="0.9828"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="148,150" default_quality="1">
+				<loot quality="4" prob="0.26"/>
+				<loot quality="5" prob="0.45"/>
+				<loot quality="6" prob="0.8804"/>
+				<loot quality="7" prob="0.9003"/>
+				<loot quality="8" prob="0.9203"/>
+				<loot quality="9" prob="0.9402"/>
+				<loot quality="10" prob="0.9601"/>
+				<loot quality="11" prob="0.9801"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="151,153" default_quality="1">
+				<loot quality="4" prob="0.23"/>
+				<loot quality="5" prob="0.4"/>
+				<loot quality="6" prob="0.8628"/>
+				<loot quality="7" prob="0.8856"/>
+				<loot quality="8" prob="0.9085"/>
+				<loot quality="9" prob="0.9314"/>
+				<loot quality="10" prob="0.9542"/>
+				<loot quality="11" prob="0.9771"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="154,156" default_quality="1">
+				<loot quality="4" prob="0.2"/>
+				<loot quality="5" prob="0.35"/>
+				<loot quality="6" prob="0.844"/>
+				<loot quality="7" prob="0.87"/>
+				<loot quality="8" prob="0.896"/>
+				<loot quality="9" prob="0.922"/>
+				<loot quality="10" prob="0.948"/>
+				<loot quality="11" prob="0.974"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="157,159" default_quality="1">
+				<loot quality="4" prob="0.15"/>
+				<loot quality="5" prob="0.3"/>
+				<loot quality="6" prob="0.8241"/>
+				<loot quality="7" prob="0.8534"/>
+				<loot quality="8" prob="0.8827"/>
+				<loot quality="9" prob="0.9121"/>
+				<loot quality="10" prob="0.9414"/>
+				<loot quality="11" prob="0.9707"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="160,162" default_quality="1">
+				<loot quality="4" prob="0.1"/>
+				<loot quality="5" prob="0.2"/>
+				<loot quality="6" prob="0.79"/>
+				<loot quality="7" prob="0.825"/>
+				<loot quality="8" prob="0.86"/>
+				<loot quality="9" prob="0.895"/>
+				<loot quality="10" prob="0.93"/>
+				<loot quality="11" prob="0.965"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="163,199" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.7536"/>
+				<loot quality="7" prob="0.7947"/>
+				<loot quality="8" prob="0.8358"/>
+				<loot quality="9" prob="0.8768"/>
+				<loot quality="10" prob="0.9179"/>
+				<loot quality="11" prob="0.9589"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,249" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.6288"/>
+				<loot quality="7" prob="0.6906"/>
+				<loot quality="8" prob="0.7525"/>
+				<loot quality="9" prob="0.8144"/>
+				<loot quality="10" prob="0.8763"/>
+				<loot quality="11" prob="0.9381"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.1"/>
+				<loot quality="6" prob="0.46"/>
+				<loot quality="7" prob="0.55"/>
+				<loot quality="8" prob="0.64"/>
+				<loot quality="9" prob="0.73"/>
+				<loot quality="10" prob="0.82"/>
+				<loot quality="11" prob="0.91"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+		<lootqualitytemplate name="QLTemplateT3">
+			<qualitytemplate level="146,148" default_quality="1">
+				<loot quality="1" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="149,151" default_quality="1">
+				<loot quality="1" prob="0.6"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="152,154" default_quality="1">
+				<loot quality="1" prob="0.25"/>
+				<loot quality="2" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="155,157" default_quality="1">
+				<loot quality="1" prob="0.1"/>
+				<loot quality="2" prob="0.65"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="158,160" default_quality="1">
+				<loot quality="2" prob="0.45"/>
+				<loot quality="3" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="161,163" default_quality="1">
+				<loot quality="2" prob="0.2"/>
+				<loot quality="3" prob="0.7"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="164,166" default_quality="1">
+				<loot quality="3" prob="0.35"/>
+				<loot quality="4" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="167,169" default_quality="1">
+				<loot quality="3" prob="0.2"/>
+				<loot quality="4" prob="0.75"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="170,172" default_quality="1">
+				<loot quality="3" prob="0.1"/>
+				<loot quality="4" prob="0.55"/>
+				<loot quality="5" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="173,175" default_quality="1">
+				<loot quality="4" prob="0.35"/>
+				<loot quality="5" prob="0.85"/>
+				<loot quality="6" prob="0.9533"/>
+				<loot quality="7" prob="0.9611"/>
+				<loot quality="8" prob="0.9689"/>
+				<loot quality="9" prob="0.9767"/>
+				<loot quality="10" prob="0.9844"/>
+				<loot quality="11" prob="0.9922"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="176,178" default_quality="1">
+				<loot quality="4" prob="0.25"/>
+				<loot quality="5" prob="0.65"/>
+				<loot quality="6" prob="0.8871"/>
+				<loot quality="7" prob="0.9059"/>
+				<loot quality="8" prob="0.9247"/>
+				<loot quality="9" prob="0.9436"/>
+				<loot quality="10" prob="0.9624"/>
+				<loot quality="11" prob="0.9812"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="179,181" default_quality="1">
+				<loot quality="4" prob="0.15"/>
+				<loot quality="5" prob="0.45"/>
+				<loot quality="6" prob="0.8164"/>
+				<loot quality="7" prob="0.847"/>
+				<loot quality="8" prob="0.8776"/>
+				<loot quality="9" prob="0.9082"/>
+				<loot quality="10" prob="0.9388"/>
+				<loot quality="11" prob="0.9694"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="182,199" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.7067"/>
+				<loot quality="7" prob="0.7556"/>
+				<loot quality="8" prob="0.8045"/>
+				<loot quality="9" prob="0.8534"/>
+				<loot quality="10" prob="0.9022"/>
+				<loot quality="11" prob="0.9511"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="200,249" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.6494"/>
+				<loot quality="7" prob="0.7078"/>
+				<loot quality="8" prob="0.7662"/>
+				<loot quality="9" prob="0.8247"/>
+				<loot quality="10" prob="0.8831"/>
+				<loot quality="11" prob="0.9416"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+			<qualitytemplate level="250,999999" default_quality="1">
+				<loot quality="4" prob="0.05"/>
+				<loot quality="5" prob="0.15"/>
+				<loot quality="6" prob="0.49"/>
+				<loot quality="7" prob="0.575"/>
+				<loot quality="8" prob="0.66"/>
+				<loot quality="9" prob="0.745"/>
+				<loot quality="10" prob="0.83"/>
+				<loot quality="11" prob="0.915"/>
+				<loot quality="12" prob="1"/>
+			</qualitytemplate>
+		</lootqualitytemplate>
+	</lootqualitytemplates>
+	</append>
+
+
+	<!-- ===== merged from zzMrCaveman's Accessory's ===== -->
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupInfestedT1']">
+        <item name="modCutFlawedRuby" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedDiamond" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedGarnet" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedJade" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedSapphire" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedAquamarine" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedAmethyst" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedBlueTopaz" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedOpal" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedPearl" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedMalachite" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedCarnelian" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutFlawedJasper" count="1" loot_prob_template="low" force_prob="true"/>
+    </append>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupInfestedT2']">
+        <item name="modCutRuby" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutDiamond" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutGarnet" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutJade" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutSapphire" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutAquamarine" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutAmethyst" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBlueTopaz" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutOpal" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPearl" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutMalachite" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutCarnelian" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutJasper" count="1" loot_prob_template="low" force_prob="true"/>
+    </append>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupInfestedT3']">
+        <item name="modCutBrilliantRuby" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantDiamond" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantGarnet" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantJade" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantSapphire" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantAquamarine" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantAmethyst" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantBlueTopaz" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantOpal" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantPearl" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantMalachite" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantCarnelian" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutBrilliantJasper" count="1" loot_prob_template="low" force_prob="true"/>
+    </append>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupInfestedT4']">
+        <item name="modCutPristineRuby" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineDiamond" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineGarnet" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineJade" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineSapphire" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineAquamarine" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineAmethyst" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineBlueTopaz" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineOpal" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristinePearl" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineMalachite" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineCarnelian" count="1" loot_prob_template="low" force_prob="true"/>
+        <item name="modCutPristineJasper" count="1" loot_prob_template="low" force_prob="true"/>
+    </append>
+
+    <!--append xpath="/lootcontainers/lootgroup[@name='groupInfestedT5']">
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+        <item name="itemModsSkillMagazine"/>
+    </append-->
+	<!-- ===== end zzMrCaveman's Accessory's ===== -->
 </configs>

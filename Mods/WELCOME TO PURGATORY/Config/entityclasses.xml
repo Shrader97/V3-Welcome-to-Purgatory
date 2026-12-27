@@ -1,4 +1,38 @@
 <configs>
+	<!-- ===== merged from MortalTrader ===== -->
+	<!-- Traders now have a normal-sized health pool instead of 100000
+	<set xpath="/entity_classes/entity_class[@name='npcTraderTemplate']/effect_group[@name='Base Effects']/passive_effect[@name='HealthMax']/@value">1500</set> -->
+	<!-- He stays at his counter and does not chase or fight back -->
+	<remove xpath="/entity_classes/entity_class[@name='npcTraderTemplate']/property[@name='AITask-1']"/>
+	<remove xpath="/entity_classes/entity_class[@name='npcTraderTemplate']/property[@name='AITarget-1']"/>
+
+	<!-- When he dies he drops a loot bag with top-tier loot -->
+	<append xpath="/entity_classes/entity_class[@name='npcTraderTemplate']">
+		<property name="LootDropProb" value="10"/>
+		<property name="LootDropEntityClass" value="EntityLootContainerTrader"/>
+	</append>
+	<append xpath="/entity_classes">
+		<entity_class name="EntityLootContainerTrader">
+			<property name="Class" value="EntityLootContainer"/>
+			<property name="UserSpawnType" value="Console"/>
+			<property name="Mesh" value="@:Entities/LootContainers/zpackPrefab.prefab"/>
+			<property name="ModelType" value="Custom"/>
+			<property name="Prefab" value="Backpack"/>
+			<property name="Parent" value="Backpack"/>
+			<property name="IsEnemyEntity" value="false"/>
+			<property name="TimeStayAfterDeath" value="3600"/>
+			<property name="LootList" value="traderCorpse"/>
+			<property name="Faction" value="none"/>
+		</entity_class>
+	</append>
+	<!-- ===== end MortalTrader ===== -->
+
+
+	<!-- Backpack: allow up to 272 inventory slots (XL backpack: 48 base + 224) -->
+	<set xpath="/entity_classes/entity_class[@name='playerMale']/property[@name='MaxBagSize']/@value">272</set>
+
+	<!-- Backpack: raise base carry capacity to 272 so all 272 slots can be used without the encumbrance slowdown -->
+	<setattribute xpath="/entity_classes/entity_class[@name='playerMale']/effect_group/triggered_effect[@cvar='.carryCapacityBase' and @operation='set']" name="value">272</setattribute>
 
 	<append xpath="/entity_classes/entity_class[@name='playerMale']">
 		<property class="ItemsOnEnterGame">
@@ -1377,6 +1411,12 @@
             <property name="AvatarController" value="AvatarAnimalController"/>
             <property name="ModelType" value="Standard"/>
             <property name="Prefab" value="@:Entities/Animals/Bird/animalBirdChickenPrefab.prefab"/>
+			<property name="TintMaterial0" value="#008000"/>
+			<property name="TintMaterial1" value="#008000"/>
+			<property name="TintMaterial2" value="#008000"/>
+			<property name="TintMaterial3" value="#008000"/>
+			<property name="TintMaterial4" value="#008000"/>
+			<property name="TintShaderProperties" value="_Color,_TintColor,_EmissiveColor"/>
             <property name="PrefabCombined" value="true"/>
             <property name="Parent" value="Animals"/>
             <property name="HasDeathAnim" value="true"/>
@@ -6206,6 +6246,7 @@
 			<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+			<drop event="Harvest" name="PartyGirlsPanties" prob=".5" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -6264,6 +6305,7 @@
 			<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+			<drop event="Harvest" name="PartyGirlsPanties" prob=".75" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -6305,7 +6347,16 @@
 			<property name="DismemberMultiplierHead" value=".4"/><property name="DismemberMultiplierArms" value=".4"/><property name="DismemberMultiplierLegs" value=".4"/><!-- Radiated -->
 			<property name="PainResistPerHit" value=".9"/><!-- Radiated -->
 			<property name="ExperienceGain" value="^xpSlimRadiated01"/><!-- zombieKarenRadiated -->
-
+			<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
+			<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
+			<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+			<drop event="Harvest" name="PartyGirlsPanties" count="1" tag="allHarvest" tool_category="Butcher"/>
+			<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
+			<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
+			<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
+			<drop event="Harvest" name="resourceDefibrillator" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
+			<drop event="Harvest" name="resourceZombieHeart" prob=".1" count="1" tag="JewelsoftheWastelandHeartExtractionHarvest"/>
+			<drop event="Destroy" name="resourceBone" count="5,10" tag="butcherHarvest"/>
 			<effect_group name="Base Effects">
 				<passive_effect name="HealthMax" operation="base_set" value="^healthSlimRadiated"/>
 				<triggered_effect trigger="onOtherDamagedSelf" action="ModifyCVar" target="self" cvar="RadiatedRegenAmount" operation="set" value="4"/>
@@ -6322,7 +6373,7 @@
 			<property name="SoundSense" value="cocaine"/>
 			<property name="SoundHurt" value="zombiemale2pain"/>
 			<property name="SoundDeath" value="whispercocaine"/>
-			<property name="SoundAttack" value="GoodBoy"/>
+			<property name="SoundAttack" value="whispercocaine"/>
 			<property name="Mesh" value="#@modfolder:Resources/Zombie.unity3d?ZombieClown" />
 			<property name="SoundStepType" value="barehvystep"/>
 			<property name="ModelType" value="Standard"/>
@@ -6340,6 +6391,7 @@
 			<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 			<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
+			<drop event="Harvest" name="drugCocaine" count="1,2" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 			<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
 			<drop event="Harvest" name="resourceDefibrillator" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -7184,6 +7236,7 @@
 		<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+		<drop event="Harvest" name="BusinessManWallet" prob=".5" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -7197,6 +7250,7 @@
 		<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+		<drop event="Harvest" name="BusinessManWallet" prob=".75" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -7210,6 +7264,7 @@
 		<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="medicalIrradiatedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
+		<drop event="Harvest" name="BusinessManWallet" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePacemaker" prob=".1" count="1" tag="JewelsoftheWastelandLuckyStrikeHarvest"/>
@@ -7222,6 +7277,7 @@
 		<property name="LootListOnDeath" value="zombieBusinessManRadiated"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
+		<drop event="Harvest" name="BusinessManWallet" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>
@@ -7235,6 +7291,7 @@
 		<property name="LootListOnDeath" value="zombieBusinessManRadiated"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="medicalInfectedBloodBag" count="1" tag="allHarvest" tool_category="Butcher"/>
+		<drop event="Harvest" name="BusinessManWallet" count="1" tag="allHarvest" tool_category="Butcher"/>
 		<drop event="Harvest" name="foodRottingFlesh" count="1,3" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourceAnimalFat" count="1,2" tag="butcherHarvest"/>
 		<drop event="Harvest" name="resourcePotassiumNitratePowder" count="4,8" tag="butcherHarvest"/>

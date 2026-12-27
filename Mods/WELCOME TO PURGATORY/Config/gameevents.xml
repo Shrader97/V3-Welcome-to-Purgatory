@@ -490,4 +490,208 @@
 
 	</append>
 
+	<append xpath="gameevents">
+		<!-- Completion reward for the "Raw Foods" challenge group (MrCaveman's Challenge's). -->
+		<action_sequence name="challenge_group_reward_raw_foods">
+			<property name="allow_user_trigger" value="false" />
+			<property name="action_type" value="Game" />
+			<action class="AddXP">
+				<property name="xp_amount" value="10000" />
+			</action>
+		</action_sequence>
+	</append>
+
+
+	<!-- MrCaveman challenge rewards -->
+	<append xpath="/gameevents">
+		<action_sequence name="mc_reward_killExplodingZombieDog">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killExplodingZombieDog" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killExplodingDireWolf">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killExplodingDireWolf" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killMiniBossGrace">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killMiniBossGrace" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killPickleRick">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killPickleRick" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieHunter">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieHunter" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieSkinless">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieSkinless" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieMummy">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieMummy" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieParasite">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieParasite" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieMutant">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieMutant" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieWalker">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieWalker" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieColonelClank">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieColonelClank" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieButcher">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieButcher" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieSniper">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieSniper" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieCowboy">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieCowboy" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieFarmer">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieFarmer" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieStripper">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieStripper" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieClown">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieClown" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieFeralSpaceman">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieFeralSpaceman" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieJason">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieJason" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieMrScream">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieMrScream" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="mc_reward_killzombieKaren">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_killzombieKaren" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_advanced_hunter">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_advanced_hunter" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_advanced_farmer">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_advanced_farmer" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_advanced_gatherer">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_advanced_gatherer" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_Advanced_crafting">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_advanced_crafting" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_zombie_advanced_slayer">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_zombie_advanced_slayer" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+		<action_sequence name="challenge_group_reward_zombie_elite_slayer">
+			<property name="action_type" value="Game" />
+			<action class="AddQuest">
+				<property name="quest" value="quest_mc_group_zombie_elite_slayer" param1="quest" />
+				<property name="notify" value="false" />
+			</action>
+		</action_sequence>
+	</append>
 </configs>

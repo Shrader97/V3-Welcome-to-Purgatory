@@ -1,0 +1,1606 @@
+key,English
+animalHornet,Hornet
+animalQueenHornet,Queen Hornet
+animalRadiatedHornet,Radiated Hornet
+animalInfernalHornet,Infernal Hornet
+animalChargedHornet,Charged Hornet
+zombieBehemoth,Zombie Behemoth
+zombieBehemothRadiated,Radiated Behemoth
+zombieBootyWarrior,"Booty Warrior"
+animalCannibalRabbit,Rabbit
+animalCannibalChicken,Chicken
+
+perkPackMuleRank1LongDesc,Who has time to organize their stuff perfectly?\nCarry seven more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 10%.\nYour pack has a 5% chance to ignore physical damage when hit.,,"Wer hat schon Zeit, seine Sachen perfekt zu ordnen?\nTrage sieben weitere Gegenstände, ohne überladen zu sein.\nErhöht die Herstellungsgeschwindigkeit von Gegenständen aus deinem Inventar um 10%.\nDein Rucksack hat bei einem Treffer eine Chance von 5%, physischen Schaden zu ignorieren.",¿Quién tiene tiempo para organizar sus cosas a la perfección?\nLleva siete objetos más sin sufrir penalización por carga.\nAumenta en un 10% la velocidad de fabricación de objetos desde tu inventario.\nTu mochila tiene un 5% de probabilidad de ignorar el daño físico al ser golpeada.,Qui a le temps de ranger parfaitement toutes ses affaires ?\nTransportez sept objets supplémentaires sans être encombré.\nAugmente de 10 % la vitesse de fabrication des objets depuis votre inventaire.\nVotre sac a 5 % de chances d'ignorer les dégâts physiques lorsqu'il est touché.,Chi ha il tempo di organizzare tutto alla perfezione?\nTrasporta sette oggetti in più senza essere appesantito.\nAumenta del 10% la velocità di creazione degli oggetti dal tuo inventario.\nIl tuo zaino ha il 5% di probabilità di ignorare i danni fisici quando viene colpito.,持ち物を完璧に整理している暇なんてあるか？\n重量超過にならずにアイテムをさらに7個持ち運べる。\nインベントリから作成するアイテムのクラフト速度が10%上昇する。\nバッグは攻撃を受けた際、5%の確率で物理ダメージを無効化する。,누가 짐을 완벽하게 정리할 시간이 있겠어?\n짐 부담 없이 아이템을 7개 더 들고 다닐 수 있습니다.\n인벤토리에서 만드는 아이템의 제작 속도가 10% 증가합니다.\n가방은 맞았을 때 5% 확률로 물리 피해를 무시합니다.,"Kto ma czas, żeby idealnie układać swoje rzeczy?\nMożesz nosić o siedem przedmiotów więcej bez przeciążenia.\nZwiększa o 10% szybkość wytwarzania przedmiotów z ekwipunku.\nTwój plecak ma 5% szans na zignorowanie obrażeń fizycznych po trafieniu.",Quem tem tempo para organizar tudo perfeitamente?\nCarregue mais sete itens sem ficar sobrecarregado.\nAumenta em 10% a velocidade de fabricação de itens do seu inventário.\nSua mochila tem 5% de chance de ignorar dano físico quando for atingida.,У кого есть время идеально раскладывать свои вещи?\nНосите на семь предметов больше без перегруза.\nУвеличивает скорость создания предметов из инвентаря на 10%.\nВаш рюкзак имеет 5% шанс игнорировать физический урон при попадании.,Eşyalarını kusursuzca düzenlemeye kimin vakti var ki?\nYük altında kalmadan yedi eşya daha taşı.\nEnvanterindeki eşyaların üretim hızını %10 artırır.\nÇantan vurulduğunda fiziksel hasarı yok sayma şansı %5'dur.,谁有时间把东西整理得完美无缺？\n在不超负重的情况下额外携带7个物品。\n使从你的背包物品栏制作物品的速度提高10%。\n你的背包在受到击中时有5%的几率无视物理伤害。,誰有時間把東西整理得完美無缺？\n在不超負重的情況下額外攜帶7個物品。\n使從你的背包物品欄製作物品的速度提高10%。\n你的背包在受到擊中時有5%的機率無視物理傷害。
+perkPackMuleRank2LongDesc,You know it's in there somewhere.\nCarry an additional fourteen more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 20%.\nYour pack has a 10% chance to ignore physical damage when hit.,,"Du weißt, dass es irgendwo da drin ist.\nTrage vierzehn zusätzliche Gegenstände, ohne überladen zu sein.\nErhöht die Herstellungsgeschwindigkeit von Gegenständen aus deinem Inventar um 20%.\nDein Rucksack hat bei einem Treffer eine Chance von 10%, physischen Schaden zu ignorieren.","Sabes que está ahí dentro, en alguna parte.\nLleva catorce objetos adicionales sin sufrir penalización por carga.\nAumenta en un 20% la velocidad de fabricación de objetos desde tu inventario.\nTu mochila tiene un 10% de probabilidad de ignorar el daño físico al ser golpeada.","Vous savez qu'il est là-dedans, quelque part.\nTransportez quatorze objets supplémentaires sans être encombré.\nAugmente de 20 % la vitesse de fabrication des objets depuis votre inventaire.\nVotre sac a 10 % de chances d'ignorer les dégâts physiques lorsqu'il est touché.",Sai che è lì dentro da qualche parte.\nTrasporta quattordici oggetti aggiuntivi senza essere appesantito.\nAumenta del 20% la velocità di creazione degli oggetti dal tuo inventario.\nIl tuo zaino ha il 10% di probabilità di ignorare i danni fisici quando viene colpito.,どこかに入っているのは分かっている。\n重量超過にならずにアイテムをさらに14個持ち運べる。\nインベントリから作成するアイテムのクラフト速度が20%上昇する。\nバッグは攻撃を受けた際、10%の確率で物理ダメージを無効化する。,어딘가에 들어 있는 건 알고 있지.\n짐 부담 없이 아이템을 14개 더 들고 다닐 수 있습니다.\n인벤토리에서 만드는 아이템의 제작 속도가 20% 증가합니다.\n가방은 맞았을 때 10% 확률로 물리 피해를 무시합니다.,"Wiesz, że to gdzieś tam jest.\nMożesz nosić dodatkowe czternaście przedmiotów bez przeciążenia.\nZwiększa o 20% szybkość wytwarzania przedmiotów z ekwipunku.\nTwój plecak ma 10% szans na zignorowanie obrażeń fizycznych po trafieniu.",Você sabe que está aí em algum lugar.\nCarregue mais catorze itens sem ficar sobrecarregado.\nAumenta em 20% a velocidade de fabricação de itens do seu inventário.\nSua mochila tem 10% de chance de ignorar dano físico quando for atingida.,"Ты знаешь, что это где-то там.\nНосите ещё на четырнадцать предметов больше без перегруза.\nУвеличивает скорость создания предметов из инвентаря на 20%.\nВаш рюкзак имеет 10% шанс игнорировать физический урон при попадании.",Onun bir yerlerde orada olduğunu biliyorsun.\nYük altında kalmadan on dört eşya daha taşı.\nEnvanterindeki eşyaların üretim hızını %20 artırır.\nÇantan vurulduğunda fiziksel hasarı yok sayma şansı %10'dir.,你知道它就在里面的某个地方。\n在不超负重的情况下额外携带14个物品。\n使从你的背包物品栏制作物品的速度提高20%。\n你的背包在受到击中时有10%的几率无视物理伤害。,你知道它就在裡面的某個地方。\n在不超負重的情況下額外攜帶14個物品。\n使從你的背包物品欄製作物品的速度提高20%。\n你的背包在受到擊中時有10%的機率無視物理傷害。
+perkPackMuleRank3LongDesc,You know exactly where everything is.\nCarry twenty one additional items without being encumbered.\nIncreases the crafting speed of items from your inventory by 30%.\nYour pack has a 15% chance to ignore physical damage when hit.,,"Du weißt ganz genau, wo alles ist.\nTrage einundzwanzig zusätzliche Gegenstände, ohne überladen zu sein.\nErhöht die Herstellungsgeschwindigkeit von Gegenständen aus deinem Inventar um 30%.\nDein Rucksack hat bei einem Treffer eine Chance von 15%, physischen Schaden zu ignorieren.",Sabes exactamente dónde está todo.\nLleva veintiún objetos adicionales sin sufrir penalización por carga.\nAumenta en un 30% la velocidad de fabricación de objetos desde tu inventario.\nTu mochila tiene un 15% de probabilidad de ignorar el daño físico al ser golpeada.,Vous savez exactement où se trouve chaque chose.\nTransportez vingt-et-un objets supplémentaires sans être encombré.\nAugmente de 30 % la vitesse de fabrication des objets depuis votre inventaire.\nVotre sac a 15 % de chances d'ignorer les dégâts physiques lorsqu'il est touché.,Sai esattamente dove si trova ogni cosa.\nTrasporta ventuno oggetti aggiuntivi senza essere appesantito.\nAumenta del 30% la velocità di creazione degli oggetti dal tuo inventario.\nIl tuo zaino ha il 15% di probabilità di ignorare i danni fisici quando viene colpito.,どこに何があるかを正確に把握している。\n重量超過にならずにアイテムをさらに21個持ち運べる。\nインベントリから作成するアイテムのクラフト速度が30%上昇する。\nバッグは攻撃を受けた際、15%の確率で物理ダメージを無効化する。,어디에 뭐가 있는지 정확히 알고 있지.\n짐 부담 없이 아이템을 21개 더 들고 다닐 수 있습니다.\n인벤토리에서 만드는 아이템의 제작 속도가 30% 증가합니다.\n가방은 맞았을 때 15% 확률로 물리 피해를 무시합니다.,"Dokładnie wiesz, gdzie co jest.\nMożesz nosić dodatkowe dwadzieścia jeden przedmiotów bez przeciążenia.\nZwiększa o 30% szybkość wytwarzania przedmiotów z ekwipunku.\nTwój plecak ma 15% szans na zignorowanie obrażeń fizycznych po trafieniu.",Você sabe exatamente onde está cada coisa.\nCarregue mais vinte e um itens sem ficar sobrecarregado.\nAumenta em 30% a velocidade de fabricação de itens do seu inventário.\nSua mochila tem 15% de chance de ignorar dano físico quando for atingida.,"Ты точно знаешь, где что лежит.\nНосите ещё на двадцать один предмет больше без перегруза.\nУвеличивает скорость создания предметов из инвентаря на 30%.\nВаш рюкзак имеет 15% шанс игнорировать физический урон при попадании.",Her şeyin tam olarak nerede olduğunu biliyorsun.\nYük altında kalmadan yirmi bir eşya daha taşı.\nEnvanterindeki eşyaların üretim hızını %30 artırır.\nÇantan vurulduğunda fiziksel hasarı yok sayma şansı %15'dur.,你清楚地知道每样东西在哪里。\n在不超负重的情况下额外携带21个物品。\n使从你的背包物品栏制作物品的速度提高30%。\n你的背包在受到击中时有15%的几率无视物理伤害。,你清楚地知道每樣東西在哪裡。\n在不超負重的情況下額外攜帶21個物品。\n使從你的背包物品欄製作物品的速度提高30%。\n你的背包在受到擊中時有15%的機率無視物理傷害。
+perkPackMuleRank4LongDesc,"You just passed inspection, private.\nCarry twenty eight more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 40%.\nYour pack has a 20% chance to ignore physical damage when hit.",,"Du hast die Inspektion gerade bestanden, Soldat.\nTrage achtundzwanzig weitere Gegenstände, ohne überladen zu sein.\nErhöht die Herstellungsgeschwindigkeit von Gegenständen aus deinem Inventar um 40%.\nDein Rucksack hat bei einem Treffer eine Chance von 20%, physischen Schaden zu ignorieren.","Acabas de pasar la inspección, soldado.\nLleva veintiocho objetos más sin sufrir penalización por carga.\nAumenta en un 40% la velocidad de fabricación de objetos desde tu inventario.\nTu mochila tiene un 20% de probabilidad de ignorar el daño físico al ser golpeada.","Vous venez de réussir l'inspection, soldat.\nTransportez vingt-huit objets supplémentaires sans être encombré.\nAugmente de 40 % la vitesse de fabrication des objets depuis votre inventaire.\nVotre sac a 20 % de chances d'ignorer les dégâts physiques lorsqu'il est touché.","Hai appena superato l'ispezione, soldato.\nTrasporta ventotto oggetti in più senza essere appesantito.\nAumenta del 40% la velocità di creazione degli oggetti dal tuo inventario.\nIl tuo zaino ha il 20% di probabilità di ignorare i danni fisici quando viene colpito.",点検合格だ、新兵。\n重量超過にならずにアイテムをさらに28個持ち運べる。\nインベントリから作成するアイテムのクラフト速度が40%上昇する。\nバッグは攻撃を受けた際、20%の確率で物理ダメージを無効化する。,"방금 점검을 통과했군, 이병.\n짐 부담 없이 아이템을 28개 더 들고 다닐 수 있습니다.\n인벤토리에서 만드는 아이템의 제작 속도가 40% 증가합니다.\n가방은 맞았을 때 20% 확률로 물리 피해를 무시합니다.","Właśnie przeszedłeś inspekcję, szeregowcu.\nMożesz nosić o dwadzieścia osiem przedmiotów więcej bez przeciążenia.\nZwiększa o 40% szybkość wytwarzania przedmiotów z ekwipunku.\nTwój plecak ma 20% szans na zignorowanie obrażeń fizycznych po trafieniu.","Você acabou de passar na inspeção, soldado.\nCarregue mais vinte e oito itens sem ficar sobrecarregado.\nAumenta em 40% a velocidade de fabricação de itens do seu inventário.\nSua mochila tem 20% de chance de ignorar dano físico quando for atingida.","Ты только что прошёл проверку, рядовой.\nНосите ещё на двадцать восемь предметов больше без перегруза.\nУвеличивает скорость создания предметов из инвентаря на 40%.\nВаш рюкзак имеет 20% шанс игнорировать физический урон при попадании.","Denetimden yeni geçtin, er.\nYük altında kalmadan yirmi sekiz eşya daha taşı.\nEnvanterindeki eşyaların üretim hızını %40 artırır.\nÇantan vurulduğunda fiziksel hasarı yok sayma şansı %20'tır.",你刚通过检查，列兵。\n在不超负重的情况下额外携带28个物品。\n使从你的背包物品栏制作物品的速度提高40%。\n你的背包在受到击中时有20%的几率无视物理伤害。,你剛通過檢查，列兵。\n在不超負重的情況下額外攜帶28個物品。\n使從你的背包物品欄製作物品的速度提高40%。\n你的背包在受到擊中時有20%的機率無視物理傷害。
+perkPackMuleRank5LongDesc,Now you're showing off! You're either part mule or strongman.\nCarry thirty five more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 50%.\nYour pack has a 25% chance to ignore physical damage when hit.,,"Jetzt gibst du an! Du bist entweder teils Maultier oder ein Kraftprotz.\nTrage fünfunddreißig weitere Gegenstände, ohne überladen zu sein.\nErhöht die Herstellungsgeschwindigkeit von Gegenständen aus deinem Inventar um 50%.\nDein Rucksack hat bei einem Treffer eine Chance von 25%, physischen Schaden zu ignorieren.",¡Ahora presumes! O eres mitad mula o un forzudo.\nLleva treinta y cinco objetos más sin sufrir penalización por carga.\nAumenta en un 50% la velocidad de fabricación de objetos desde tu inventario.\nTu mochila tiene un 25% de probabilidad de ignorar el daño físico al ser golpeada.,"Là, vous frimez ! Vous êtes soit à moitié mule, soit colosse.\nTransportez trente-cinq objets supplémentaires sans être encombré.\nAugmente de 50 % la vitesse de fabrication des objets depuis votre inventaire.\nVotre sac a 25 % de chances d'ignorer les dégâts physiques lorsqu'il est touché.",Adesso ti stai davvero mettendo in mostra! Sei metà mulo o un vero forzuto.\nTrasporta trentacinque oggetti in più senza essere appesantito.\nAumenta del 50% la velocità di creazione degli oggetti dal tuo inventario.\nIl tuo zaino ha il 25% di probabilità di ignorare i danni fisici quando viene colpito.,見せつけてきたな！ もはやラバの血が混じっているか、怪力自慢だ。\n重量超過にならずにアイテムをさらに35個持ち運べる。\nインベントリから作成するアイテムのクラフト速度が50%上昇する。\nバッグは攻撃を受けた際、25%の確率で物理ダメージを無効化する。,이제 자랑까지 하는군! 노새 피가 섞였거나 장사꾼이 아니라 장사 같은 힘꾼이야.\n짐 부담 없이 아이템을 35개 더 들고 다닐 수 있습니다.\n인벤토리에서 만드는 아이템의 제작 속도가 50% 증가합니다.\n가방은 맞았을 때 25% 확률로 물리 피해를 무시합니다.,"Teraz to już się popisujesz! Albo jesteś po części mułem, albo siłaczem.\nMożesz nosić o trzydzieści pięć przedmiotów więcej bez przeciążenia.\nZwiększa o 50% szybkość wytwarzania przedmiotów z ekwipunku.\nTwój plecak ma 25% szans na zignorowanie obrażeń fizycznych po trafieniu.","Agora você está se exibindo! Ou você é meio mula, ou um homem muito forte.\nCarregue mais trinta e cinco itens sem ficar sobrecarregado.\nAumenta em 50% a velocidade de fabricação de itens do seu inventário.\nSua mochila tem 25% de chance de ignorar dano físico quando for atingida.","Ну всё, теперь ты выпендриваешься! Ты либо наполовину мул, либо силач.\nНосите ещё на тридцать пять предметов больше без перегруза.\nУвеличивает скорость создания предметов из инвентаря на 50%.\nВаш рюкзак имеет 25% шанс игнорировать физический урон при попадании.",Artık hava atıyorsun! Ya yarı katırsın ya da tam bir güçlü adamsın.\nYük altında kalmadan otuz beş eşya daha taşı.\nEnvanterindeki eşyaların üretim hızını %50 artırır.\nÇantan vurulduğunda fiziksel hasarı yok sayma şansı %25'dir.,现在你可是在炫耀了！你不是半头骡子，就是个大力士。\n在不超负重的情况下额外携带35个物品。\n使从你的背包物品栏制作物品的速度提高50%。\n你的背包在受到击中时有25%的几率无视物理伤害。,現在你可是在炫耀了！你不是半頭騾子，就是個大力士。\n在不超負重的情況下額外攜帶35個物品。\n使從你的背包物品欄製作物品的速度提高50%。\n你的背包在受到擊中時有25%的機率無視物理傷害。
+
+
+animalShark,"SharkTimeGaming"
+animalBabyShark,"Baby Shark"
+resourcePhoenixTearDuct,"Phoenix Tear Duct"
+resourcePhoenixFeather,"Phoenix Feather"
+resourceBatWing,"Bat Wing"
+zombieHunter,Hunter
+zombieFeralHunter,Feral Hunter
+zombieRadiatedHunter,Radiated Hunter
+zombieChargedHunter,Charged Hunter
+zombieInfernalHunter,Infernal Hunter
+zombieSuperRadiatedHunter,Super Radiated Hunter
+zombieMummy,Mummy
+zombieFeralMummy,Feral Mummy
+zombieMummyRadiated,Radiated Mummy
+zombieMummyCharged,Mummy Charged
+zombieMummyInfernal,Mummy Infernal
+zombieMummySuperRadiated,Super Radiated Mummy
+zombieParasite,Parasite
+zombieParasiteFeral,Parasite Feral
+zombieParasiteRadiated,Radiated Parasite
+zombieParasiteCharged,Charged Parasite
+zombieParasiteInfernal,Infernal Parasite
+zombieParasiteSuperRadiated,Super Radiated Parasite
+zombieParasiteCrawler,Parasite Crawler
+zombieParasiteFeralCrawler,Feral Parasite Crawler
+zombieParasiteRadiatedCrawler,Radiated Parasite Crawler
+zombieParasiteChargedCrawler,Charged Parasite Crawler
+zombieParasiteInfernalCrawler,Infernal Parasite Crawler
+zombieParasiteSuperRadiatedCrawler,Super Radiated Parasite Crawler
+zombieParasiteSpider,Parasite Spider
+zombieParasiteFeralSpider,Feral Parasite Spider
+zombieParasiteRadiatedSpider,Radiated Parasite Spider
+zombieParasiteChargedSpider,Charged Parasite Spider
+zombieParasiteInfernalSpider,Infernal Parasite Spider
+zombieParasiteSuperRadiatedSpider,Super Radiated Parasite Spider
+zombieSkinless,Skinless
+zombieSkinlessSpider,Skinless Spider
+zombieMutant,Mutant
+zombieMutantFeral,Feral Mutant
+zombieMutantRadiated,Radiated Mutant
+zombieMutantCharged,Charged Mutant
+zombieMutantInfernal,Infernal Mutant
+zombieMutantSuperRadiated,Super Radiated Mutant
+zombieWalker,Walker
+zombieFeralWalker,Feral Walker
+zombieRadiatedWalker,Radiated Walker
+zombieChargedWalker,Charged Walker
+zombieInfernalWalker,Infernal Walker
+zombieSuperRadiatedWalker,Super Radiated Walker
+zombieColonelClank,Colonel Clank
+zombieFeralColonelClank,Feral Colonel Clank
+zombieRadiatedColonelClank,Radiated Colonel Clank
+zombieChargedColonelClank,Charged Colonel Clank
+zombieInfernalColonelClank,Infernal Colonel Clank
+zombieSuperRadiatedColonelClank,Super Radiated Colonel Clank
+zombieButcher,Butcher
+zombieFeralButcher,Feral Butcher
+zombieRadiatedButcher,Radiated Butcher
+zombieChargedButcher,Charged Butcher
+zombieInfernalButcher,Infernal Butcher
+zombieSuperRadiatedButcher,Super Radiated Butcher
+zombieSniper,Sniper
+zombieFeralSniper,Feral Sniper
+zombieRadiatedSniper,Radiated Sniper
+zombieChargedSniper,Charged Sniper
+zombieInfernalSniper,InfernalSniper
+zombieSuperRadiatedSniper,Super Radiated Sniper
+zombieDryedMummy,Dryed Mummy
+zombieDryedFeralMummy,Dryed Feral Mummy
+zombieDryedRadiatedMummy,Dryed Radiated Mummy
+zombieDryedChargedMummy,Dryed Charged Mummy
+zombieDryedInfernalMummy,Dryed Infernal Mummy
+zombieDryedSuperRadiatedMummy,Dryed Super Radiated Mummy
+zombieCheerLeader,Cheer Leader
+zombieCheerLeaderFeral,Feral Cheer Leader
+zombieCheerLeaderRadiated,Radiated Cheer Leader
+zombieCowboy,Cowboy
+zombieCowboyFeral,Feral Cowboy
+zombieCowboyRadiated,Radiated Cowboy
+zombieFarmer,Farmer
+zombieFarmerFeral,Feral Farmer
+zombieRadiatedFarmer,Radiated Farmer
+zombieStripper,Stripper
+zombieStripperFeral,Feral Stripper
+zombieRadiatedStripper,Radiated Stripper
+zombieClown,Clown
+zombieFeralSpaceman,Feral Spaceman
+zombieRadiatedSpaceman,Radiated Spaceman
+zombieJason,Jason
+zombieJasonFeral,Feral Jason
+zombieRadiatedJason,Radiated Jason
+zombieMrScream,Mr Scream
+zombieMrFeralScream,Mr Feral Scream
+zombieMrRadiatedScream,Mr Radiated Scream
+zombieKaren,Karen
+zombieKarenFeral,Feral Karen
+zombieKarenRadiated,Radiated Karen
+
+
+
+
+
+
+
+resourceSkillMagazineScrap,Skill Magazine Scrap
+resourceSkillMagazineScrapDesc,"Skill Magazine Scrap can assembled into a skill magazine."
+writingDesk,Writing Desk
+writingDeskDesc,"Who doesn't love a stylish desk in the home? Can be used to create skill and class books for less resources."
+
+quest_genericskillpoints,Skill Point Book
+quest_genericskillpoints_offer,"This quest is a workaround to grant you +1 generic skill point, instead of a point for a particular skill. It will auto-complete on acceptance."
+quest_genericskillpoints_subtitle,Gain A Skill Point
+quest_genericskillpoints_description,"This quest is a workaround to grant you +1 generic skill point, instead of a point for a particular skill. It will auto-complete on acceptance."
+
+quest_Multigenericskillpoints,Skill Point Book
+quest_Multigenericskillpoints_offer,"This quest is a workaround to grant you +1 generic skill point, instead of a point for a particular skill. It will auto-complete on acceptance."
+quest_Multigenericskillpoints_subtitle,Gain A Skill Point
+quest_Multigenericskillpoints_description,"This quest is a workaround to grant you +1 generic skill point, instead of a point for a particular skill. It will auto-complete on acceptance."
+
+skillGenericBook,Generic Skill Notes
+skillGenericDesc,A pretty rare book full of general knowledge and useful information (+1 skill point to assign).
+
+skillMultiGenericBook,Generic Skill Notes
+skillMultiGenericDesc,A pretty rare book full of general knowledge and useful information (+25 skill point to assign).
+
+resourceCopperPlate,"Copper Plate"
+
+resourceLeadPlate,"Lead Plate"
+
+drugAnti-NorovirusPill,"Anti-Norovirus Pill"
+
+drugAnti-TuberculosisPill,"Anti-Tuberculosis Pill"
+
+drugAnti-InfluenzaPill,"Anti-Influenza Pill"
+
+drugAnti-Norovirusvaccine,"Anti-Norovirus vaccine"
+
+drugAnti-Tuberculosisvaccine,"Anti-Tuberculosis vaccine"
+
+drugAnti-Influenzavaccine,"Anti-Influenza vaccine"
+
+
+MailPulmonologist,Note from the Unknown
+MailPulmonologistDesc,"To the one who found and reads this letter. Survivor! For a long time I tried to create a cure for Tuberculosis and protection against infection of Tuberculosis, I succeeded! But the horde of zombies that were chasing me drove me into a trap. There is little time left and the zombies will break down the doors of the room in which I took refuge. I'll die... Fulfill my last wish! Take the vaccine recipe from my suitcase and share it with good people! Farewell..."
+
+BagPulmonologist1,"Pulmonologist's Suitcase"
+BagPulmonologist1Desc,"The suitcase contains a note from the Pulmonologist I."
+
+BagPulmonologist2,"Pulmonologist's Suitcase"
+BagPulmonologist2Desc,"The suitcase contains a note from the Pulmonologist II."
+
+BagPulmonologist3,"Pulmonologist's Suitcase"
+BagPulmonologist3Desc,"The suitcase contains a note from Pulmonologist III."
+
+BagPulmonologist4,"Pulmonologist's Suitcase"
+BagPulmonologist4Desc,"The suitcase contains a note from Pulmonologist IV and an experimental sample of a Tuberculosis and Influenza vaccine."
+
+BagPulmonologist5,"Pulmonologist's Suitcase"
+BagPulmonologist5Desc,"The suitcase contains a bloody letter from the Pulmonologist and a recipe for a Tuberculosis and Influenza vaccine."
+
+Note1Pulmonologist,"Pulmonologist's Note I"
+Note1PulmonologistDesc,"The note contains the address where the Pulmonologist began experiments to create a vaccine that would stop the effects of the Tuberculosis and Influenza."
+
+Note2Pulmonologist,"Pulmonologist's Note II"
+Note2PulmonologistDesc,"In the note, the Pulmonologist complains that it is impossible to work in this building, there are no tools and zombies are constantly attacking. We need to find a new place to work (the address is indicated in the margins of the note)."
+
+Note3Pulmonologist,"Pulmonologist's Note III"
+Note3PulmonologistDesc,"In the note, the Pulmonologist reports that he was able to make mod to protect yourself, the protection is complete! All that remains is to find laboratory equipment and create a vaccine against Tuberculosisand and Influenza (the following address is written in small handwriting)."
+
+Note4Pulmonologist,"Pulmonologist's Note IV"
+Note4PulmonologistDesc,"In the note, the Pulmonologist reports that he was able to make a pill against Tuberculosis and Influenza, but he was tracked down by a horde of zombies, he will try to hide from the zombies at this address."
+
+Note5Pulmonologist,"Pulmonologist's Note V"
+Note5PulmonologistDesc,"In the note, the Pulmonologist reports that he was able to make a vaccine against Tuberculosis and Influenza, but he was tracked down by a horde of zombies, he will try to hide from the zombies at this address."
+
+
+Note1Pulmonologist,Explore Location
+Note1Pulmonologist_subtitle,You must find traces of the Pulmonologist and his research.
+Note1Pulmonologist_Desc,You must find traces of the Pulmonologist and his research.
+Note1Pulmonologist_offer,"You must find traces of the Pulmonologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note2Pulmonologist,Explore Location
+Note2Pulmonologist_subtitle,You must find traces of the Pulmonologist and his research.
+Note2Pulmonologist_Desc,You must find traces of the Pulmonologist and his research.
+Note2Pulmonologist_offer,"You must find traces of the Pulmonologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note3Pulmonologist,Explore Location
+Note3Pulmonologist_subtitle,You must find traces of the Pulmonologist and his research.
+Note3Pulmonologist_Desc,You must find traces of the Pulmonologist and his research.
+Note3Pulmonologist_offer,"You must find traces of the Pulmonologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note4Pulmonologist,Explore Location
+Note4Pulmonologist_subtitle,You must find traces of the Pulmonologist and his research.
+Note4Pulmonologist_Desc,You must find traces of the Pulmonologist and his research.
+Note4Pulmonologist_offer,"You must find traces of the Pulmonologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note5Pulmonologist,Explore Location
+Note5Pulmonologist_subtitle,You must find traces of the Pulmonologist and his research.
+Note5Pulmonologist_Desc,You must find traces of the Pulmonologist and his research.
+Note5Pulmonologist_offer,"You must find traces of the Pulmonologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+
+
+
+MailGastroenterologist,Note from the Unknown
+MailGastroenterologistDesc,"To the one who found and reads this letter. Survivor! For a long time I tried to create a cure for Norovirus and protection against infection of Norovirus, I succeeded! But the horde of zombies that were chasing me drove me into a trap. There is little time left and the zombies will break down the doors of the room in which I took refuge. I'll die... Fulfill my last wish! Take the vaccine recipe from my suitcase and share it with good people! Farewell..."
+
+BagGastroenterologist1,"Gastroenterologist's Suitcase"
+BagGastroenterologist1Desc,"The suitcase contains a note from the Gastroenterologist I."
+
+BagGastroenterologist2,"Gastroenterologist's Suitcase"
+BagGastroenterologist2Desc,"The suitcase contains a note from the Gastroenterologist II."
+
+BagGastroenterologist3,"Gastroenterologist's Suitcase"
+BagGastroenterologist3Desc,"The suitcase contains a note from Gastroenterologist III."
+
+BagGastroenterologist4,"Gastroenterologist's Suitcase"
+BagGastroenterologist4Desc,"The suitcase contains a note from Gastroenterologist IV and an experimental sample of a Norovirus vaccine."
+
+BagGastroenterologist5,"Gastroenterologist's Suitcase"
+BagGastroenterologist5Desc,"The suitcase contains a bloody letter from the Gastroenterologist and a recipe for a Norovirus vaccine."
+
+Note1Gastroenterologist,"Gastroenterologist's Note I"
+Note1GastroenterologistDesc,"The note contains the address where the Gastroenterologist began experiments to create a vaccine that would stop the effects of the Norovirus."
+
+Note2Gastroenterologist,"Gastroenterologist's Note II"
+Note2GastroenterologistDesc,"In the note, the Gastroenterologist complains that it is impossible to work in this building, there are no tools and zombies are constantly attacking. We need to find a new place to work (the address is indicated in the margins of the note)."
+
+Note3Gastroenterologist,"Gastroenterologist's Note III"
+Note3GastroenterologistDesc,"In the note, the Gastroenterologist reports that he was able to make mod to protect yourself, the protection is complete! All that remains is to find laboratory equipment and create a vaccine against Norovirus (the following address is written in small handwriting)."
+
+Note4Gastroenterologist,"Gastroenterologist's Note IV"
+Note4GastroenterologistDesc,"In the note, the Gastroenterologist reports that he was able to make a vaccine against Norovirus, but he was tracked down by a horde of zombies, he will try to hide from the zombies at this address."
+
+
+Note1Gastroenterologist,Explore Location
+Note1Gastroenterologist_subtitle,You must find traces of the Gastroenterologist and his research.
+Note1Gastroenterologist_Desc,You must find traces of the Gastroenterologist and his research.
+Note1Gastroenterologist_offer,"You must find traces of the Gastroenterologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note2Gastroenterologist,Explore Location
+Note2Gastroenterologist_subtitle,You must find traces of the Gastroenterologist and his research.
+Note2Gastroenterologist_Desc,You must find traces of the Gastroenterologist and his research.
+Note2Gastroenterologist_offer,"You must find traces of the Gastroenterologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note3Gastroenterologist,Explore Location
+Note3Gastroenterologist_subtitle,You must find traces of the Gastroenterologist and his research.
+Note3Gastroenterologist_Desc,You must find traces of the Gastroenterologist and his research.
+Note3Gastroenterologist_offer,"You must find traces of the Gastroenterologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note4Gastroenterologist,Explore Location
+Note4Gastroenterologist_subtitle,You must find traces of the Gastroenterologist and his research.
+Note4Gastroenterologist_Desc,You must find traces of the Gastroenterologist and his research.
+Note4Gastroenterologist_offer,"You must find traces of the Gastroenterologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+Note5Gastroenterologist,Explore Location
+Note5Gastroenterologist_subtitle,You must find traces of the Gastroenterologist and his research.
+Note5Gastroenterologist_Desc,You must find traces of the Gastroenterologist and his research.
+Note5Gastroenterologist_offer,"You must find traces of the Gastroenterologist and his research. \n\n[FFD700]Are you ready to go on a search?"
+
+
+buffInfluenza01GetBetterDesc,You have a treated mild Influenza. Continue medication until Influenza is cleared up.\nGetting hit by zombies or animals will make an Influenza worse.,
+buffInfluenza01GetBetterName,Treated Mild Influenza,
+buffInfluenza01UntreatedDesc,You have a mild Influenza.\nIt will get worse until treated with honey or antibiotics.\nGetting hit by zombies or animals will make an Influenza worse.,
+buffInfluenza01UntreatedName,Mild Influenza,
+buffInfluenza01UntreatedTooltip,You are infected. Take antibiotics to avoid symptoms.,
+buffInfluenza02GetBetterDesc,You have a treated serious Influenza. Continue medication and keep an eye on the wound.\nGetting hit by zombies or animals will make an Influenza worse.\n\nStamina Regeneration -12.5%,
+buffInfluenza02GetBetterName,Treated Influenza,
+buffInfluenza02UntreatedDesc,You have a serious Influenza. If left untreated it could lead to severe Influenza which can cause death. Take antibiotics as soon as possible.\nGetting hit by zombies or animals will make an Influenza worse.\n\nStamina Regeneration -25%,
+buffInfluenza02UntreatedName,Influenza,
+buffInfluenza03GetBetterDesc,You have a treated life threatening severe Influenza. Continue Medication and avoid contact with infectious substances.\n\nStamina Regeneration -17%\nAll Attributes -1,
+buffInfluenza03GetBetterName,Treated Severe Influenza,
+buffInfluenza03UntreatedDesc,You have a life threatening severe Influenza. Take antibiotics immediately.\n\nStamina Regeneration -35%\nAll Attributes -1,
+buffInfluenza03UntreatedName,Severe Influenza,
+buffInfluenza04Tooltip,You have died from an Influenza.,
+buffInfluenzaCureDisplayDesc,You have taken antibiotic medicine which will reduce Influenza that you may be suffering. You can stack antibiotic medicines to increase duration.,
+buffInfluenzaCureDisplayName,Antibiotic Medicine,
+buffInfluenzaGettingWorseTooltip,Your Influenza will no longer heal on its own.,
+buffInfluenzaImmunityDesc,Your immune system is an Influenza fighting machine!,
+buffInfluenzaImmunityName,Influenza Immunity
+
+buffNorovirus01GetBetterDesc,You have a treated mild Norovirus. Continue medication until Norovirus is cleared up.\nGetting hit by zombies or animals will make an Norovirus worse.,
+buffNorovirus01GetBetterName,Treated Mild Norovirus,
+buffNorovirus01UntreatedDesc,You have a mild Norovirus.\nIt will get worse until treated with honey or antibiotics.\nGetting hit by zombies or animals will make an Norovirus worse.,
+buffNorovirus01UntreatedName,Mild Norovirus,
+buffNorovirus01UntreatedTooltip,You are infected. Take antibiotics to avoid symptoms.,
+buffNorovirus02GetBetterDesc,You have a treated serious Norovirus. Continue medication and keep an eye on the wound.\nGetting hit by zombies or animals will make an Norovirus worse.\n\nStamina Regeneration -12.5%,
+buffNorovirus02GetBetterName,Treated Norovirus,
+buffNorovirus02UntreatedDesc,You have a serious Norovirus. If left untreated it could lead to severe Norovirus which can cause death. Take antibiotics as soon as possible.\nGetting hit by zombies or animals will make an Norovirus worse.\n\nStamina Regeneration -25%,
+buffNorovirus02UntreatedName,Norovirus,
+buffNorovirus03GetBetterDesc,You have a treated life threatening severe Norovirus. Continue Medication and avoid contact with infectious substances.\n\nStamina Regeneration -17%\nAll Attributes -1,
+buffNorovirus03GetBetterName,Treated Severe Norovirus,
+buffNorovirus03UntreatedDesc,You have a life threatening severe Norovirus. Take antibiotics immediately.\n\nStamina Regeneration -35%\nAll Attributes -1,
+buffNorovirus03UntreatedName,Severe Norovirus,
+buffNorovirus04Tooltip,You have died from an Norovirus.,
+buffNorovirusCureDisplayDesc,You have taken antibiotic medicine which will reduce Norovirus that you may be suffering. You can stack antibiotic medicines to increase duration.,
+buffNorovirusCureDisplayName,Antibiotic Medicine,
+buffNorovirusGettingWorseTooltip,Your Norovirus will no longer heal on its own.,
+buffNorovirusImmunityDesc,Your immune system is an Norovirus fighting machine!,
+buffNorovirusImmunityName,Norovirus Immunity
+
+buffTuberculosis01GetBetterDesc,You have a treated mild Tuberculosis. Continue medication until Tuberculosis is cleared up.\nGetting hit by zombies or animals will make an Tuberculosis worse.,
+buffTuberculosis01GetBetterName,Treated Mild Tuberculosis,
+buffTuberculosis01UntreatedDesc,You have a mild Tuberculosis.\nIt will get worse until treated with honey or antibiotics.\nGetting hit by zombies or animals will make an Tuberculosis worse.,
+buffTuberculosis01UntreatedName,Mild Tuberculosis,
+buffTuberculosis01UntreatedTooltip,You are infected. Take antibiotics to avoid symptoms.,
+buffTuberculosis02GetBetterDesc,You have a treated serious Tuberculosis. Continue medication and keep an eye on the wound.\nGetting hit by zombies or animals will make an Tuberculosis worse.\n\nStamina Regeneration -12.5%,
+buffTuberculosis02GetBetterName,Treated Tuberculosis,
+buffTuberculosis02UntreatedDesc,You have a serious Tuberculosis. If left untreated it could lead to severe Tuberculosis which can cause death. Take antibiotics as soon as possible.\nGetting hit by zombies or animals will make an Tuberculosis worse.\n\nStamina Regeneration -25%,
+buffTuberculosis02UntreatedName,Tuberculosis,
+buffTuberculosis03GetBetterDesc,You have a treated life threatening severe Tuberculosis. Continue Medication and avoid contact with infectious substances.\n\nStamina Regeneration -17%\nAll Attributes -1,
+buffTuberculosis03GetBetterName,Treated Severe Tuberculosis,
+buffTuberculosis03UntreatedDesc,You have a life threatening severe Tuberculosis. Take antibiotics immediately.\n\nStamina Regeneration -35%\nAll Attributes -1,
+buffTuberculosis03UntreatedName,Severe Tuberculosis,
+buffTuberculosis04Tooltip,You have died from an Tuberculosis.,
+buffTuberculosisCureDisplayDesc,You have taken antibiotic medicine which will reduce Tuberculosis that you may be suffering. You can stack antibiotic medicines to increase duration.,
+buffTuberculosisCureDisplayName,Antibiotic Medicine,
+buffTuberculosisGettingWorseTooltip,Your Tuberculosis will no longer heal on its own.,
+buffTuberculosisImmunityDesc,Your immune system is an Tuberculosis fighting machine!,
+buffTuberculosisImmunityName,Tuberculosis Immunity
+
+foodSharkStew,Shark Stew
+foodBurgerFrenchFryes,"Hamburger & French Fryes"
+foodRamenNoodles,"Ramen Noodles"
+foodBoneBroth,"Bone Broth"
+
+modCigarette,"Cigarette Mod"
+modCigaretteDesc,"Light up and get a better deal from traders."
+modFacialPiercings,"Facial Piercings Mod"
+modFacialPiercingsDesc,"The risk of infection is not enough of a challenge? Try putting piercings of questionable origin into your skin!"
+
+
+
+resourceEmptyHoneycomb,"Empty honey frame"
+resourceEmptyHoneycombDesc,"Used in beekeeping. Place it in the beehive, and the bees will fill the frame with honey."
+resourceFullHoneycomb,"Full honey frame"
+resourceFullHoneycombDesc,"To eat the honey, simply remove it from the frame"
+foodHoney,"Honey"
+
+
+
+Heatedfloor,Heated Floor
+heatedfloorDesc,"The heat warms you up and drys you off.  \n This is used in the Snow Biome to keep you warm."
+
+Cooledfloor,Coolded Floor
+ColdfloorDesc,"The cold air cools you.  \n This is used in the Desert Biome to keep you cool."
+
+PreciousMetalForge,Precious Metal Forge
+resourceIronBar,Iron Bar
+resourceGoldBar,Gold Bar
+resourceSilverBar,Silver Bar
+resourcePlatinumBar,Platinum Bar
+resourceCopperBar,Copper Bar
+
+
+resourceScrapAluminum,Forged Aluminum
+
+
+
+zombieChargedBehemoth,"Charged Behemoth"
+
+zombieInfernalBehemoth,"Infernal Behemoth"
+
+zombieArmoredBehemoth,"Armored Behemoth"
+
+
+gunT0GrenadeLauncher,"Pipe Grenade Launcher"
+gunT1GrenadeLauncher,"Double Barrel Grenade Launcher"
+gunT2GrenadeLauncher,"Pump Grenade Launcher"
+gunT3GrenadeLauncher,"Muli Grenade Launcher"
+resourceGrenadeTip,"Grenade Tip"
+resourceGrenadeCasing,"Grenade Casing"
+40mmGAmmo,"40mm Grenade (Ammo)"
+40mmGHEAmmo,"40mm HE Grenade (Ammo)"
+40mmGForceAmmo,"40mm Force Grenade (Ammo)"
+
+resource4BoreBulletCasing,"4 Bore Bullet Casing"
+
+resource4BoreBulletTip,"4 Bore Bullet Tip"
+
+gunRifleT3Rifle4Bore,"4 Bore Rifle"
+
+gunHandgunT3Magnum4Bore,"4 Bore Magnum"
+
+buffSugerRushTooltip,"WOOHOO You have a Suger Rush!!!"
+
+PickleRickTooltip,"You Just Got Pickeled By Pickle Rick BITCH!!!"
+PickleRick,Pickle Rick
+buffBrainDrainName,"Brain Drain"
+buffBrainDrainDesc,"Removes all perks and reset base health."
+
+classStarter,"Class Token"
+classStarterDesc,"Use this Token to craft a starter kit. [FF00FF]See Descriptions in craft menu for contents before choosing."
+
+StartMedic,"Medic Class"
+StartmedicDesc,"Stun Baton \n Extra Medical Supplies \n Food Bundle \n LockPick Bundle \n Book \n Some Skill Magazines \n Repair Kit \n Bicycle"
+
+StartSalvage,"Salvage Class"
+StartSalvageDesc,"Sledge Hammer \n Wrench \n Food Bundle \n Medical Supplies \n LockPick Bundle \n Some Skill Magazines \n Repair Kit \n Bicycle"
+
+StartFarm,"Farmer Class"
+StartFarmDesc,"Baseball bat \n Iron Shovel \n Extra food \n Farm Bundle \n LockPick Bundle \n Some Skill Magazines \n Bicycle"
+
+StartMiner,"Miner Class"
+StartMinerDesc,"Pipe Baton \n Pickaxe \n Food Bundle \n Medical Supplies \n LockPick Bundle \n Repair Kit \n Some Skill Magazines \n Impact Bracers \n Bicycle"
+
+StartBrawler,"Brawler Class"
+StartBrawlerDesc,"Iron Knuckles \n Fire Axe \n Food Bundle \n Medical Supplies \n LockPick Bundle \n Repair Kit \n Some Skill Magazines \n Melee Right Cross Mod \n Bicycle"
+
+
+BerryTeaDesc,A warm healing tea made from blueberries and snowberries
+
+MixedTeaDesc,A cool refreshing mixed herbal tea that helps protect against the cold
+
+IcedCoffeeDesc,A cool energising iced coffee that helps protect against the cold whilst remaining just as hydrating as the hot counterpart
+
+YuccaChipsDesc,A handful of hearty wedge cut yucca chips
+
+HashbrownDesc,A small triangle of shredded fried potato. A nice snack
+
+MashPotatoDesc,This hefty pot of silky smooth mash potato could be a meal on it's own
+
+CornGritsDesc,A warm pot of boiled corn grits with animal fat
+
+BlueberryJamDesc,Sweet blueberry jam made from rendered fruits. Maybe too sweet on it's own
+
+YuccaJamDesc,Surprisingly savory whilst still being sweet. Yucca jam is made from rendered down yucca fruit
+
+EggSaladDesc,A basic egg salad made from boiled eggs. Boiled potato and oil dressing
+
+FriedMeatDesc,Meat that has been fried in a cornmeal coating
+
+CornChipsDesc,Crispy fried corn chips that make for a nice snack between bashing skulls in
+
+BBJamSandwichDesc,A simple cornbread sandwich with a sweet blueberry jam filling to help recover from a long day
+
+YuccaJamSandwichDesc,A simple cornbread sandwich with a savory yucca jam filling that helps get rid of even the strongest hunger pangs
+
+CoffeeCakeDesc,This cake offers the energising properties of coffee whilst still being delicious
+
+MushroomPieDesc,Savory and buttery pie crust filled to the brim with mushrooms
+
+MeatAndBeerPieDesc,Rich and savory pie crust with a meat and beer filling. Truly a feast fit for the best of the best
+
+FriedMushroomsDesc,Whole mushrooms coated in cornmeal and fried. A very filling snack
+
+FriedEggDesc,A simple sunny side up fried egg. The main component of any good breakfast
+
+FrenchToastDesc,Egg soaked cornbread that has been fried. Simple yet tasty
+
+HoneyGlazedMeatDesc,Roasted meat with a deep honey glaze covering it
+
+BlueberrySodaDesc,A refreshing carbonated soda made from blueberries
+
+CarbonatedWaterDesc,Carbonated water that is both refreshing and useful for digestion
+
+KvassSodaDesc,Kvass soda made from fermented cornbread to make it carbonated. A very basic soda
+
+VodkaDesc,Fermented and distilled potato water that will improve your bartering. This stuff packs a punch
+
+SnowberryGinDesc,A dry gin made from snowberries that will boost your ability to break blocks
+
+BlueberrySpongeDesc,Fluffy sponge cake with a very sweet blueberry jam filling. Filling for both the body and soul.
+
+YuccaSpongeDesc,Sweet and fluffy sponge cake with a somewhat savory yucca jam filling. Extremely filling
+
+CustardPieDesc,Buttery pie crust filled to the brim with a dense custard.
+
+ATEnergyTabletDesc,Energy tablets are great for getting you out of sticky situations. However you can get addicted to them.
+
+FudgeDesc,Sugary fudge that melts in the mouth and rots away the teeth. You didn't need those molars anyway
+
+PopcornDesc,Popped corn - the movie-goers favourite. A basic snack between meals
+
+RockCandyDesc,Unflavoured candy made mostly from sugar. Will give you quite the sugar rush
+
+RockCandyBlueberryDesc,Blueberry flavoured rock candy that tastes good and will give you a sugar rush
+
+RockCandySnowberryDesc,Snowberry infused rock candy that will help with digestion and give you a sugar rush
+
+SpongeCakeDesc,Dense sponge cake with sugar icing atop it.
+
+SugarExtractDesc,"You'd have to be pretty desperate to eat raw sugar. Used in soda, candies and cakes"
+
+SugarRushDesc,A slight rush from the amount of sugar you just ate. This allows you to slightly run faster
+SugarRushName,Sugar Rush
+SugarRushTooltip,That was a lot of sugar.
+
+ATEnergyTabletDesc,You can run faster. reload slightly quicker and become less exhausted.
+ATEnergyTabletName,Energy Rush
+ATEnergyTabletTooltip,What a rush!
+
+ColdDrinkName,Cold Drink
+ColdDrinkDesc,Iced drinks help you survive better in hot environments.
+FlourDesc,Handy in baking.
+sliceOfBreadDesc,"Just a slice of bread."
+
+
+toolBellowsDesc,"A tool that can be installed in a forge. It increases air flow and so the crafting speed of the forge."
+statCraftingSmeltTime,Forge Crafting Speed.
+
+buffCarRespawnTipDisplayName,"Vehicles Respawn Tip",
+buffCarRespawnTipDisplayDesc,"After salvaging a vehicle, a vehicle seat will be left behind to respawn/grow back.",
+buffCarRespawnTipDisplayTooltip,"THE SEAT GROWS INTO A NEW VEHICLE!!!",
+
+workingMicrowave,Microwave (Powered)
+workingMicrowaveDesc,"This microwave is powered already and can be used to heat up bowls of canned food to gain the maximum benefits from them."
+drinkBowlEmpty,Bowl (Empty)
+drinkBowlEmptyDesc,Use this empty bowl to heat up foods in the microwave.
+foodSoupChicken,Bowl of Chicken Soup
+foodSoupChickenDesc,Using your saved canned food with bowls in the microwave can give you additional benefits. Nothing beats a warm bowl of food.
+foodBowlPasta,Bowl of Pasta
+foodBowlPastaDesc,Using your saved canned food with bowls in the microwave can give you additional benefits. Nothing beats a warm bowl of food.
+foodBowlChili,Bowl of Chili
+foodBowlChiliDesc,Using your saved canned food with bowls in the microwave can give you additional benefits. Nothing beats a warm bowl of food.
+foodBeefStew,Bowl of Beef Stew
+foodBeefStewDesc,Using your saved canned food with bowls in the microwave can give you additional benefits. Nothing beats a warm bowl of food.
+foodLambSoup,Bowl of Lamb Soup
+foodLambSoupDesc,Using your saved canned food with bowls in the microwave can give you additional benefits. Nothing beats a warm bowl of food.
+foodTunaSandwich,Tuna Sandwich
+foodTunaSandwichDesc,Making a delicious tuna sandwich will give you some extra benefits.
+microwaveTip,The microwave can be placed and used to heat canned food recipes. Canned food recipes offer slightly more benefits to them than if you eat them in singles so save those cans when you can. Bowls can be found in loot and are used with the canned foods.,,
+microwaveTip_title,Microwave
+
+perkCaptainmModifierName,"Captain Modifier"
+
+perkCaptainmModifierRank1Desc,"Unlock Mods Stage 1"
+perkCaptainmModifierRank1LongDesc,"modGunBipod, modMeleeWoodSplitter, modArmorInsulatedLiner, modGunBarrelExtender, modGunLaserSight, modGunFlashlight, modArmorStealthBoots, modVehicleOffRoadHeadlights"
+
+perkCaptainmModifierRank2Desc,"Unlock Mods Stage 2"
+perkCaptainmModifierRank2LongDesc,"modMeleeGraveDigger, modGunForegrip, modArmorCoolingMesh, modShotgunSawedOffBarrel, modGunReflexSight, modGunChoke, modArmorWaterPurifier, modVehicleReserveFuelTank, Max Degradation"
+
+perkCaptainmModifierRank3Desc,"Unlock Mods Stage 3"
+perkCaptainmModifierRank3LongDesc,"modMeleeStructuralBrace, modGunMagazineExtender, modGunMeleeTheHunter, modGunMuzzleBrake, modGunDuckbill, modArmorStoragePocket, modArmorHelmetLight, modVehiclePlow, modMeleeBurningFist"
+
+perkCaptainmModifierRank4Desc,"Unlock Mods Stage 4"
+perkCaptainmModifierRank4LongDesc,"modArmorPlatingBasic, modGunScopeSmall, modArmorImprovedFittings, modArmorBandolier, modGunRetractingStock, modArmorDoubleStoragePocket, modArmorCigar, modRoboticDroneArmorPlatingMod, Super Max Degradation"
+
+perkCaptainmModifierRank5Desc,"Unlock Mods Stage 5"
+perkCaptainmModifierRank5LongDesc,"modGunChoke, modGunTriggerGroupSemi, modGunTriggerGroupAutomatic, modGunTriggerGroupBurst3, modArmorPlatingReinforced, modGunScopeMedium, modVehicleFuelSave,modRoboticDroneMedicModr, modArmor12SlotStoragePocket"
+
+perkCaptainmModifierRank6Desc,"Unlock Mods Stage 6"
+perkCaptainmModifierRank6LongDesc,"modGunSoundSuppressorSilencer, modGunBowPolymerString, modMeleeErgonomicGrip,modMeleeClubBarbedWire, modFuelTankSmall, modArmorTripleStoragePocket, modVehicleArmor, modRoboticDroneMedicMod, modMeleeRightCross"
+
+perkCaptainmModifierRank7Desc,"Unlock Mods Stage 7"
+perkCaptainmModifierRank7LongDesc,"modGunShotgunTubeExtenderMagazine, modGunBowArrowRest, modMeleeFortifyingGrip, modMeleeFiremansAxeMod, modArmorCustomizedFittings, modArmorImpactBracing, modRoboticDroneMoraleBoosterMod, modPusher"
+
+perkCaptainmModifierRank8Desc,"Unlock Mods Stage 8"
+perkCaptainmModifierRank8LongDesc,"modGunCrippleEm, modMeleeTemperedBlade, modMeleeSerratedBlade, modMeleeDiamondTip, modMeleeClubBurningShaft, modArmorMuffledConnectors, modVehicleExpandedSeat, modRoboticDroneHeadlampMod, modBerserk"
+
+perkCaptainmModifierRank9Desc,"Unlock Mods Stage 9"
+perkCaptainmModifierRank9LongDesc,"modGunDrumMagazineExtender, modMeleeWeightedHead, modMeleeClubMetalChain, modMeleeIronBreaker,modFuelTankLarge, modArmorQuadStoragePocket, modVehicleSuperCharger, modVehicleFuelSaver, modMeleeStunRepulsor"
+
+perkCaptainmModifierRank10Desc,"Unlock Mods Stage 10"
+perkCaptainmModifierRank10LongDesc,"modGunScopeLarge, modGunMeleeRadRemover, modMeleeClubMetalSpikes,modMeleeBunkerBuster, modMeleeStunBatonRepulsor, modArmorAdvancedMuffledConnectors, modRoboticDroneCargoMod, modArmor50SlotBackPack"
+
+perkGemMiningName,"Gem Mining"
+perkGemMiningDesc,"Increse the perk art of mining lucky strike harvest. /n THIS REQIURES THE BOOK ART OF MINING LUCKY STRAKE HARVEST"
+
+perkGemMiningRank1Desc,"Stage 1"
+perkGemMiningRank1LongDesc,""
+
+perkGemMiningRank2Desc,"Stage 2"
+perkGemMiningRank2LongDesc,""
+
+perkGemMiningRank3Desc,"Stage 3"
+perkGemMiningRank3LongDesc,""
+
+perkGemMiningRank4Desc,"Stage 4"
+perkGemMiningRank4LongDesc,""
+
+perkGemMiningRank5Desc,"Stage 5"
+perkGemMiningRank5LongDesc,""
+
+perkLivingOffTheLandRank1Desc,Gardener
+perkLivingOffTheLandRank2Desc,Grower
+perkLivingOffTheLandRank3Desc,Farmer
+perkLivingOffTheLandRank4Desc,Agriculturist
+perkLivingOffTheLandRank5Desc,Horticulturist
+
+
+perkMoreHealthDesc,"Level up this to learn how to take heavier hits in battle, or to just have more wiggle room in your health pool.",
+perkMoreHealthName,More Health,
+perkMoreHealthRank1Desc,+10 Health,
+perkMoreHealthRank1LongDesc,Tired of dying so quickly? Well you came to the right place. With this skill you can learn how to get an even bigger advantage on life. Just keep leveling this up and eventually it will be way to hard to kill you. [5ACCE5]No Refunds unless you use something that allows you to completely respec yourself.[-],
+perkMoreStaminaDesc,"Level up this to learn how to run farther. Use melee weapons for even longer in combat. Even be able to go mining without as much delay.",
+perkMoreStaminaName,More Stamina,
+perkMoreStaminaRank1Desc,+10 Stamina,
+perkMoreStaminaRank1LongDesc,Tired of always needing to stop to catch your breath? Well you came to the right place. With this skill you can learn how to do quite the opposite. You will be able to go even longer without needing to sit and recharge. This is especially useful in battle. [5ACCE5]No Refunds unless you use something that allows you to completely respec yourself.[-],
+
+
+medicalAdvFirstAidBandage,Adv First Aid Bandage
+
+medicalAdvFirstAidKit,Adv First Aid Kit
+
+
+
+loadingTipFireBad,"If you are on fire, do not try to put it out by dousing yourself with flammable liquids."
+loadingTipFireBad_title,Fire is bad,
+loadingTipGasoline,"Gasoline is used to fuel generators, motor tools, and motorized vehicles.\nDo not drink gasoline."
+loadingTipGasoline_title,Gasoline
+loadingTipBodyHarvesting,"You Can loot and harvest the zombie bodys."
+loadingTipBodyHarvesting_title,Bodys
+
+
+
+
+
+TwitchAction_SpawnHornetCommand,"#Spawn_Hornet"
+TwitchAction_SpawnHornet,"Hornet"
+TwitchAction_SpawnHornetDesc,"Spawns a Hornet."
+
+TwitchAction_SpawnHornetGroupCommand,"#Spawn_HornetGroup"
+TwitchAction_SpawnHornetGroup,"Hornet Group"
+TwitchAction_SpawnHornetGroupDesc,"Spawns a group of Hornet."
+
+TwitchAction_SpawnHornetHordeCommand,"#Spawn_HornetHorde"
+TwitchAction_SpawnHornetHorde,"Hornet Horde"
+TwitchAction_SpawnHornetHordeDesc,"Spawns a Horde of Hornets."
+
+CraftingAmmoName,Ammo
+Ammo57mmBullet,57mm Ammo
+Ammo57mmBulletHP,HP 57mm Ammo
+Ammo57mmBulletAP,AP 57mm Ammo
+ammo45ACPBulletBall,45 ACP
+ammo45ACPBulletHP,HP 45 ACP
+ammo45ACPBulletAP,AP 45 ACP
+Ammo50CalBullet,50 CAL
+Ammo50CalBulletHP,HP 50 CAL
+Ammo50CalBulletAP,AP 50 CAL
+ammoShotgunShellFlechette,Flechette Shotgun Shell
+Ammo556mmBullet,556mm Ammo
+Ammo556mmBulletHP,HP 556mm Ammo
+Ammo556mmBulletAP,AP 556mm Ammo
+ammo10mmBulletBall,10mm Ammo
+ammo10mmBulletHP,HP 10mm Ammo
+ammo10mmBulletAP,AP 10mm Ammo
+ammo20gShotgunShell,20g Shotgun Shell
+ammo20gShotgunSlug,20g Shotgun Slug 
+ammo20gShotgunBreachingSlug,20g Shotgun Breaching Slug
+ammo45LongColtBulletBall,45 Long Colt Ammo
+ammo45LongColtBulletHP,HP 45 Long Colt Ammo
+ammo45LongColtBulletAP,AP 45 Long Colt Ammo
+ammo22LCBulletBall,22LC Ammo
+ammo22LCBulletHP,HP 22LC Ammo
+ammo22LCBulletAP,AP 22LC Ammp
+
+
+
+
+
+
+
+
+
+
+
+ammoBundle45ACPBullet,Box of 45 ACP
+ammoBundle45ACPBulletHP,Box of HP 45 ACP
+ammoBundle45ACPBulletAP,Box of AP 45 ACP
+ammoBundle57mmBullet,Box of 57mm ACP
+ammoBundle57mmBulletHP,Box of HP 57mm ACP
+ammoBundle57mmBulletAP,Box of AP 57mm ACP
+ammoBundle50CalBullet,Box of 50 CAL
+ammoBundle50CalBulletHP,Box of HP 50 CAL
+ammoBundle50CalBulletAP,Box of AP 50 CAL
+ammoBundleShotgunShellFlechette,Box of Flechette Shotgun Shell
+ammoBundle556mmBullet,Box of 556mm
+ammoBundle556mmBulletHP,Box of 556mm HP
+ammoBundle556mmBulletAP,Box of 556mm AP
+ammoBundle10mmBullet,Box of 10mm 
+ammoBundle10mmBulletHP,Box of 10mm HP
+ammoBundle10mmBulletAP,Box of 10mm AP
+ammoBundle20gShotgunShell,Box of 20g Shotgun Shell
+ammoBundle20ShotgunBreachingSlug,Box of 20g Breaching Shell
+ammoBundle20gShotgunSlug,Box of 20g Shotgun Slug
+ammoBundle45LongColtBulletBall,Box of 45 Long Colt
+ammoBundle45LongColtBulletHP,Box of 45 Long Colt HP
+ammoBundle45LongColtBulletAP,Box of 45 Long Colt AP
+ammoBundle22LCBulletBall,Box of 22LC
+ammoBundle22LCBulletHP,Box of 22LC HP
+ammoBundle22LCBulletAP,Box of 22LC AP
+
+perkEnforcerAPAmmoDesc,Gain 20% more experience while using a 44 Magnum.,
+perkEnforcerAPAmmoLongDesc,Gain 20% more experience while using a 44 Magnum.,
+perkEnforcerHPAmmoDesc,Increased 44 mag ammo in loot.,
+perkEnforcerHPAmmoLongDesc,Increased 44 mag ammo in loot,
+perkEnforcerCompleteDesc,All shots with .44 ammo penetrate enemies.,
+perkEnforcerCompleteLongDesc,All shots with .44 ammo penetrate enemies.,
+perkPistolPeteHPAmmoDesc,Increase experience gain by 20% while using 9mm guns.,
+perkPistolPeteHPAmmoLongDesc,Increase experience gain by 20% while using 9mm guns.,
+perkPistolPeteAPAmmoDesc,Increase 9mm ammo in loot.,
+perkPistolPeteAPAmmoLongDesc,Increase 9mm ammo in loot.,
+perkPistolPeteCompleteDesc,Shots fired at point blank ignore armor.,
+perkPistolPeteCompleteLongDesc,Shots fired at point blank ignore armor.,
+perkRangersExplodingBoltsDesc,Gain 20% more experience while using bows/crossbows.,
+perkRangersExplodingBoltsLongDesc,Gain 20% more experience while using bows/crossbows.,
+perkRangersAPAmmoDesc,Increase arrow and bolts in loot.,
+perkRangersAPAmmoLongDesc,Increase arrow and bolts in loot.,
+perkRangersFlamingArrowsDesc,Learn how to craft a Arrow Rest Mod and a Polymer String Mod.,
+perkRangersFlamingArrowsLongDesc,Learn how to craft a Arrow Rest Mod and a Polymer String Mod.,
+perkRangersCompleteDesc,Adds bleed chance to enemies while using bows or crossbows.,
+perkRangersCompleteLongDesc,Adds bleed chance to enemies while using bows or crossbows.,
+perkShotgunMessiahBreachingSlugsDesc,Increase experience gain by 20% while using shotguns.,
+perkShotgunMessiahBreachingSlugsLongDesc,Increase experience gain by 20% while using shotguns.,
+perkShotgunMessiahSlugsDesc,Increase shotgun ammuntion in loot.,
+perkShotgunMessiahSlugsLongDesc,Increase shotgun ammuntion in loot.,
+perkShotgunMessiahCompleteDesc,Increased entity damage by 30% while using shotguns.,
+perkShotgunMessiahCompleteLongDesc,Increased entity damage by 30% while using shotguns.,
+perkSniperAPAmmoDesc,Increase experience gain by 20% while using rifles.,
+perkSniperAPAmmoLongDesc,Increase experience gain by 20% while using rifles.,
+perkSniperHPAmmoDesc,Increase 7.62mm ammunition in loot.,
+perkSniperHPAmmoLongDesc,Increase 7.62mm ammunition in loot.,
+perkSniperCompleteDesc,Increased entity damage by 30% while using rifles.,
+perkSniperCompleteLongDesc,Increased entity damage by 30% while using rifles.,
+
+
+WorkingAirConditioner,Working AirConditioner
+WorkingAirConditionerDesc,Working AirConditioner to reduce the heat
+
+
+resourceEmptyVapeBundle,"Empty Vape Bundle"
+
+toolBellowsDesc,"A tool that can be installed in a forge. It increases air flow and so the crafting speed of the forge."
+statCraftingSmeltTime,Forge Crafting Speed
+
+
+animalExplodingZombieDog,"Exploding Zombie Dog"
+animalExplodingDireWolf,"Exploding Dire Wolf"
+animalChihuahua,"Chihuahua"
+animalFeralHouseCat,"Feral House Cat"
+animalAnacondaSnake,"Anaconda"
+animalPainStag,"Stag"
+animalMiniBossGrace,"Mini Grace"
+animalPainDoe,"Doe"
+animalalphaBear,"Alpha Bear"
+animalRageChicken,"Rage Chicken"
+zombieTickleMeDemo,Tickle Me Demo
+zombieFatCopFlamin,"Flamin Cop"
+animalBattleWolf,"Battle Wolf"
+animalChihuahua,"Zombified Chihuahua"
+animalAlphaBear,"Alpha Bear"
+animalFriendlyChihuahua,"Zombified Chihuahua"
+
+seedsT3-1,Tier 3: Bell Pepper,
+seedsT3-2,Tier 3: Cabbage,
+seedsT3-3,Tier 3: Cantaloupe,
+seedsT3-4,Tier 3: Chili Pepper,
+seedsT3-5,Tier 3: Eggplant,
+
+seedsT4-1,Tier 4: Grapes,
+seedsT4-2,Tier 4: Leek,
+seedsT4-3,Tier 4: Strawberry,
+seedsT4-4,Tier 4: Onion,
+seedsT4-5,Tier 4: Wheat,
+
+seedsT5-1,Tier 5: Aleuria Aurantia,
+seedsT5-2,Tier 5: Omphalotus Illudens,
+seedsT5-3,Tier 5: Lactarius Indigo,
+seedsT5-4,Tier 5: Shrooms,
+
+resourceBehemothDNA,"Behemoth DNA"
+BehemothDNADesc,"DNA of a Behemoth. it is for alchemy."
+
+antivenom,"Anti-venom"
+antivenomDesc,"Use this to instantly remove the effects of venom.\n\nCan be crafted at the campfire, in a cooking pot, or use a beaker to save on ingredients."
+buffPoisonedDesc,"You're envenomed. Your attributes are lowered by one, and you are slowly taking damage.\n\nYou'll want some antivenom, and fast."
+buffPoisonedName,Envenomed!
+venomDesc,"Key ingredient for antivenom."
+
+animalCottonMouth,Cotton Mouth
+
+PickleRickTooltip."You Just Got Pickeled By Pickle Rick BITCH!!!"
+PickleRick,Pickle Rick
+buffBrainDrainName,"Brain Drain"
+buffBrainDrainDesc,"Removes all perks and reset base health."
+
+BananaRick,"Banana Rick"
+
+xuiChallenge,MrCaveman's Challenges
+
+challengeGroupAdvancedHunter,Big Game Hunter
+challengeRewardBonusAdvancedHunterReward,"25,000 XP, 3 skill points and reading material"
+
+challengeGroupAdvancedFarmer,Green Thumb
+challengeRewardBonusAdvancedFarmerReward,"25,000 XP, 3 skill points and reading material"
+
+challengeGroupAdvancedGatherer,Deep Digger
+challengeRewardBonusAdvancedGathererReward,"25,000 XP, 3 skill points and reading material"
+
+challengeGroupAdvancedCrafting,Master of the Workshop
+challengeRewardBonusAdvancedCraftingReward,"25,000 XP, 3 skill points and reading material"
+
+challengeGroupAdvancedZombieSlayer,Freak Show
+challengeRewardBonusAdvancedSlayerReward,"25,000 XP, 3 skill points and reading material"
+
+challengeGroupEliteZombieSlayer,Elite Zombie Slayer
+challengeRewardBonusEliteSlayerReward,"25,000 XP, 3 skill points and reading material"
+
+plantedBellPepper1,"Bell Pepper (Seed)"
+
+plantedBellPepper2,"Bell Pepper (Growing)"
+
+plantedBellPepper3Harvest,
+
+plantedBellPepper3HarvestPlayer,
+plantedBellPepper3HarvestDesc,"Bell Pepper"
+
+plantedCabbage1,"Cabbage (Seed)"
+
+plantedCabbage2,"Cabbage (Growing)"
+
+plantedCabbage3Harvest,
+
+plantedCabbage3HarvestPlayer,
+plantedCabbage3HarvestDesc,"Cabbage"
+
+plantedCantaloupe1,"Cantaloupe (Seed)"
+
+plantedCantaloupe2,"Cantaloupe (Growing)"
+
+plantedCantaloupe3Harvest,
+
+plantedCantaloupe3HarvestPlayer,
+plantedCantaloupe3HarvestDesc,"Cantaloupe"
+
+plantedChiliPepper1,"Chili Pepper (Seed)"
+
+plantedChiliPepper2,"Chili Pepper (Growing)"
+
+plantedChiliPepper3Harvest,
+
+plantedChiliPepper3HarvestPlayer,
+plantedChiliPepper3HarvestDesc,"Chili Pepper"
+
+plantedEggplant1,"Egg Plant (Seed)"
+
+plantedEggplant2,"Egg Plant (Growing)"
+
+plantedEggplant3HarvestPlayer,
+plantedEggplant3HarvestDesc,"Egg Plant"
+
+plantedGarlic1,"Garlic (Seed)"
+
+plantedGarlic2,"Garlic (Growing)"
+
+plantedGarlic3Harvest,
+
+plantedGarlic3HarvestPlayer,
+plantedGarlic3HarvestDesc,"Garlic"
+
+plantedGrapes1,"Grape (Seed)"
+
+plantedGrapes2,"Grape (Growing)"
+
+plantedGrapes3Harvest,
+
+plantedGrapes3HarvestPlayer,
+plantedGrapes3HarvestDesc,"Grape"
+
+plantedLeek1,"Leek (Seed)"
+
+plantedLeek2,"Leek (Growing)"
+
+plantedLeek3Harvest,
+
+plantedLeek3HarvestPlayer,
+plantedLeek3HarvestDesc,"Leek"
+
+plantedOnion1,"Onion (Seed)"
+
+plantedOnion2,"Onion (Growing)"
+
+plantedOnion3Harvest,
+
+plantedOnion3HarvestPlayer,
+plantedOnion3HarvestDesc,"Onion"
+
+plantedStrawberry1,"Strawberry (Seed)"
+
+plantedStrawberry2,"Strawberry (Growing)"
+
+plantedStrawberry3Harvest,
+
+plantedStrawberry3HarvestPlayer,
+plantedStrawberry3HarvestDesc,"Strawberry"
+
+plantedTomato1,"Tomato (Seed)"
+
+plantedTomato2,"Tomato (Growing)"
+
+plantedTomato3Harvest,
+
+plantedTomato3HarvestPlayer,
+plantedTomato3HarvestDesc,"Tomato"
+
+plantedWheat1,"Wheat (Seed)"
+
+plantedWheat2,"Wheat (Growing)"
+
+plantedWheat3Harvest,
+
+plantedWheat3HarvestPlayer,
+plantedWheat3HarvestDesc,"Wheat"
+
+
+plantedAleuriaAurantia1,"Aleuria Aurantia (Spores)"
+plantedAleuriaAurantia2,"Aleuria Aurantia (Growing)"
+plantedAleuriaAurantia3Harvest,"Aleuria Aurantia"
+plantedAleuriaAurantia3HarvestPlayer,"Aleuria Aurantia"
+foodCropAleuriaAurantia,"Aleuria Aurantia"
+
+plantedOmphalotusIlludens1,"Omphalotus Illudens (Spores)"
+plantedOmphalotusIlludens2,"Omphalotus Illudens (Growing)"
+plantedOmphalotusIlludens3Harvest,"Omphalotus Illudens"
+plantedOmphalotusIlludens3HarvestPlayer,"Omphalotus Illudens"
+foodCropOmphalotusIlludens,"Omphalotus Illudens"
+
+plantedLactariusIndigo1,"Lactatrius Indigo (Sporess)"
+plantedLactariusIndigo2,"Lactatrius Indigo (Growing)"
+plantedLactariusIndigo3Harvest,"Lactatrius Indigo"
+plantedLactariusIndigo3HarvestPlayer,"Lactatrius Indigo"
+foodCropLactariusIndigo,"Lactarius Indigo"
+
+plantedShroom1,"Shrooms (Spores)"
+plantedShroom2,"Shrooms (Growing)"
+plantedShroom3Harvest,"Shrooms"
+plantedShroom3HarvestPlayer,"Shrooms"
+foodCropShroom,"Shroom"
+
+challengeKillExplodingZombieDog,Bad Dog
+challengeKillExplodingZombieDogShort,Kill 50 Exploding Zombie Dogs.
+challengeKillExplodingZombieDogDesc,"Man's best friend now comes with a short fuse. Drop them from a distance, because they do not play fetch.\n\nKill 50 [DECEA3]Exploding Zombie Dogs[-]."
+
+challengeKillExplodingDireWolf,Big Bad Boom
+challengeKillExplodingDireWolfShort,Kill 50 Exploding Dire Wolves.
+challengeKillExplodingDireWolfDesc,A dire wolf was trouble enough before it started exploding. Keep your distance and keep your ears covered.\n\nKill 50 [DECEA3]Exploding Dire Wolves[-].
+
+challengeKillChihuahua,Yappy Hour
+challengeKillChihuahuaShort,Kill 50 Zombified Chihuahuas.
+challengeKillChihuahuaDesc,"Tiny, furious and very much undead. Watch your ankles.\n\nKill 50 [DECEA3]Zombified Chihuahuas[-]."
+
+challengeKillMiniBossGrace,Saying Grace
+challengeKillMiniBossGraceShort,Kill 50 Mini Graces.
+challengeKillMiniBossGraceDesc,Purgatory's little Graces are anything but graceful. Send them on their way.\n\nKill 50 [DECEA3]Mini Graces[-].
+
+challengeKillCottonMouth,Watch Your Step
+challengeKillCottonMouthShort,Kill 50 Cotton Mouths.
+challengeKillCottonMouthDesc,They hide in the grass and wait for a careless boot. Strike first.\n\nKill 50 [DECEA3]Cotton Mouths[-].
+
+challengeKillPainDeers,Oh Deer
+challengeKillPainDeersShort,Kill 50 Pain Deer.
+challengeKillPainDeersDesc,Bambi grew up wrong. Does and stags both count.\n\nKill 50 [DECEA3]Pain Deer[-].
+
+challengeKillAnaconda,The Big Squeeze
+challengeKillAnacondaShort,Kill 50 Anacondas.
+challengeKillAnacondaDesc,"Long, hungry and looking for a hug. Do not give them one.\n\nKill 50 [DECEA3]Anacondas[-]."
+
+challengeKillFeralHouseCats,Curiosity Killed
+challengeKillFeralHouseCatsShort,Kill 50 Feral House Cats.
+challengeKillFeralHouseCatsDesc,"Nobody has fed them since the world ended, and they blame you.\n\nKill 50 [DECEA3]Feral House Cats[-]."
+
+challengeKillAlphaBears,Top of the Food Chain
+challengeKillAlphaBearsShort,Kill 50 Alpha Bears.
+challengeKillAlphaBearsDesc,Only one of you gets to be the alpha. Bring your biggest gun.\n\nKill 50 [DECEA3]Alpha Bears[-].
+
+challengeHuntSpecialAnimals,Master Hunter
+challengeSpecialHuntAnimalsShort,Kill 500 of the special animals.
+challengeHuntSpecialAnimalsDesc,"Prove that nothing on four legs, or none at all, can stop you. Every animal from the Advanced Hunter list counts.\n\nKill 500 [DECEA3]special animals[-]."
+
+challengeFarmingBellPepper,Ring My Bell
+challengeFarmingBellPepperShort,Harvest 50 Bell Peppers.
+challengeFarmingBellPepperDesc,"Sweet, crunchy and in every color but gray. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Bell Peppers[-] from your farm."
+
+challengeFarmingCabbage,Head of the Class
+challengeFarmingCabbageShort,Harvest 50 Cabbages.
+challengeFarmingCabbageDesc,A good head of cabbage goes a long way at the end of the world. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Cabbages[-] from your farm.
+
+challengeFarmingCantaloupe,Melon Patrol
+challengeFarmingCantaloupeShort,Harvest 50 Cantaloupes.
+challengeFarmingCantaloupeDesc,Juicy fruit for dry days in Purgatory. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Cantaloupes[-] from your farm.
+
+challengeFarmingChiliPepper,Some Like It Hot
+challengeFarmingChiliPepperShort,Harvest 50 Chili Peppers.
+challengeFarmingChiliPepperDesc,"Add a little fire to your stew, and to your life. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Chili Peppers[-] from your farm."
+
+challengeFarmingEggplant,Purple Reign
+challengeFarmingEggplantShort,Harvest 50 Eggplants.
+challengeFarmingEggplantDesc,"No eggs, plenty of plant. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Eggplants[-] from your farm."
+
+challengeFarmingStrawberry,Berry Good
+challengeFarmingStrawberryShort,Harvest 50 Strawberries.
+challengeFarmingStrawberryDesc[DECEA3] Strawberry [-]
+
+challengeFarmingGarlic,Vampire Insurance
+challengeFarmingGarlicShort,Harvest 50 Garlic.
+challengeFarmingGarlicDesc,"It will not stop zombies, but it makes dinner better. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Garlic[-] from your farm."
+
+challengeFarmingGrapes,Grape Expectations
+challengeFarmingGrapesShort,Harvest 50 Grapes.
+challengeFarmingGrapesDesc,Tend your vines and dream of better drinks. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Grapes[-] from your farm.
+
+challengeFarmingLeek,Take a Leek
+challengeFarmingLeekShort,Harvest 50 Leeks.
+challengeFarmingLeekDesc,The humble hero of any good soup. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Leeks[-] from your farm.
+
+challengeFarmingOnion,No Tears
+challengeFarmingOnionShort,Harvest 50 Onions.
+challengeFarmingOnionDesc,Go ahead and cry. Nobody is watching. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Onions[-] from your farm.
+
+
+challengeGathererTitanium,Titan of Industry
+challengeGathererTitaniumShort,"Gather 10,000 Titanium."
+challengeGathererTitaniumDesc,"Light, tough and worth every swing.\n\nGather 10,000 [DECEA3]Titanium[-]."
+
+challengeGathererCopper,Penny Pincher
+challengeGathererCopperShort,"Gather 10,000 Copper."
+challengeGathererCopperDesc,"Wires, parts and more start with a good copper vein.\n\nGather 10,000 [DECEA3]Copper[-]."
+
+challengeGathererZinc,Think Zinc
+challengeGathererZincShort,"Gather 10,000 Zinc."
+challengeGathererZincDesc,"The unsung metal of any decent workshop.\n\nGather 10,000 [DECEA3]Zinc[-]."
+
+challengeGathererTungsten,Heavy Metal
+challengeGathererTungstenShort,"Gather 10,000 Tungsten."
+challengeGathererTungstenDesc,"Hard rock for hard people. Bring a strong pickaxe.\n\nGather 10,000 [DECEA3]Tungsten[-]."
+
+challengeGathererTantalum,Rare Find
+challengeGathererTantalumShort,"Gather 10,000 Tantalum."
+challengeGathererTantalumDesc,"Scarce, precious and well hidden.\n\nGather 10,000 [DECEA3]Tantalum[-]."
+
+
+
+
+
+
+
+
+
+
+
+challengePlaceAdvForge,"Place Advanced Forge"
+challengePlaceAdvForgeShort,"[DECEA3]Advanced Forge[-]"
+challengePlaceAdvForgeDesc,Place a Advanced Forge
+
+challengePlaceBenchtopLathe,"Place Benchtop Lathe"
+challengePlaceBenchtopLatheShort,"[DECEA3]Benchtop Lathe[-] Can be used to make gun parts. "
+challengePlaceBenchtopLatheDesc,Place a Benchtop Lathe
+
+challengeCraftForgedTitanium,Forged in Purgatory
+challengeCraftForgedTitaniumShort,Craft 500 Forged Titanium.
+challengeCraftForgedTitaniumDesc,Raw ore is a start. Now put your forge to work.\n\nCraft 500 [DECEA3]Forged Titanium[-].
+
+challengePlaceAmmoBench,Locked and Loaded
+challengePlaceAmmoBenchShort,Place the Ammo Bench.
+challengePlaceAmmoBenchDesc,Never run dry again. Give your ammo a proper home.\n\nPlace the [DECEA3]Ammo Bench[-].
+
+challengeCraftAdvGrenadeContact,Short Fuse
+challengeCraftAdvGrenadeContactShort,Craft 50 Advanced Contact Grenades.
+challengeCraftAdvGrenadeContactDesc,"They go off the moment they land, so throw them like you mean it.\n\nCraft 50 [DECEA3]Advanced Contact Grenades[-]."
+
+challengeCraftAdvGrenade,Fire in the Hole
+challengeCraftAdvGrenadeShort,Craft 50 Advanced Grenades.
+challengeCraftAdvGrenadeDesc,For when one zombie is never just one zombie.\n\nCraft 50 [DECEA3]Advanced Grenades[-].
+
+challengePlaceRecycler,Waste Not
+challengePlaceRecyclerShort,Place the Recycler.
+challengePlaceRecyclerDesc,Yesterday's junk is tomorrow's supplies.\n\nPlace the [DECEA3]Recycler[-].
+
+challengeCraftStainLessSteelPolish,Spit and Polish
+challengeCraftStainLessSteelPolishShort,"Craft 1,000 Stainless Steel Polish."
+challengeCraftStainLessSteelPolishDesc,"Keep it shiny, even when nothing else is.\n\nCraft 1,000 [DECEA3]Stainless Steel Polish[-]."
+
+meleeWpnBatonT3LazerBaton,"Loveshack's Lazer Baton"
+
+modCollegeJacket,"College Jacket Mod"
+apparelCoatJacketLetterZUDesc,"Feel like a pro athlete in this college jacket. Run 10% faster."
+
+modSuperCollegeJacket,"Super College Jacket Mod"
+apparelCoatJacketLetterZUDesc,"Feel like a pro athlete in this college jacket. Run 10% faster."
+
+modUltraCollegeJacket,"Ultra College Jacket Mod"
+apparelCoatJacketLetterZUDesc,"Feel like a pro athlete in this college jacket. Run 10% faster."
+
+modRunningShoesHP,"High Performance Running Shoes Mod"
+apparelRunningShoesHPDesc,"You don't have to be the fastest, you just have to not be the slowest."
+
+modSuperRunningShoesHP,"Super High Performance Running Shoes Mod"
+apparelRunningShoesHPDesc,"You don't have to be the fastest, you just have to not be the slowest."
+
+modUltraRunningShoesHP,"Ultra High Performance Running Shoes Mod"
+apparelRunningShoesHPDesc,"You don't have to be the fastest, you just have to not be the slowest."
+
+modArrowReload,"Arrow Reload"
+
+modBlessedMetal,"Blessed Metal Mod"
+
+modAdvRadRemover,"Adv Rad Remover"
+
+modFlammableOil,"Flammable Oil Mod"
+
+modShockBattery,"Shack Battery"
+
+modRodandSpring,"Rod and Spring "
+
+modArmorShredder,"Armor Shredder mod"
+
+modMaxDegradation,"Max Degradation"
+
+modSuperMaxDegradation,"Super Max Degradation"
+
+modUltraMaxDegradation,"Ultra Max Degradation"
+
+modBikecycleSpeedBoost,"Bicycle Speed Boost"
+modBikecycleSpeedBoostDesc,"Increases bicycle speed by gear ratio."
+
+modArmorFireRetardantLiner,Fire Retardant Armor Liner
+modArmorFireRetardantLinerDesc,A treated armor liner that greatly reduces your chance to catch fire and reduces heat damage if flames get through.
+modArmorFireRetardantLinerSchematic,Fire Retardant Armor Liner Schematic
+modArmorFireRetardantLinerSchematicDesc,Reading this schematic teaches you how to craft Fire Retardant Armor Liners.
+buffFireRetardantResistedDisplayName,Fire Resisted
+buffFireRetardantResistedDisplayDesc,Your fire-retardant armor liner resisted ignition.
+buffFireRetardantResistedDisplayTooltip,Fire resisted.
+
+
+
+gunExplosivesT4MultiRocketLauncher,"Multi Rocket Launcher"
+
+
+
+
+CaptainPoetatoRentMoneyFundDesc,"Mr. Poetato Rent Money From the Tourist"
+CaptainPoetatoRentMoneyFund,"Captain Poetato's Rent Money"
+
+BigMamaPanties,"Big Mama Panties"
+BigMamaPantiesDesc,"Looks like something is in them. lets find out."
+
+PartyGirlsPanties,"Party Girls Panties"
+PartyGirlsPantiesDesc,"Looks like something is in them. lets find out."
+
+BusinessManWallet,"Business Man Wallet"
+BusinessManWalletDesc,"Looks like there's some money in here."
+
+
+resourceForgedTitanium,"Forged Titanium"
+
+StainLessSteelPolish,"StainLess Steel Polish"
+
+BenchtopLathe,"Benchtop Lathe"
+
+
+birthshears,Birth Shears
+scalpel,Scalpel
+cornfeed,Corn Feed
+animalBabyCow,Baby Cow
+animalMilkCow,Cow Milk
+
+craftingMedHandgunsName,"Med Handguns"
+crafting12gShotgunsName,"12G Shotguns"
+craftingHeavyRiflesName,"Heavy Rifles"
+craftingHeavyMachineGunsName,"Heavy MachineGuns"
+CraftingAmmoDesc,"Ammo"
+CraftingJewelryName,"Jewely"
+crafting20gShotgunsName,"20g Shotguns"
+
+medicalInfectedBloodBag,"Infected Blood Bag"
+
+
+InformationQuestTier1,"Information Quest Tier 1"
+
+information_quest_fetch_response,"Information Quest ([DECEA3]{poi.distance} {poi.direction}[-]) [FF9900]{poi.name}[-],"
+information_quest_fetch_statement,"Bring back the information."
+information_quest_fetch_completion,"Well I'll be danged. You really managed to pull through in a pinch. Thanks for retrieving the information. Here's what I owe ya.,"
+information_quest_fetch_description,"Head to [DECEA3]{poi.name}[-] and retrieve the information. Be careful we don't know what's in there."
+information_quest_tier1_fetch_offer,"One of my closest friend's is missing go out and find some information on them at [DECEA3]{poi.name}[-]. Go retrieve the information and return it to me."
+
+InformationfileDesc,""
+
+InformationOnWife,"Dear Rekt n/ This is not easy to say so im just going to say it.  You have been a asshole lately. I understand that our son died but that dose not give you the right to bewad a asshole to me. So i am leaving you for Bob. n/ sincerely Mary."
+
+
+phoenixtearductdesc,"The Phoenix Tear Duct use for Alchemy"
+phoenixfeatherdesc,"The phoenix feather is used for Alchemy and ammo"
+
+
+
+
+InformationfileonRekt,"Information on Rekt"
+Quest1InformationOnRekt_offer,"I just need info on Rekt and why is he such a dick."
+
+
+
+
+Quest1InformationOnRekt,"Information On Rekt"
+Quest1InformationOnRekt_Desc,"I just need info on Rekt and why is he such a dick."
+Quest1InformationOnRekt_subtitle,"Dirt On Rekt"
+InformationOnRekt,"Dear Rekt \n This is not easy to say so im just going to say it. You have been a asshole lately. I understand that our son died but that dose not give you the right to be a asshole to me. So i am leaving you for Bob. \n sincerely Debbie."
+InformationonRektswife,"Information on Rekt Wife"
+
+Quest1InformationOnRektSon,"Information On Rekt Son"
+Quest1InformationOnRektSon_Desc,"I just need more info on Rekt"
+Quest1InformationOnRektSon_subtitle,"More Dirt On Rekt"
+InformationonRektsSon1,"Information On Rekt"
+InformationOnRektSon,"Dear Rekt \n Our son has become what we feared. He has become a zombie but not just any zombie. He has become The Guggernaut. He needs to be stopped. Since you won't help I'll do it myself. My god have mercy on our souls for what we brought into this world. \n sincerely Debbie."
+
+
+
+challenge51Zombie,Challenge 51
+challenge51ZombieDesc,Challenge - All Exploding Dogs Go To Heaven. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge52Zombie,Challenge 52
+challenge52ZombieDesc,Challenge - All Cats Go To Heaven. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge53Zombie,Challenge 53
+challenge53ZombieDesc,Challenge - Snakes on a Plane. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge54Zombie,Challenge 54
+challenge54ZombieDesc,Challenge - No Pain No Gain. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge55Zombie,Challenge 55
+challenge55ZombieDesc,Challenge - Brothers in Arms. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge56Zombie,Challenge 56
+challenge56ZombieDesc,Challenge - Tickle Me Time. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge57Zombie,Challenge 57
+challenge57ZombieDesc,Challenge - The Resetters. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge58Zombie,Challenge 58
+challenge58ZombieDesc,Challenge - The Clucking King. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge59Zombie,Challenge 59
+challenge59ZombieDesc,Challenge - All Dogs Go to Heaven 2. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge60Zombie,Challenge 60
+challenge60ZombieDesc,Challenge - Survive Yogi Bear. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge61Zombie,Challenge 61
+challenge61ZombieDesc,Challenge - Survive The Sharknado. Win and claim your prize. This quest cannot be shared. Good Luck
+
+challenge62Zombie,Challenge 62
+challenge62ZombieDesc,Challenge - Survive The Batnado. Win and claim your prize. This quest cannot be shared. Good Luck
+
+
+perkTurretsDesc,You are fascinated with robotics. Learn to use and deploy robotic weapons.\nBoost loot odds of [DECEA3]Tech Planet[-] magazines.
+perkTurretsName,Robotics Inventor
+perkTurretsRank1Desc,Science Projects
+perkTurretsRank1LongDesc,"You have some crazy innovative ideas but your implementation could use some work. Robotic weapons deal 10% more damage, 30% faster fire rate and reload an extra 50 rounds. Robot active range is increased from 20 to 28 meters.\nYou can deploy multiple robots but only the closest will be active."
+perkTurretsRank2Desc,Basic Robotics
+perkTurretsRank2LongDesc,"You are taking your projects to the next level now. Robotic weapons deal 20% more damage, 70% faster fire rate and reload an extra 100 rounds. Robot active range is 32 meters."
+perkTurretsRank3Desc,Automated Weaponry
+perkTurretsRank3LongDesc,"You have mastered the basics of automated weaponry. Robotic weapons deal 30% more damage, 90% faster fire rate and reload an extra 150 rounds. Robot active range is 44 meters. \nTwo deployed robots can be active at once."
+perkTurretsRank4Desc,Advanced Robotics
+perkTurretsRank4LongDesc,"You must be from the year 2077. You are creating some futuristic technology. Robotic weapons deal 40% more damage, 150% faster fire rate and reload an extra 200 rounds. Reload robotic weapons  10% faster. Robot active range is 42 meters."
+perkTurretsRank5Desc,Robotics Expert
+perkTurretsRank5LongDesc,"You are now a top expert in robotics. Reload robotic weapons 20% faster and reload an extra 250 rounds. Robot active range is 60 meters.\nFour deployed robots can be active at once."
+
+
+keystoneBlockSilver,"Stormblock of land claims"
+keystoneBlockSilverDesc,"In the block coverage area: The player and members of his group receive +25% endurance, + 25% protected from damage. \n\nOther players and zombies are knocked down within the block's coverage area at intervals of 1.5 minutes. \n\nTeleports a hostile player outside the claim block a long distance."
+keystoneBlockGoldDesc,"In the block coverage area: The player and members of his group receive +25% endurance, + 25% protected from damage. \n\nOther players and zombies are damaged by fire within the block's range at intervals of 1.5 minutes. \n\nTeleports a hostile player outside the claim block a long distance."
+keystoneBlockDiamond,"Electricblock of land claims"
+keystoneBlockDiamondDesc,"In the block coverage area: The player and members of his group receive +25% endurance, + 25% protected from damage. \n\nOther players and zombies suffer electrical damage within the block's coverage area at intervals of 1.5 minutes. \n\nTeleports a hostile player outside the claim block a long distance."
+BuffWarningDesc,"Leave the zone! Or you will be teleported out of the zone!"
+BuffWarningToolTip,"[FF0000]Leave the zone! Private property!"
+BuffKnockdownHoldName,"Protection from Stormblock"
+BuffKnockdownHoldDesc,"Gives immunity to being knocked down for 5 minutes."
+BuffIncendiaryHoldName,"Protection from Fireblock"
+BuffIncendiaryHoldDesc,"Gives immunity to fire for 5 minutes."
+BuffElectroHoldName,"Protection from Electricblock"
+BuffElectroHoldDesc,"Gives immunity to electricity for 5 minutes."
+
+resourceFragileGasMask,"Fragile Gas Mask"
+
+challengeBurntCraftReducer,Breathe Easy
+challengeBurntCraftReducerDesc,The air in the Burnt Forest is not your friend. A mask buys you more time out there.\n\nCraft a [DECEA3]Fragile Gas Mask[-].
+challengeBurntCraftReducerShort,Craft a Fragile Gas Mask.
+
+challengeBurntUseReducer,Mask Up
+challengeBurntUseReducerDesc,A mask in your bag helps nobody. Put it to work before you explore the Burnt Forest.\n\nUse a [DECEA3]Fragile Gas Mask[-].
+challengeBurntUseReducerShort,Use a Fragile Gas Mask.
+
+
+craftingItemmodArrowReloadTier,Arrow Reload
+craftingItemmodCrossbowMagazineExtenderTier,Crossbow Magazine Extender
+craftingItemmodGunDrumTurretMagazineExtenderTier,Gun Drum Turret Magazine Extender
+craftingItemmodLightWeightTier,Light Weight
+craftingItemmodFacialPiercingsTier,Facial Piercings
+
+itemModsSkillMagazine,Modders Delight
+itemModsSkillMagazineDesc,"Read this magazine to improve your item-mod crafting skill, unlock new mod recipes, and eventually craft higher-quality mods.\n\nImproves mod crafting skill."
+craftingItemModsName,Mod Crafting
+craftingItemModsDesc,"Read [DECEA3]Modders Delight[-] to unlock three tiers of quality-based item mods and improve their crafted quality up to quality 6.\nBoost loot odds with [DECEA3]Treasure Hunter[-]."
+craftingItemModsTier1,Tier 1 Item Mods
+craftingItemModsTier2,Tier 2 Item Mods
+craftingItemModsTier3,Tier 3 Item Mods
+
+meleeWpnBatonT1JunkBaton,Junk Baton
+
+
+
+questRewardgunShotgunT1DoubleBarrelBundle,Double Barrel Shotgun Bundle
+questRewardgunShotgunT1DoubleBarrelBundleDesc,A Double Barrel Shotgun.\n\nA great choice for those investing points into Strength Perks.
+questRewardgunHandgunT1PistolBundle,Pistol Bundle
+questRewardgunHandgunT1PistolBundleDesc,A 9mm Pistol.\n\nA great choice for those investing points into Agility Perks.
+questRewardgunBowT1IronCrossbowBundle,Iron Crossbow Bundle
+questRewardgunBowT1IronCrossbowBundleDesc,An Iron Crossbow.\n\nA great choice for those investing points into Agility Perks.
+questRewardgunBowT1WoodenBowBundle,Wooden Bow Bundle
+questRewardgunBowT1WoodenBowBundleDesc,A Wooden Bow.\n\nA great choice for those investing points into Agility Perks.
+questRewardgunRifleT1HuntingRifleBundle,Hunting Rifle Bundle
+questRewardgunRifleT1HuntingRifleBundleDesc,A Hunting Rifle.\n\nA great choice for those investing points into Perception Perks.
+questRewardgunMGT1AK47Bundle,AK-47 Machine Gun Bundle
+questRewardgunMGT1AK47BundleDesc,An AK-47 Machine Gun.\n\nA great choice for those investing points into Fortitude Perks.
+
+perkDrunkenMasterName,Drunken Master
+perkDrunkenMasterDesc,"Specialize in fighting drunk. While beer, ale, vodka or moonshine is in your system, you deal more melee damage, regenerate stamina faster, take less damage, and regenerate health."
+perkDrunkenMasterRank1Desc,Buzzed
+perkDrunkenMasterRank1LongDesc,While drunk: +5% melee damage and +2 stamina regeneration per second.
+perkDrunkenMasterRank2Desc,Tipsy
+perkDrunkenMasterRank2LongDesc,While drunk: +7.5% melee damage and +4 stamina regeneration per second.
+perkDrunkenMasterRank3Desc,Merry
+perkDrunkenMasterRank3LongDesc,"While drunk: +10% melee damage, +6 stamina regeneration per second, -20% damage taken, and +2 health regeneration per second."
+perkDrunkenMasterRank4Desc,Hammered
+perkDrunkenMasterRank4LongDesc,"While drunk: +12.5% melee damage, +8 stamina regeneration per second, -25% damage taken, and +3 health regeneration per second."
+perkDrunkenMasterRank5Desc,Drunken Master
+perkDrunkenMasterRank5LongDesc,"While drunk: +15% melee damage, +10 stamina regeneration per second, -30% damage taken, and +4 health regeneration per second."
+
+buffDrunkenMasterName,Drunken Master
+buffDrunkenMasterDesc,"The Drunken Master perk is working. While beer, ale, vodka or moonshine is in your system, you hit harder, recover stamina and health faster, and take less damage."
+buffDrunkenMasterTooltip,Drunken Master bonuses are active
+
+perkFireRetardantName,Fire Retardant
+perkFireRetardantDesc,"Explosions hurt you less, and you are less likely to catch fire."
+perkFireRetardantRank1Desc,"Explosions -6% damage, 20% chance to resist catching fire"
+perkFireRetardantRank1LongDesc,"Explosions deal 6% less damage to you. When a burning attack would set you on fire, you have a 20% chance to ignore it."
+perkFireRetardantRank2Desc,"Explosions -12% damage, 40% chance to resist catching fire"
+perkFireRetardantRank2LongDesc,"Explosions deal 12% less damage to you. When a burning attack would set you on fire, you have a 40% chance to ignore it."
+perkFireRetardantRank3Desc,"Explosions -18% damage, 60% chance to resist catching fire"
+perkFireRetardantRank3LongDesc,"Explosions deal 18% less damage to you. When a burning attack would set you on fire, you have a 60% chance to ignore it."
+perkFireRetardantRank4Desc,"Explosions -24% damage, 80% chance to resist catching fire"
+perkFireRetardantRank4LongDesc,"Explosions deal 24% less damage to you. When a burning attack would set you on fire, you have an 80% chance to ignore it."
+perkFireRetardantRank5Desc,"Explosions -30% damage, cannot catch fire"
+perkFireRetardantRank5LongDesc,Explosions deal 30% less damage to you. You can no longer catch fire.
+perkLightningResistanceName,Lightning Resistance
+perkLightningResistanceDesc,You are less likely to get shocked by electric fences and shock attacks.
+perkLightningResistanceRank1Desc,20% chance to resist shock
+perkLightningResistanceRank1LongDesc,"When an electric fence or a shock attack would shock you, you have a 20% chance to ignore it."
+perkLightningResistanceRank2Desc,40% chance to resist shock
+perkLightningResistanceRank2LongDesc,"When an electric fence or a shock attack would shock you, you have a 40% chance to ignore it."
+perkLightningResistanceRank3Desc,60% chance to resist shock
+perkLightningResistanceRank3LongDesc,"When an electric fence or a shock attack would shock you, you have a 60% chance to ignore it."
+perkLightningResistanceRank4Desc,80% chance to resist shock
+perkLightningResistanceRank4LongDesc,"When an electric fence or a shock attack would shock you, you have an 80% chance to ignore it."
+perkLightningResistanceRank5Desc,immune to shock
+perkLightningResistanceRank5LongDesc,Electric fences and shock attacks no longer shock you.
+perkCorrosiveResistanceName,Corrosive Resistance
+perkCorrosiveResistanceDesc,You are less likely to get hurt by acid pools and sulfur burn.
+perkCorrosiveResistanceRank1Desc,20% chance to ignore acid pools
+perkCorrosiveResistanceRank1LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 20% chance to ignore the acid pool."
+perkCorrosiveResistanceRank2Desc,40% chance to ignore acid pools
+perkCorrosiveResistanceRank2LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 40% chance to ignore the acid pool."
+perkCorrosiveResistanceRank3Desc,60% chance to ignore acid pools
+perkCorrosiveResistanceRank3LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 60% chance to ignore the acid pool."
+perkCorrosiveResistanceRank4Desc,80% chance to ignore acid pools
+perkCorrosiveResistanceRank4LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have an 80% chance to ignore the acid pool."
+perkCorrosiveResistanceRank5Desc,immune to acid pools and sulfur burn
+perkCorrosiveResistanceRank5LongDesc,"Acid pools from mutated zombie vomit and acid grenades no longer affect you, and you can walk on sulfur ground without catching sulfur burn."
+terrSulfurWaterPOI,Sulfuric Water
+terrSulfurWaterPOIDesc,Acid-green sulfuric pool. Place it in or near water: that water burns like sulfuric dirt when you stand or swim in it. It also burns when you walk on the dry pool.
+
+challengeGroupRawFoods,Fresh Cuts
+challengeRewardRawFoodsReward,Butcher Shop Reward
+challengeHarvestRawSteak,High Steaks
+challengeHarvestRawSteakShort,Harvest 25 Raw Steak.
+challengeHarvestRawSteakDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Steak[-] from bears.
+challengeHarvestRawVenison,Oh My Deer
+challengeHarvestRawVenisonShort,Harvest 50 Raw Venison.
+challengeHarvestRawVenisonDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 50 [DECEA3]Raw Venison[-] from deer.
+challengeHarvestRawRabbitLeg,Lucky Legs
+challengeHarvestRawRabbitLegShort,Harvest 25 Raw Rabbit Legs.
+challengeHarvestRawRabbitLegDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Rabbit Legs[-] from rabbits.
+challengeHarvestRawRabbitBody,Hare Today
+challengeHarvestRawRabbitBodyShort,Harvest 20 Raw Rabbit Bodies.
+challengeHarvestRawRabbitBodyDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 20 [DECEA3]Raw Rabbit Bodies[-] from rabbits.
+challengeHarvestRawSnakeMeat,Tastes Like Chicken
+challengeHarvestRawSnakeMeatShort,Harvest 20 Raw Snake Meat.
+challengeHarvestRawSnakeMeatDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 20 [DECEA3]Raw Snake Meat[-] from snakes.
+challengeHarvestRawSnakeEggs,Scrambled Snake
+challengeHarvestRawSnakeEggsShort,Harvest 25 Raw Snake Eggs.
+challengeHarvestRawSnakeEggsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Snake Eggs[-] from snakes.
+challengeHarvestRawChickenBreast,Breast in Show
+challengeHarvestRawChickenBreastShort,Harvest 25 Raw Chicken Breasts.
+challengeHarvestRawChickenBreastDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Breasts[-] from chickens.
+challengeHarvestRawChickenLegs,Drumstick Roll
+challengeHarvestRawChickenLegsShort,Harvest 25 Raw Chicken Legs.
+challengeHarvestRawChickenLegsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Legs[-] from chickens.
+challengeHarvestRawChickenWings,Winging It
+challengeHarvestRawChickenWingsShort,Harvest 25 Raw Chicken Wings.
+challengeHarvestRawChickenWingsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Wings[-] from chickens.
+challengeHarvestRawBacon,Bringing Home the Bacon
+challengeHarvestRawBaconShort,Harvest 100 Raw Bacon.
+challengeHarvestRawBaconDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 100 [DECEA3]Raw Bacon[-] from boars.
+challengeHarvestRawBoarsFeet,Pig Feet
+challengeHarvestRawBoarsFeetShort,Harvest 25 Raw Boar's Feet.
+challengeHarvestRawBoarsFeetDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Boar's Feet[-] from boars.
+challengeHarvestRawRibHalves,Rib Ticklers
+challengeHarvestRawRibHalvesShort,Harvest 25 Raw Rib Halves.
+challengeHarvestRawRibHalvesDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Rib Halves[-] from boars.
+challengeHarvestRawPorkBelly,Belly Up
+challengeHarvestRawPorkBellyShort,Harvest 25 Raw Pork Belly.
+challengeHarvestRawPorkBellyDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Belly[-] from boars.
+challengeHarvestRawPorkShank,Shank You Very Much
+challengeHarvestRawPorkShankShort,Harvest 25 Raw Pork Shank.
+challengeHarvestRawPorkShankDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Shank[-] from boars.
+challengeHarvestRawPorkSteak,Pork Perfection
+challengeHarvestRawPorkSteakShort,Harvest 25 Raw Pork Steak.
+challengeHarvestRawPorkSteakDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Steak[-] from boars.
+challengeHarvestRawIntestine,Gut Feeling
+challengeHarvestRawIntestineShort,Harvest 100 Raw Intestine.
+challengeHarvestRawIntestineDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 100 [DECEA3]Raw Intestine[-] from animals.
+
+foodRawChickenBreast,Raw Chicken Breast
+foodRawChickenLegs,Raw Chicken Legs
+foodRawChickenWings,Raw Chicken Wings
+foodRawBacon,Raw Bacon
+foodRawBoarsFeet,Raw Boar's Feet
+foodRawRibHalves,Raw Rib Halves
+foodRawPorkBelly,Raw Pork Belly
+foodRawPorkShank,Raw Pork Shank
+foodRawPorkSteak,Raw Pork Steak
+foodRawIntestine,Raw Intestine
+
+xuiRawFoods,MrCaveman's Butcher Shop
+
+challengeGroupMoreRawFoods,Hog Heaven
+
+backpackXL,XL Backpack
+backpackXLDesc,"An extra large backpack with room for everything. Higher quality holds more, up to 272 total slots."
+challengeFarmingStrawberryDesc,"Red, ripe and worth guarding from the neighbors. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Strawberries[-] from your farm."
+challengeGathererCharcoal,Black Gold
+challengeGathererCharcoalShort,"Gather 1,000 Charcoal."
+challengeGathererCharcoalDesc,"Keep the forge hungry and the fire hot.\n\nGather 1,000 [DECEA3]Charcoal[-]."
+challengeKillHornets,Buzz Off
+challengeKillHornetsShort,Kill 50 hornets.
+challengeKillHornetsDesc,"Queen, radiated, infernal and charged hornets all count. Swat them all.\n\nKill 50 [DECEA3]hornets[-]."
+challengeKillBehemoths,Timber!
+challengeKillBehemothsShort,Kill 50 Behemoths.
+challengeKillBehemothsDesc,"The bigger they are, the more ammo they take. Radiated ones count.\n\nKill 50 [DECEA3]Behemoths[-]."
+challengeKillTickleMeDemos,No Laughing Matter
+challengeKillTickleMeDemosShort,Kill 50 Tickle Me Demos.
+challengeKillTickleMeDemosDesc,"Whatever you do, do not tickle it.\n\nKill 50 [DECEA3]Tickle Me Demos[-]."
+challengeKillPickle RickZombies,In a Pickle
+challengeKillPickle RickZombiesShort,Kill 50 Pickle Ricks.
+challengeKillPickle RickZombiesDesc,He turned himself into a pickle. Turn him into relish.\n\nKill 50 [DECEA3]Pickle Ricks[-].
+challengeKillJumping Bean,Bean Counter
+challengeKillJumpingBeanShort,Kill 50 Jumping Beans.
+challengeKillJumpingBeanDesc,They never stop bouncing. Count them as they drop.\n\nKill 50 [DECEA3]Jumping Beans[-].
+challengeKillBattleChickenZombies,Cluck Fight
+challengeKillBattleChickenZombiesShort,Kill 50 Battle Chickens.
+challengeKillBattleChickenZombiesDesc,Somebody armed the poultry. Disarm it.\n\nKill 50 [DECEA3]Battle Chickens[-].
+challengeKillBattleWolf,Leader of the Pack
+challengeKillBattleWolfShort,Kill 50 Battle Wolves.
+challengeKillBattleWolfDesc,A wolf built for war. Give it one.\n\nKill 50 [DECEA3]Battle Wolves[-].
+challengeKillFlaminCops,Too Hot to Handle
+challengeKillFlaminCopsShort,Kill 50 Flamin' Cops.
+challengeKillFlaminCopsDesc,The long arm of the law is on fire. Stay out of reach.\n\nKill 50 [DECEA3]Flamin' Cops[-].
+challengeKillRageChicken,Fowl Temper
+challengeKillRageChickenShort,Kill 50 Rage Chickens.
+challengeKillRageChickenDesc,All feathers and fury. Settle them down for good.\n\nKill 50 [DECEA3]Rage Chickens[-].
+challengeKillzombieHunter,Hunt the Hunter
+challengeKillzombieHunterShort,Kill 50 Hunters.
+challengeKillzombieHunterDesc,They think you are the prey. Correct them.\n\nKill 50 [DECEA3]Hunters[-].
+challengeKillzombieSkinless,Thin Skinned
+challengeKillzombieSkinlessShort,Kill 50 Skinless zombies.
+challengeKillzombieSkinlessDesc,"No skin, no manners. Walking and crawling kinds both count.\n\nKill 50 [DECEA3]Skinless zombies[-]."
+challengeKillzombieMummy,That's a Wrap
+challengeKillzombieMummyShort,Kill 50 Mummies.
+challengeKillzombieMummyDesc,"Ancient, dusty and still biting. Unwrap them the hard way.\n\nKill 50 [DECEA3]Mummies[-]."
+challengeKillzombieParasite,Pest Control
+challengeKillzombieParasiteShort,Kill 50 Parasites.
+challengeKillzombieParasiteDesc,Something is riding inside them. Put down host and passenger alike.\n\nKill 50 [DECEA3]Parasites[-].
+challengeKillzombieMutant,Survival of the Fittest
+challengeKillzombieMutantShort,Kill 50 Mutants.
+challengeKillzombieMutantDesc,The radiation had big plans for these ones. Cancel them.\n\nKill 50 [DECEA3]Mutants[-].
+challengeKillzombieWalker,Dead Man Walking
+challengeKillzombieWalkerShort,Kill 50 Walkers.
+challengeKillzombieWalkerDesc,"They walk, you shoot. A classic.\n\nKill 50 [DECEA3]Walkers[-]."
+challengeKillzombieColonelClank,Chain of Command
+challengeKillzombieColonelClankShort,Kill 50 Colonel Clanks.
+challengeKillzombieColonelClankDesc,The Colonel is still barking orders. Relieve him of duty.\n\nKill 50 [DECEA3]Colonel Clanks[-].
+challengeKillzombieButcher,Choice Cuts
+challengeKillzombieButcherShort,Kill 50 Butchers.
+challengeKillzombieButcherDesc,He is looking for fresh meat. Make sure it is not you.\n\nKill 50 [DECEA3]Butchers[-].
+challengeKillzombieSniper,Long Shot
+challengeKillzombieSniperShort,Kill 50 Snipers.
+challengeKillzombieSniperDesc,"They like to keep their distance. Close it, or beat them at their own game.\n\nKill 50 [DECEA3]Snipers[-]."
+challengeKillzombieCowboy,High Noon
+challengeKillzombieCowboyShort,Kill 50 Cowboys.
+challengeKillzombieCowboyDesc,This town is not big enough for the both of you.\n\nKill 50 [DECEA3]Cowboys[-].
+challengeKillzombieFarmer,Buy the Farm
+challengeKillzombieFarmerShort,Kill 50 Farmers.
+challengeKillzombieFarmerDesc,They want you off their land. Permanently.\n\nKill 50 [DECEA3]Farmers[-].
+challengeKillzombieStripper,Last Call
+challengeKillzombieStripperShort,Kill 50 Strippers.
+challengeKillzombieStripperDesc,The club closed with the world. Somebody tell them the shift is over.\n\nKill 50 [DECEA3]Strippers[-].
+challengeKillzombieClown,Not Funny
+challengeKillzombieClownShort,Kill 50 Clowns.
+challengeKillzombieClownDesc,Nobody is laughing. Make the circus leave town.\n\nKill 50 [DECEA3]Clowns[-].
+challengeKillzombieFeralSpaceman,"Houston, We Have a Problem"
+challengeKillzombieFeralSpacemanShort,Kill 50 Spacemen.
+challengeKillzombieFeralSpacemanDesc,They came back down wrong. Feral and radiated ones count.\n\nKill 50 [DECEA3]Spacemen[-].
+challengeKillzombieJason,Summer Camp Is Over
+challengeKillzombieJasonShort,Kill 50 Jasons.
+challengeKillzombieJasonDesc,"He never stays down for long, so make this one count.\n\nKill 50 [DECEA3]Jasons[-]."
+challengeKillzombieMrScream,Don't Answer the Phone
+challengeKillzombieMrScreamShort,Kill 50 Mr. Screams.
+challengeKillzombieMrScreamDesc,You know better than to ask who's there. Just swing.\n\nKill 50 [DECEA3]Mr. Screams[-].
+challengeKillzombieKaren,Speak to the Manager
+challengeKillzombieKarenShort,Kill 50 Karens.
+challengeKillzombieKarenDesc,"She has a complaint, and it is you.\n\nKill 50 [DECEA3]Karens[-]."
+xuiChallengeStage2,MrCaveman's Challenges: Stage 2
+challengeGroupZombieHunter,Dead and Buried
+challengeGroupZombieHunter2,Rogues Gallery
+mc_reward_desc,"Good work, survivor. You finished one of MrCaveman's challenges. Come and collect what you have earned."
+mc_reward_done,Nicely done. Here is your reward.
+quest_mc_killExplodingZombieDog,Bad Dog Reward
+quest_mc_killExplodingDireWolf,Big Bad Boom Reward
+quest_mc_killMiniBossGrace,Saying Grace Reward
+quest_mc_killPickleRick,In a Pickle Reward
+quest_mc_killzombieHunter,Hunt the Hunter Reward
+quest_mc_killzombieSkinless,Thin Skinned Reward
+quest_mc_killzombieMummy,That's a Wrap Reward
+quest_mc_killzombieParasite,Pest Control Reward
+quest_mc_killzombieMutant,Survival of the Fittest Reward
+quest_mc_killzombieWalker,Dead Man Walking Reward
+quest_mc_killzombieColonelClank,Chain of Command Reward
+quest_mc_killzombieButcher,Choice Cuts Reward
+quest_mc_killzombieSniper,Long Shot Reward
+quest_mc_killzombieCowboy,High Noon Reward
+quest_mc_killzombieFarmer,Buy the Farm Reward
+quest_mc_killzombieStripper,Last Call Reward
+quest_mc_killzombieClown,Not Funny Reward
+quest_mc_killzombieFeralSpaceman,"Houston, We Have a Problem Reward"
+quest_mc_killzombieJason,Summer Camp Is Over Reward
+quest_mc_killzombieMrScream,Don't Answer the Phone Reward
+quest_mc_killzombieKaren,Speak to the Manager Reward
+quest_mc_group_advanced_hunter,Big Game Hunter Reward
+quest_mc_group_advanced_farmer,Green Thumb Reward
+quest_mc_group_advanced_gatherer,Deep Digger Reward
+quest_mc_group_advanced_crafting,Workshop Reward
+quest_mc_group_zombie_advanced_slayer,Freak Show Reward
+quest_mc_group_zombie_elite_slayer,Elite Slayer Reward
+blockcommand_TEFeatureLockPickable:pick,Pick Lock
+quest_tier7_infested_clear,Tier 7 Infestation
+quest_tier7_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier8_infested_clear,Tier 8 Infestation
+quest_tier8_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier9_infested_clear,Tier 9 Infestation
+quest_tier9_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier10_infested_clear,Tier 10 Infestation
+quest_tier10_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier7_complete,Tier 7 Complete
+quest_tier7_complete_description,Special reward for completing tier 7 quests.
+quest_tier7_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier8_complete,Tier 8 Complete
+quest_tier8_complete_description,Special reward for completing tier 8 quests.
+quest_tier8_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier9_complete,Tier 9 Complete
+quest_tier9_complete_description,Special reward for completing tier 9 quests.
+quest_tier9_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier10_complete,Tier 10 Complete
+quest_tier10_complete_description,Special reward for completing tier 10 quests.
+quest_tier10_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+adminT7QuestTicket,Dev: T7 Quest Ticket
+adminT8QuestTicket,Dev: T8 Quest Ticket
+adminT9QuestTicket,Dev: T9 Quest Ticket
+adminT10QuestTicket,Dev: T10 Quest Ticket
+cntQuestInfestedT7,Tier 7 Infested Cache
+cntQuestInfestedT8,Tier 8 Infested Cache
+cntQuestInfestedT9,Tier 9 Infested Cache
+cntQuestInfestedT10,Tier 10 Infested Cache
+quest_tier4_buried_supplies,Tier 4 Buried Supplies
+quest_tier5_buried_supplies,Tier 5 Buried Supplies
+quest_tier6_buried_supplies,Tier 6 Buried Supplies
+quest_tier4_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 12). Don't forget you're going to need a shovel."
+quest_tier5_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 16). Don't forget you're going to need a shovel."
+quest_tier6_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 20). Don't forget you're going to need a shovel."

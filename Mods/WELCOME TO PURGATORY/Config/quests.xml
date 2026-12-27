@@ -1,4 +1,459 @@
 <configs>
+	<!-- ===== merged from QuestTier10 ===== -->
+
+	<!-- Raise the quest / faction tier cap from 6 to 10. -->
+	<setattribute xpath="/quests" name="max_quest_tier">10</setattribute>
+
+	<!-- Tier 7 to 10 quests.
+	     Each one clones the vanilla tier 6 infestation quest but has its own difficulty_tier (7-10).
+	     They all use poi_tier 5 because tier 5 POIs are the highest POI tier in the game
+	     (vanilla tier 6 infestation quests work the same way). -->
+	<insertAfter xpath="/quests/quest[@id='tier6_clear_infested']">
+		<quest id="tier7_clear_infested" template="tier6_clear_infested">
+			<variable name="name" value="quest_tier7_infested_clear" />
+			<variable name="offer" value="quest_tier7_infested_clear_offer" />
+			<variable name="difficulty" value="7" />
+			<variable name="extra_tags" value="infested" />
+			<variable name="poi_tier" value="5" />
+			<variable name="spawn_multiplier" value="1.75" />
+			<variable name="gamestage_mod" value=".6" />
+			<variable name="gamestage_bonus" value="40" />
+			<variable name="biome_filter_type" value="AnyBiome" />
+
+			<reward type="Exp" value="36000" />
+			<reward type="Item" id="casinoCoin" value="7000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="1" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestGas" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="6" />
+		</quest>
+
+		<quest id="tier8_clear_infested" template="tier6_clear_infested">
+			<variable name="name" value="quest_tier8_infested_clear" />
+			<variable name="offer" value="quest_tier8_infested_clear_offer" />
+			<variable name="difficulty" value="8" />
+			<variable name="extra_tags" value="infested" />
+			<variable name="poi_tier" value="5" />
+			<variable name="spawn_multiplier" value="2" />
+			<variable name="gamestage_mod" value=".6" />
+			<variable name="gamestage_bonus" value="50" />
+			<variable name="biome_filter_type" value="AnyBiome" />
+
+			<reward type="Exp" value="42000" />
+			<reward type="Item" id="casinoCoin" value="8000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="1" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestGas" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="6" />
+		</quest>
+
+		<quest id="tier9_clear_infested" template="tier6_clear_infested">
+			<variable name="name" value="quest_tier9_infested_clear" />
+			<variable name="offer" value="quest_tier9_infested_clear_offer" />
+			<variable name="difficulty" value="9" />
+			<variable name="extra_tags" value="infested" />
+			<variable name="poi_tier" value="5" />
+			<variable name="spawn_multiplier" value="2.25" />
+			<variable name="gamestage_mod" value=".6" />
+			<variable name="gamestage_bonus" value="60" />
+			<variable name="biome_filter_type" value="AnyBiome" />
+
+			<reward type="Exp" value="50000" />
+			<reward type="Item" id="casinoCoin" value="10000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestGas" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="6" />
+		</quest>
+
+		<quest id="tier10_clear_infested" template="tier6_clear_infested">
+			<variable name="name" value="quest_tier10_infested_clear" />
+			<variable name="offer" value="quest_tier10_infested_clear_offer" />
+			<variable name="difficulty" value="10" />
+			<variable name="extra_tags" value="infested" />
+			<variable name="poi_tier" value="5" />
+			<variable name="spawn_multiplier" value="2.5" />
+			<variable name="gamestage_mod" value=".6" />
+			<variable name="gamestage_bonus" value="70" />
+			<variable name="biome_filter_type" value="AnyBiome" />
+
+			<reward type="Exp" value="60000" />
+			<reward type="Item" id="casinoCoin" value="12000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestGas" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="6" />
+		</quest>
+	</insertAfter>
+
+	<!-- Buried supplies for tier 4 to 6.
+	     Vanilla has buried supplies quests only for tier 1 to 3. Their dig radius is 5, 7 and 9.
+	     These three quests use the vanilla tier 1 buried supplies quest as template and make the
+	     dig area bigger at every tier:
+	       tier 4: dig radius 12, stay within 32
+	       tier 5: dig radius 16, stay within 40
+	       tier 6: dig radius 20, stay within 48
+	     Vanilla uses a stay-within radius of 25 for all tiers. The stay-within radius is raised
+	     with the dig radius here, so the whole dig circle stays inside the quest area.
+	     The spawn chance per radius step goes down as the radius goes up, because a bigger
+	     circle has more radius steps. This keeps the total enemy count near vanilla tier 3. -->
+
+	<!-- Give the StayWithin radius of the vanilla buried supplies template a variable hook.
+	     Vanilla tier 1 to 3 do not define stay_radius, so they keep 25. -->
+	<setattribute xpath="/quests/quest[@id='tier1_buried_supplies']/objective[@type='StayWithin']/property[@name='radius']" name="param1">stay_radius</setattribute>
+
+	<insertAfter xpath="/quests/quest[@id='tier3_buried_supplies']">
+		<quest id="tier4_buried_supplies" template="tier1_buried_supplies">
+			<variable name="name" value="quest_tier4_buried_supplies" />
+			<variable name="offer" value="quest_tier4_buried_supplies_offer" />
+			<variable name="difficulty" value="4" />
+			<variable name="radius" value="12" />
+			<variable name="stay_radius" value="32" />
+			<variable name="spawn_chance" value="0.6" />
+			<variable name="spawn_count" value="3-5" />
+			<variable name="finish_spawn_count" value="5-7" />
+			<variable name="container" value="cntBuriedWeaponChest" />
+
+			<reward type="Exp" value="5000" />
+			<reward type="Item" id="casinoCoin" value="1500" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestResourcesT1" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="4" />
+		</quest>
+
+		<quest id="tier5_buried_supplies" template="tier1_buried_supplies">
+			<variable name="name" value="quest_tier5_buried_supplies" />
+			<variable name="offer" value="quest_tier5_buried_supplies_offer" />
+			<variable name="difficulty" value="5" />
+			<variable name="radius" value="16" />
+			<variable name="stay_radius" value="40" />
+			<variable name="spawn_chance" value="0.5" />
+			<variable name="spawn_count" value="3-5" />
+			<variable name="finish_spawn_count" value="6-8" />
+			<variable name="container" value="cntBuriedWeaponChest" />
+
+			<reward type="Exp" value="10000" />
+			<reward type="Item" id="casinoCoin" value="2000" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="5" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="5" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="5" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="5" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="5" />
+			<reward type="LootItem" id="groupQuestGas,groupQuestSteel02" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="5" />
+		</quest>
+
+		<quest id="tier6_buried_supplies" template="tier1_buried_supplies">
+			<variable name="name" value="quest_tier6_buried_supplies" />
+			<variable name="offer" value="quest_tier6_buried_supplies_offer" />
+			<variable name="difficulty" value="6" />
+			<variable name="radius" value="20" />
+			<variable name="stay_radius" value="48" />
+			<variable name="spawn_chance" value="0.4" />
+			<variable name="spawn_count" value="4-6" />
+			<variable name="finish_spawn_count" value="7-9" />
+			<variable name="container" value="cntBuriedWeaponChest" />
+
+			<reward type="Exp" value="16000" />
+			<reward type="Item" id="casinoCoin" value="3000" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestGas" ischosen="true" value="1" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" value="6" />
+		</quest>
+	</insertAfter>
+
+	<!-- Dev test quests for the tier 7 to 10 quest tickets (vanilla has tier1_test_turnin to tier6_test_turnin).
+	     The tickets start the quest. The player then talks to any trader to turn it in and get the reward. -->
+	<insertAfter xpath="/quests/quest[@id='tier6_test_turnin']">
+		<quest id="tier7_test_turnin" template="tier1_test_turnin">
+			<variable name="name" value="T7 Quest Turn In" />
+			<variable name="subtitle" value="T7 Quest Turn In" />
+			<variable name="offer" value="Hit accept and talk to any trader for a T7 quest reward." />
+			<variable name="difficulty" value="7" />
+
+			<reward type="Exp" value="25000" />
+			<reward type="Item" id="casinoCoin" value="4000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="1" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestGas,groupQuestSteel02" ischosen="true" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" />
+		</quest>
+
+		<quest id="tier8_test_turnin" template="tier1_test_turnin">
+			<variable name="name" value="T8 Quest Turn In" />
+			<variable name="subtitle" value="T8 Quest Turn In" />
+			<variable name="offer" value="Hit accept and talk to any trader for a T8 quest reward." />
+			<variable name="difficulty" value="8" />
+
+			<reward type="Exp" value="30000" />
+			<reward type="Item" id="casinoCoin" value="5000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="6" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="8" />
+			<reward type="LootItem" id="groupQuestGas,groupQuestSteel02" ischosen="true" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" />
+		</quest>
+
+		<quest id="tier9_test_turnin" template="tier1_test_turnin">
+			<variable name="name" value="T9 Quest Turn In" />
+			<variable name="subtitle" value="T9 Quest Turn In" />
+			<variable name="offer" value="Hit accept and talk to any trader for a T9 quest reward." />
+			<variable name="difficulty" value="9" />
+
+			<reward type="Exp" value="36000" />
+			<reward type="Item" id="casinoCoin" value="6000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="8" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="8" />
+			<reward type="LootItem" id="groupQuestGas,groupQuestSteel02" ischosen="true" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" />
+		</quest>
+
+		<quest id="tier10_test_turnin" template="tier1_test_turnin">
+			<variable name="name" value="T10 Quest Turn In" />
+			<variable name="subtitle" value="T10 Quest Turn In" />
+			<variable name="offer" value="Hit accept and talk to any trader for a T10 quest reward." />
+			<variable name="difficulty" value="10" />
+
+			<reward type="Exp" value="42000" />
+			<reward type="Item" id="casinoCoin" value="7000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="3" />
+			<reward type="LootItem" id="groupQuestFood,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="8" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="8" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="9" />
+			<reward type="LootItem" id="groupQuestMedical,groupQuestAmmo,groupQuestSchematics,groupQuestMods" ischosen="true" value="9" />
+			<reward type="LootItem" id="groupQuestGas,groupQuestSteel02" ischosen="true" />
+			<reward type="LootItem" id="groupQuestResourcesT1,groupQuestT1SkillMagazineBundle" ischosen="true" />
+		</quest>
+	</insertAfter>
+
+	<!-- Add the buried supplies for tiers 4 to 6 and the tier 7 to 10 quests to every trader's job list. -->
+	<append xpath="/quests/quest_list[@id='trader_rekt_quests']">
+		<quest id="tier4_buried_supplies" />
+		<quest id="tier5_buried_supplies" />
+		<quest id="tier6_buried_supplies" />
+		<quest id="tier7_clear_infested" />
+		<quest id="tier8_clear_infested" />
+		<quest id="tier9_clear_infested" />
+		<quest id="tier10_clear_infested" />
+	</append>
+
+	<append xpath="/quests/quest_list[@id='trader_jen_quests']">
+		<quest id="tier4_buried_supplies" />
+		<quest id="tier5_buried_supplies" />
+		<quest id="tier6_buried_supplies" />
+		<quest id="tier7_clear_infested" />
+		<quest id="tier8_clear_infested" />
+		<quest id="tier9_clear_infested" />
+		<quest id="tier10_clear_infested" />
+	</append>
+
+	<append xpath="/quests/quest_list[@id='trader_bob_quests']">
+		<quest id="tier4_buried_supplies" />
+		<quest id="tier5_buried_supplies" />
+		<quest id="tier6_buried_supplies" />
+		<quest id="tier7_clear_infested" />
+		<quest id="tier8_clear_infested" />
+		<quest id="tier9_clear_infested" />
+		<quest id="tier10_clear_infested" />
+	</append>
+
+	<append xpath="/quests/quest_list[@id='trader_hugh_quests']">
+		<quest id="tier4_buried_supplies" />
+		<quest id="tier5_buried_supplies" />
+		<quest id="tier6_buried_supplies" />
+		<quest id="tier7_clear_infested" />
+		<quest id="tier8_clear_infested" />
+		<quest id="tier9_clear_infested" />
+		<quest id="tier10_clear_infested" />
+	</append>
+
+	<append xpath="/quests/quest_list[@id='trader_joel_quests']">
+		<quest id="tier4_buried_supplies" />
+		<quest id="tier5_buried_supplies" />
+		<quest id="tier6_buried_supplies" />
+		<quest id="tier7_clear_infested" />
+		<quest id="tier8_clear_infested" />
+		<quest id="tier9_clear_infested" />
+		<quest id="tier10_clear_infested" />
+	</append>
+
+	<!-- Tier completion reward quests for the new tiers (clones of quest_tier6complete). -->
+	<insertAfter xpath="/quests/quest[@id='quest_tier6complete']">
+		<quest id="quest_tier7complete">
+			<property name="name_key" value="quest_tier7_complete" />
+			<property name="subtitle_key" value="quest_tier7_complete" />
+			<property name="description_key" value="quest_tier7_complete_description" />
+			<property name="icon" value="ui_game_symbol_loot_sack" />
+			<property name="repeatable" value="true" />
+			<property name="category_key" value="reward" />
+			<property name="completiontype" value="TurnIn" />
+			<property name="completion_key" value="quest_tier7_complete_completion" />
+			<property name="reward_choices_count" value="5" />
+			<property name="extra_tags" value="tiercomplete" />
+
+			<reward type="Item" id="casinoCoin" value="3000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="1" />
+			<reward type="LootItem" id="groupQuestGyrocopterParts" ischosen="true" value="2" />
+			<reward type="LootItem" id="groupQuestcasinoCoinT5" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestSolarBank" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestShotgunTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAutoTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestForgedSteel" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmo" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryMeleeCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryRangedCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestSteelShapes" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3MeleeMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3RangedMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmoCraftingBundle" ischosen="true" value="7" />
+		</quest>
+
+		<quest id="quest_tier8complete">
+			<property name="name_key" value="quest_tier8_complete" />
+			<property name="subtitle_key" value="quest_tier8_complete" />
+			<property name="description_key" value="quest_tier8_complete_description" />
+			<property name="icon" value="ui_game_symbol_loot_sack" />
+			<property name="repeatable" value="true" />
+			<property name="category_key" value="reward" />
+			<property name="completiontype" value="TurnIn" />
+			<property name="completion_key" value="quest_tier8_complete_completion" />
+			<property name="reward_choices_count" value="5" />
+			<property name="extra_tags" value="tiercomplete" />
+
+			<reward type="Item" id="casinoCoin" value="4000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestGyrocopterParts" ischosen="true" value="2" />
+			<reward type="LootItem" id="groupQuestcasinoCoinT5" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestSolarBank" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestShotgunTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAutoTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestForgedSteel" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmo" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryMeleeCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryRangedCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestSteelShapes" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3MeleeMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3RangedMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmoCraftingBundle" ischosen="true" value="7" />
+		</quest>
+
+		<quest id="quest_tier9complete">
+			<property name="name_key" value="quest_tier9_complete" />
+			<property name="subtitle_key" value="quest_tier9_complete" />
+			<property name="description_key" value="quest_tier9_complete_description" />
+			<property name="icon" value="ui_game_symbol_loot_sack" />
+			<property name="repeatable" value="true" />
+			<property name="category_key" value="reward" />
+			<property name="completiontype" value="TurnIn" />
+			<property name="completion_key" value="quest_tier9_complete_completion" />
+			<property name="reward_choices_count" value="5" />
+			<property name="extra_tags" value="tiercomplete" />
+
+			<reward type="Item" id="casinoCoin" value="5000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="2" />
+			<reward type="LootItem" id="groupQuestGyrocopterParts" ischosen="true" value="2" />
+			<reward type="LootItem" id="groupQuestcasinoCoinT5" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestSolarBank" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestShotgunTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAutoTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestForgedSteel" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmo" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryMeleeCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryRangedCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestSteelShapes" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3MeleeMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3RangedMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmoCraftingBundle" ischosen="true" value="7" />
+		</quest>
+
+		<quest id="quest_tier10complete">
+			<property name="name_key" value="quest_tier10_complete" />
+			<property name="subtitle_key" value="quest_tier10_complete" />
+			<property name="description_key" value="quest_tier10_complete_description" />
+			<property name="icon" value="ui_game_symbol_loot_sack" />
+			<property name="repeatable" value="true" />
+			<property name="category_key" value="reward" />
+			<property name="completiontype" value="TurnIn" />
+			<property name="completion_key" value="quest_tier10_complete_completion" />
+			<property name="reward_choices_count" value="5" />
+			<property name="extra_tags" value="tiercomplete" />
+
+			<reward type="Item" id="casinoCoin" value="6000" />
+
+			<reward type="Item" id="resourceLegendaryParts" ischosen="true" isfixed="true" value="3" />
+			<reward type="LootItem" id="groupQuestGyrocopterParts" ischosen="true" value="2" />
+			<reward type="LootItem" id="groupQuestcasinoCoinT5" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestSolarBank" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestShotgunTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAutoTurret" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestForgedSteel" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmo" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryMeleeCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestLegendaryRangedCrafting" ischosen="true" value="4" />
+			<reward type="LootItem" id="groupQuestSteelShapes" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3MeleeMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestT3RangedMods" ischosen="true" value="7" />
+			<reward type="LootItem" id="groupQuestAmmoCraftingBundle" ischosen="true" value="7" />
+		</quest>
+	</insertAfter>
+
+	<!-- Tier completion rewards for reaching tier 8, 9, 10 and the final extra tier 11.
+	     Vanilla already has a reward for reaching tier 7 (quest_tier6complete). -->
+	<append xpath="/quests/quest_tier_rewards">
+		<quest_tier_reward tier="8">
+			<reward type="Quest" id="quest_tier7complete" />
+		</quest_tier_reward>
+		<quest_tier_reward tier="9">
+			<reward type="Quest" id="quest_tier8complete" />
+		</quest_tier_reward>
+		<quest_tier_reward tier="10">
+			<reward type="Quest" id="quest_tier9complete" />
+		</quest_tier_reward>
+		<quest_tier_reward tier="11">
+			<reward type="Quest" id="quest_tier10complete" />
+		</quest_tier_reward>
+	</append>
+	<!-- ===== end QuestTier10 ===== -->
+
     <remove xpath="/quests/quest[@id='intro_buried_supplies']/reward[@type='Item']" />
 
     <append xpath="/quests/quest[@id='intro_buried_supplies']">
@@ -167,4 +622,308 @@
 
 	</append>
 
+
+	<!-- MrCaveman challenge rewards -->
+	<append xpath="/quests">
+		<quest id="quest_mc_killExplodingZombieDog" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killExplodingZombieDog"/>
+			<variable name="subtitle" value="quest_mc_killExplodingZombieDog"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killExplodingDireWolf" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killExplodingDireWolf"/>
+			<variable name="subtitle" value="quest_mc_killExplodingDireWolf"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killMiniBossGrace" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killMiniBossGrace"/>
+			<variable name="subtitle" value="quest_mc_killMiniBossGrace"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killPickleRick" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killPickleRick"/>
+			<variable name="subtitle" value="quest_mc_killPickleRick"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieHunter" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieHunter"/>
+			<variable name="subtitle" value="quest_mc_killzombieHunter"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieSkinless" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieSkinless"/>
+			<variable name="subtitle" value="quest_mc_killzombieSkinless"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMummy" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMummy"/>
+			<variable name="subtitle" value="quest_mc_killzombieMummy"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieParasite" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieParasite"/>
+			<variable name="subtitle" value="quest_mc_killzombieParasite"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMutant" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMutant"/>
+			<variable name="subtitle" value="quest_mc_killzombieMutant"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieWalker" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieWalker"/>
+			<variable name="subtitle" value="quest_mc_killzombieWalker"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieColonelClank" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieColonelClank"/>
+			<variable name="subtitle" value="quest_mc_killzombieColonelClank"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieButcher" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieButcher"/>
+			<variable name="subtitle" value="quest_mc_killzombieButcher"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieSniper" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieSniper"/>
+			<variable name="subtitle" value="quest_mc_killzombieSniper"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieCowboy" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieCowboy"/>
+			<variable name="subtitle" value="quest_mc_killzombieCowboy"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieFarmer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieFarmer"/>
+			<variable name="subtitle" value="quest_mc_killzombieFarmer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieStripper" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieStripper"/>
+			<variable name="subtitle" value="quest_mc_killzombieStripper"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieClown" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieClown"/>
+			<variable name="subtitle" value="quest_mc_killzombieClown"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieFeralSpaceman" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieFeralSpaceman"/>
+			<variable name="subtitle" value="quest_mc_killzombieFeralSpaceman"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieJason" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieJason"/>
+			<variable name="subtitle" value="quest_mc_killzombieJason"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMrScream" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMrScream"/>
+			<variable name="subtitle" value="quest_mc_killzombieMrScream"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieKaren" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieKaren"/>
+			<variable name="subtitle" value="quest_mc_killzombieKaren"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_hunter" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_hunter"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_hunter"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_farmer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_farmer"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_farmer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_gatherer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_gatherer"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_gatherer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_crafting" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_crafting"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_crafting"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_zombie_advanced_slayer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_zombie_advanced_slayer"/>
+			<variable name="subtitle" value="quest_mc_group_zombie_advanced_slayer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_zombie_elite_slayer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_zombie_elite_slayer"/>
+			<variable name="subtitle" value="quest_mc_group_zombie_elite_slayer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+	</append>
 </configs>

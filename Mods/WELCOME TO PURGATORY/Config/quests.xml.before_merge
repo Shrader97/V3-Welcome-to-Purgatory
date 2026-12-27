@@ -1,0 +1,474 @@
+<configs>
+    <remove xpath="/quests/quest[@id='intro_buried_supplies']/reward[@type='Item']" />
+
+    <append xpath="/quests/quest[@id='intro_buried_supplies']">
+            <reward type="Item" id="questRewardgunBowT1IronCrossbowBundle" ischosen="true" value="1"/>
+            <reward type="Item" id="questRewardgunBowT1WoodenBowBundle" ischosen="true" value="1"/>
+            <reward type="Item" id="questRewardgunHandgunT1PistolBundle" ischosen="true" value="1"/>
+            <reward type="Item" id="questRewardgunRifleT1HuntingRifleBundle" ischosen="true" value="1"/>
+            <reward type="Item" id="questRewardgunShotgunT1DoubleBarrelBundle" ischosen="true" value="1"/>
+    </append>
+
+    <append xpath="/quests"> 
+
+    <!-- *** ZOMBIE_SLAYER_REWARDS -->
+        <quest id="quest_reward_hornet_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_hornet"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_hornet"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <property name="completion_key" value="zombie_slayer_completion"/>
+            
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="ammoBundleArrowSteelAP" ischosen="true" isfixed="true" value="5"/>
+            <reward type="Item" id="ammoBundle9mmBulletAP" ischosen="true" isfixed="true" value="5"/>
+            <reward type="Item" id="ammoBundleShotgunSlug" ischosen="true" isfixed="true" value="5"/>
+            <reward type="Item" id="ammoBundle762mmBulletAP" ischosen="true" isfixed="true" value="5"/>
+            <reward type="Item" id="ammoBundleJunkTurretAP" ischosen="true" isfixed="true" value="5"/>
+        </quest>
+
+    <!-- Kill_Any_Zombies_Challenge_Reward -->
+        <quest id="quest_reward_behemoth_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_behemoth_zombies"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_behemoth_zombies"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardRegAmmo if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="ammoArrowSteelAP" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammo9mmBulletBall" ischosen="true" isfixed="true" value="300"/>
+            <reward type="Item" id="ammoShotgunShell" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammo762mmBulletBall" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammoJunkTurretRegular" ischosen="true" isfixed="true" value="1000"/>
+        </quest>
+
+    <!-- Kill_Vulture_Challenge_Reward -->
+        <quest id="quest_reward_Tickle_Me_Demo_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_Tickle_Me_Demo"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_Tickle_Me_Demo"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardRegAmmo if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="ammoArrowSteelAP" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammo9mmBulletAP" ischosen="true" isfixed="true" value="300"/>
+            <reward type="Item" id="ammoShotgunSlug" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammo762mmBulletAP" ischosen="true" isfixed="true" value="150"/>
+            <reward type="Item" id="ammoJunkTurretAP" ischosen="true" isfixed="true" value="1000"/>
+        </quest>
+
+    <!-- Kill_jumpingbean_Challenge_Reward -->
+        <quest id="quest_reward_jumpingbean_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_jumpingbean"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_jumpingbean"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardExplosives if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="thrownAmmoMolotovCocktail" ischosen="true" isfixed="true" value="20"/>
+            <reward type="Item" id="thrownGrenade" ischosen="true" isfixed="true" value="25"/>
+            <reward type="Item" id="thrownGrenadeContact" ischosen="true" isfixed="true" value="25"/>
+            <reward type="Item" id="thrownTimedCharge" ischosen="true" isfixed="true" value="10"/>
+            <reward type="Item" id="mineAirFilter" ischosen="true" isfixed="true" value="10"/>
+        </quest>
+
+    <!-- Kill_battlechicken_Challenge_Reward -->
+        <quest id="quest_reward_battlechicken_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_battlechicken"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_battlechicken"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardMods if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="modArmorCigar" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorHelmetLight" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorBandolier" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorTripleStoragePocket" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorImpactBracing" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
+    <!-- Kill_battlewolf_Challenge_Reward -->
+        <quest id="quest_reward_battlewolf_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_battlewolf"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_battlewolf"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardMods if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="modGunCrippleEm" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modGunSoundSuppressorSilencer" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modGunShotgunTubeExtenderMagazine" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modGunDrumMagazineExtender" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modGunMeleeRadRemover" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
+    <!-- Kill_flamincop_Challenge_Reward -->
+        <quest id="quest_reward_flamincop_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_flamincop"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_flamincop"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardMods if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="modArmorPerception" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorStrength" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorFortitude" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorAgility" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="modArmorIntellect" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
+    <!-- Kill_Wight_Challenge_Reward -->
+        <quest id="quest_reward_ragechicken_zombie_slayer" template="challengegroup_reward_homesteading">
+            <variable name="name" value="zombie_slayer_name_wight"/>
+            <variable name="subtitle" value="zombie_slayer_subtitle_wight"/>
+            <variable name="description" value="zombie_slayer_desc"/>
+            <variable name="completion" value="zombie_slayer_completion"/>
+            <!-- Challenge Rewards are localized. Update challengeKillRewardLegendary if this list is changed. -->
+            <reward type="Exp" value="10000"/>
+            <reward type="Item" id="questRewardLegendarySteelSpearCraftingBundle" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="questRewardLegendarySteelClubCraftingBundle" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="questRewardLegendarySteelKnuckleCraftingBundle" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="questRewardLegendaryMacheteCraftingBundle" ischosen="true" isfixed="true" value="1"/>
+            <reward type="Item" id="questRewardLegendaryBatonCraftingBundle" ischosen="true" isfixed="true" value="1"/>
+        </quest>
+
+    </append>
+
+	<append xpath="/quests">
+	
+		<!-- Generic Skill Point Quest-->
+		<quest id="quest_genericskillpoints">
+			<property name="name_key" value="quest_genericskillpoints" />
+			<property name="subtitle_key" value="quest_genericskillpoints_subtitle" />
+			<property name="description_key" value="quest_genericskillpoints_description" />
+			<property name="icon" value="ui_game_symbol_tailoring" />
+			<property name="category_key" value="challenge" />
+			<property name="offer_key" value="quest_genericskillpoints_offer" />
+			<property name="repeatable" value="true" />
+			<property name="difficulty" value="veryeasy" />
+			<property name="shareable" value="false" />
+
+			<reward type="SkillPoints" value="1" /> 
+		</quest>
+
+		<quest id="quest_Multigenericskillpoints">
+			<property name="name_key" value="quest_Multigenericskillpoints" />
+			<property name="subtitle_key" value="quest_Multigenericskillpoints_subtitle" />
+			<property name="description_key" value="quest_Multigenericskillpoints_description" />
+			<property name="icon" value="ui_game_symbol_tailoring" />
+			<property name="category_key" value="challenge" />
+			<property name="offer_key" value="quest_Multigenericskillpoints_offer" />
+			<property name="repeatable" value="true" />
+			<property name="difficulty" value="veryeasy" />
+			<property name="shareable" value="false" />
+
+			<reward type="SkillPoints" value="25" /> 
+		</quest>
+
+
+	</append>
+
+
+	<!-- MrCaveman challenge rewards -->
+	<append xpath="/quests">
+		<quest id="quest_mc_killExplodingZombieDog" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killExplodingZombieDog"/>
+			<variable name="subtitle" value="quest_mc_killExplodingZombieDog"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killExplodingDireWolf" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killExplodingDireWolf"/>
+			<variable name="subtitle" value="quest_mc_killExplodingDireWolf"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killMiniBossGrace" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killMiniBossGrace"/>
+			<variable name="subtitle" value="quest_mc_killMiniBossGrace"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killPickleRick" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killPickleRick"/>
+			<variable name="subtitle" value="quest_mc_killPickleRick"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieHunter" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieHunter"/>
+			<variable name="subtitle" value="quest_mc_killzombieHunter"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieSkinless" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieSkinless"/>
+			<variable name="subtitle" value="quest_mc_killzombieSkinless"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMummy" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMummy"/>
+			<variable name="subtitle" value="quest_mc_killzombieMummy"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieParasite" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieParasite"/>
+			<variable name="subtitle" value="quest_mc_killzombieParasite"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMutant" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMutant"/>
+			<variable name="subtitle" value="quest_mc_killzombieMutant"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieWalker" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieWalker"/>
+			<variable name="subtitle" value="quest_mc_killzombieWalker"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieColonelClank" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieColonelClank"/>
+			<variable name="subtitle" value="quest_mc_killzombieColonelClank"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieButcher" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieButcher"/>
+			<variable name="subtitle" value="quest_mc_killzombieButcher"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieSniper" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieSniper"/>
+			<variable name="subtitle" value="quest_mc_killzombieSniper"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieCowboy" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieCowboy"/>
+			<variable name="subtitle" value="quest_mc_killzombieCowboy"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieFarmer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieFarmer"/>
+			<variable name="subtitle" value="quest_mc_killzombieFarmer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieStripper" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieStripper"/>
+			<variable name="subtitle" value="quest_mc_killzombieStripper"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieClown" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieClown"/>
+			<variable name="subtitle" value="quest_mc_killzombieClown"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieFeralSpaceman" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieFeralSpaceman"/>
+			<variable name="subtitle" value="quest_mc_killzombieFeralSpaceman"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieJason" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieJason"/>
+			<variable name="subtitle" value="quest_mc_killzombieJason"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieMrScream" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieMrScream"/>
+			<variable name="subtitle" value="quest_mc_killzombieMrScream"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_killzombieKaren" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_killzombieKaren"/>
+			<variable name="subtitle" value="quest_mc_killzombieKaren"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="10000"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="groupChallengeRewardSkillMagazinesAll" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="schematicsModsAndGeneralCommon" ischosen="true" isfixed="true" value="1"/>
+			<reward type="LootItem" id="perkBooks" ischosen="true" isfixed="true" value="1"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_hunter" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_hunter"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_hunter"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_farmer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_farmer"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_farmer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_gatherer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_gatherer"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_gatherer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_advanced_crafting" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_advanced_crafting"/>
+			<variable name="subtitle" value="quest_mc_group_advanced_crafting"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_zombie_advanced_slayer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_zombie_advanced_slayer"/>
+			<variable name="subtitle" value="quest_mc_group_zombie_advanced_slayer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+		<quest id="quest_mc_group_zombie_elite_slayer" template="challengegroup_reward_homesteading">
+			<variable name="name" value="quest_mc_group_zombie_elite_slayer"/>
+			<variable name="subtitle" value="quest_mc_group_zombie_elite_slayer"/>
+			<variable name="description" value="mc_reward_desc"/>
+			<variable name="completion" value="mc_reward_done"/>
+			<reward type="Exp" value="25000"/>
+			<reward type="SkillPoints" value="3"/>
+		</quest>
+	</append>
+</configs>

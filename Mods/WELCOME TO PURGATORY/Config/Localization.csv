@@ -796,25 +796,25 @@ buffBrainDrainDesc,"Removes all perks and reset base health."
 
 BananaRick,"Banana Rick"
 
-xuiChallenge,"MrCaveman's Challenge's"
+xuiChallenge,MrCaveman's Challenges
 
-challengeGroupAdvancedHunter,"Advanced Hunter"
-challengeRewardBonusAdvancedHunterReward,"Advanced Hunter Reward"
+challengeGroupAdvancedHunter,Big Game Hunter
+challengeRewardBonusAdvancedHunterReward,"25,000 XP, 3 skill points and reading material"
 
-challengeGroupAdvancedFarmer,"Advanced Farmer"
-challengeRewardBonusAdvancedFarmerReward,"Advanced Farmer Reward"
+challengeGroupAdvancedFarmer,Green Thumb
+challengeRewardBonusAdvancedFarmerReward,"25,000 XP, 3 skill points and reading material"
 
-challengeGroupAdvancedGatherer,"Advanced Gatherer"
-challengeRewardBonusAdvancedGathererReward,"Advanced Gatherer Reward"
+challengeGroupAdvancedGatherer,Deep Digger
+challengeRewardBonusAdvancedGathererReward,"25,000 XP, 3 skill points and reading material"
 
-challengeGroupAdvancedCrafting,"Advanced Crafting"
-challengeRewardBonusAdvancedCraftingReward,"Advanced Crafting Reward"
+challengeGroupAdvancedCrafting,Master of the Workshop
+challengeRewardBonusAdvancedCraftingReward,"25,000 XP, 3 skill points and reading material"
 
-challengeGroupAdvancedZombieSlayer,"Advanced Zombie Slayer"
-challengeRewardBonusAdvancedSlayerReward,"Advanced Zombie Slayer Reward"
+challengeGroupAdvancedZombieSlayer,Freak Show
+challengeRewardBonusAdvancedSlayerReward,"25,000 XP, 3 skill points and reading material"
 
-challengeGroupEliteZombieSlayer,"Elite Zombie Slayer"
-challengeRewardBonusEliteSlayerReward,"Elite Zombie Slayer Reward"
+challengeGroupEliteZombieSlayer,Elite Zombie Slayer
+challengeRewardBonusEliteSlayerReward,"25,000 XP, 3 skill points and reading material"
 
 plantedBellPepper1,"Bell Pepper (Seed)"
 
@@ -947,106 +947,106 @@ plantedShroom3Harvest,"Shrooms"
 plantedShroom3HarvestPlayer,"Shrooms"
 foodCropShroom,"Shroom"
 
-challengeKillExplodingZombieDog,Kill Exploding Zombie Dogs.
-challengeKillExplodingZombieDogShort,Kill some Exploding Zombie Dogs.
-challengeKillExplodingZombieDogDesc,[DECEA3]Exploding Zombie Dogs [-]
+challengeKillExplodingZombieDog,Bad Dog
+challengeKillExplodingZombieDogShort,Kill 50 Exploding Zombie Dogs.
+challengeKillExplodingZombieDogDesc,"Man's best friend now comes with a short fuse. Drop them from a distance, because they do not play fetch.\n\nKill 50 [DECEA3]Exploding Zombie Dogs[-]."
 
-challengeKillExplodingDireWolf,Kill Exploding Dire Wolf.
-challengeKillExplodingDireWolfShort,Kill some Exploding Dire Wolf.
-challengeKillExplodingDireWolfDesc,[DECEA3]Exploding Dire Wolf [-]
+challengeKillExplodingDireWolf,Big Bad Boom
+challengeKillExplodingDireWolfShort,Kill 50 Exploding Dire Wolves.
+challengeKillExplodingDireWolfDesc,A dire wolf was trouble enough before it started exploding. Keep your distance and keep your ears covered.\n\nKill 50 [DECEA3]Exploding Dire Wolves[-].
 
-challengeKillChihuahua,Kill Zombified Chihuahuas.
-challengeKillChihuahuaShort,Kill some Zombified Chihuahuas.
-challengeKillChihuahuaDesc,[DECEA3]Zombified Chihuahuas [-]
+challengeKillChihuahua,Yappy Hour
+challengeKillChihuahuaShort,Kill 50 Zombified Chihuahuas.
+challengeKillChihuahuaDesc,"Tiny, furious and very much undead. Watch your ankles.\n\nKill 50 [DECEA3]Zombified Chihuahuas[-]."
 
-challengeKillMiniBossGrace,Kill Mini Graces.
-challengeKillMiniBossGraceShort,Kill some Mini Graces
-challengeKillMiniBossGraceDesc,[DECEA3]Mini Grace [-]
+challengeKillMiniBossGrace,Saying Grace
+challengeKillMiniBossGraceShort,Kill 50 Mini Graces.
+challengeKillMiniBossGraceDesc,Purgatory's little Graces are anything but graceful. Send them on their way.\n\nKill 50 [DECEA3]Mini Graces[-].
 
-challengeKillCottonMouth,Kill Cotton Mouth
-challengeKillCottonMouthShort,Kill some Cotton Mouths
-challengeKillCottonMouthDesc,[DECEA3]Cotton Mouths [-]
+challengeKillCottonMouth,Watch Your Step
+challengeKillCottonMouthShort,Kill 50 Cotton Mouths.
+challengeKillCottonMouthDesc,They hide in the grass and wait for a careless boot. Strike first.\n\nKill 50 [DECEA3]Cotton Mouths[-].
 
-challengeKillPainDeers,Kill Pain Deer
-challengeKillPainDeersShort,Kill some Pain Deer
-challengeKillPainDeersDesc,[DECEA3] Pain Deer [-]
+challengeKillPainDeers,Oh Deer
+challengeKillPainDeersShort,Kill 50 Pain Deer.
+challengeKillPainDeersDesc,Bambi grew up wrong. Does and stags both count.\n\nKill 50 [DECEA3]Pain Deer[-].
 
-challengeKillAnaconda,Kill Anaconda
-challengeKillAnacondaShort,Kill some Anacondas
-challengeKillAnacondaDesc,[DECEA3] Anaconda [-]
+challengeKillAnaconda,The Big Squeeze
+challengeKillAnacondaShort,Kill 50 Anacondas.
+challengeKillAnacondaDesc,"Long, hungry and looking for a hug. Do not give them one.\n\nKill 50 [DECEA3]Anacondas[-]."
 
-challengeKillFeralHouseCats,Kill Feral House Cats
-challengeKillFeralHouseCatsShort,Kill some Feral House Cats
-challengeKillFeralHouseCatsDesc,[DECEA3] Feral House Cat [-]
+challengeKillFeralHouseCats,Curiosity Killed
+challengeKillFeralHouseCatsShort,Kill 50 Feral House Cats.
+challengeKillFeralHouseCatsDesc,"Nobody has fed them since the world ended, and they blame you.\n\nKill 50 [DECEA3]Feral House Cats[-]."
 
-challengeKillAlphaBears,Kill Alpha Bears
-challengeKillAlphaBearsShort,Kill some Alpha Bears
-challengeKillAlphaBearsDesc,[DECEA3] Alpha Bears [-]
+challengeKillAlphaBears,Top of the Food Chain
+challengeKillAlphaBearsShort,Kill 50 Alpha Bears.
+challengeKillAlphaBearsDesc,Only one of you gets to be the alpha. Bring your biggest gun.\n\nKill 50 [DECEA3]Alpha Bears[-].
 
-challengeHuntSpecialAnimals,Kill Special Animals
-challengeSpecialHuntAnimalsShort,Kill some Special Animals
-challengeHuntSpecialAnimalsDesc,[DECEA3] Hunt Special Animals [-]
+challengeHuntSpecialAnimals,Master Hunter
+challengeSpecialHuntAnimalsShort,Kill 500 of the special animals.
+challengeHuntSpecialAnimalsDesc,"Prove that nothing on four legs, or none at all, can stop you. Every animal from the Advanced Hunter list counts.\n\nKill 500 [DECEA3]special animals[-]."
 
-challengeFarmingBellPepper,Farming Bell Pepper
-challengeFarmingBellPepperShort,Harvest some Bell Peppers
-challengeFarmingBellPepperDesc,[DECEA3] Bell Pepper [-]
+challengeFarmingBellPepper,Ring My Bell
+challengeFarmingBellPepperShort,Harvest 50 Bell Peppers.
+challengeFarmingBellPepperDesc,"Sweet, crunchy and in every color but gray. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Bell Peppers[-] from your farm."
 
-challengeFarmingCabbage,Farming Cabbage
-challengeFarmingCabbageShort,Harvest some Cabbages
-challengeFarmingCabbageDesc,[DECEA3] Cabbages [-]
+challengeFarmingCabbage,Head of the Class
+challengeFarmingCabbageShort,Harvest 50 Cabbages.
+challengeFarmingCabbageDesc,A good head of cabbage goes a long way at the end of the world. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Cabbages[-] from your farm.
 
-challengeFarmingCantaloupe,Farming Cantaloupe
-challengeFarmingCantaloupeShort,Harvest some Cantaloupes
-challengeFarmingCantaloupeDesc,[DECEA3] Cantaloupes [-]
+challengeFarmingCantaloupe,Melon Patrol
+challengeFarmingCantaloupeShort,Harvest 50 Cantaloupes.
+challengeFarmingCantaloupeDesc,Juicy fruit for dry days in Purgatory. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Cantaloupes[-] from your farm.
 
-challengeFarmingChiliPepper,Farming Chili Pepper
-challengeFarmingChiliPepperShort,Harvest some Chili Peppers
-challengeFarmingChiliPepperDesc,[DECEA3] Chili Peppers [-]
+challengeFarmingChiliPepper,Some Like It Hot
+challengeFarmingChiliPepperShort,Harvest 50 Chili Peppers.
+challengeFarmingChiliPepperDesc,"Add a little fire to your stew, and to your life. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Chili Peppers[-] from your farm."
 
-challengeFarmingEggplant,Farming Eggplant
-challengeFarmingEggplantShort,Harvest some Eggplants
-challengeFarmingEggplantDesc,[DECEA3] Eggplant [-]
+challengeFarmingEggplant,Purple Reign
+challengeFarmingEggplantShort,Harvest 50 Eggplants.
+challengeFarmingEggplantDesc,"No eggs, plenty of plant. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Eggplants[-] from your farm."
 
-challengeFarmingStrawberry,Farming Strawberry
-challengeFarmingStrawberryShort,Harvest some Strawberrys
+challengeFarmingStrawberry,Berry Good
+challengeFarmingStrawberryShort,Harvest 50 Strawberries.
 challengeFarmingStrawberryDesc[DECEA3] Strawberry [-]
 
-challengeFarmingGarlic,Farming Garlic
-challengeFarmingGarlicShort,Harvest some Garlics
-challengeFarmingGarlicDesc,[DECEA3] Garlic [-]
+challengeFarmingGarlic,Vampire Insurance
+challengeFarmingGarlicShort,Harvest 50 Garlic.
+challengeFarmingGarlicDesc,"It will not stop zombies, but it makes dinner better. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Garlic[-] from your farm."
 
-challengeFarmingGrapes,Farming Grapes 
-challengeFarmingGrapesShort,Harvest some Grapes
-challengeFarmingGrapesDesc,[DECEA3] Grapes [-]
+challengeFarmingGrapes,Grape Expectations
+challengeFarmingGrapesShort,Harvest 50 Grapes.
+challengeFarmingGrapesDesc,Tend your vines and dream of better drinks. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Grapes[-] from your farm.
 
-challengeFarmingLeek,Farming Leek
-challengeFarmingLeekShort,Harvest some Leeks
-challengeFarmingLeekDesc,[DECEA3] Leek [-]
+challengeFarmingLeek,Take a Leek
+challengeFarmingLeekShort,Harvest 50 Leeks.
+challengeFarmingLeekDesc,The humble hero of any good soup. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Leeks[-] from your farm.
 
-challengeFarmingOnion,Farming Onion
-challengeFarmingOnionShort,Harvest some Onions
-challengeFarmingOnionDesc,[DECEA3] Onion [-]
+challengeFarmingOnion,No Tears
+challengeFarmingOnionShort,Harvest 50 Onions.
+challengeFarmingOnionDesc,Go ahead and cry. Nobody is watching. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Onions[-] from your farm.
 
 
-challengeGathererTitanium,Gather Titanium
-challengeGathererTitaniumShort,[DECEA3] Titanium [-]
-challengeGathererTitaniumDesc,Gather some Titanium
+challengeGathererTitanium,Titan of Industry
+challengeGathererTitaniumShort,"Gather 10,000 Titanium."
+challengeGathererTitaniumDesc,"Light, tough and worth every swing.\n\nGather 10,000 [DECEA3]Titanium[-]."
 
-challengeGathererCopper,Gather Copper
-challengeGathererCopperShort,[DECEA3] Copper [-]
-challengeGathererCopperDesc,Gather some Copper
+challengeGathererCopper,Penny Pincher
+challengeGathererCopperShort,"Gather 10,000 Copper."
+challengeGathererCopperDesc,"Wires, parts and more start with a good copper vein.\n\nGather 10,000 [DECEA3]Copper[-]."
 
-challengeGathererZinc,Gather Zinc 
-challengeGathererZincShort,[DECEA3] Zinc [-]
-challengeGathererZincDesc,Gather some Zinc
+challengeGathererZinc,Think Zinc
+challengeGathererZincShort,"Gather 10,000 Zinc."
+challengeGathererZincDesc,"The unsung metal of any decent workshop.\n\nGather 10,000 [DECEA3]Zinc[-]."
 
-challengeGathererTungsten,Gather Tungsten 
-challengeGathererTungstenShort,[DECEA3] Tungsten [-]
-challengeGathererTungstenDesc,Gather some Tungsten
+challengeGathererTungsten,Heavy Metal
+challengeGathererTungstenShort,"Gather 10,000 Tungsten."
+challengeGathererTungstenDesc,"Hard rock for hard people. Bring a strong pickaxe.\n\nGather 10,000 [DECEA3]Tungsten[-]."
 
-challengeGathererTantalum,Gather Tantalum 
-challengeGathererTantalumShort,[DECEA3] Tantalum [-]
-challengeGathererTantalumDesc,Gather some Tantalum
+challengeGathererTantalum,Rare Find
+challengeGathererTantalumShort,"Gather 10,000 Tantalum."
+challengeGathererTantalumDesc,"Scarce, precious and well hidden.\n\nGather 10,000 [DECEA3]Tantalum[-]."
 
 
 
@@ -1066,29 +1066,29 @@ challengePlaceBenchtopLathe,"Place Benchtop Lathe"
 challengePlaceBenchtopLatheShort,"[DECEA3]Benchtop Lathe[-] Can be used to make gun parts. "
 challengePlaceBenchtopLatheDesc,Place a Benchtop Lathe
 
-challengeCraftForgedTitanium,Craft Forged Titanium
-challengeCraftForgedTitaniumShort,"To use the [DECEA3]Forge[-]"
-challengeCraftForgedTitaniumDesc,Craft some Forged Titanium in the Forge.
+challengeCraftForgedTitanium,Forged in Purgatory
+challengeCraftForgedTitaniumShort,Craft 500 Forged Titanium.
+challengeCraftForgedTitaniumDesc,Raw ore is a start. Now put your forge to work.\n\nCraft 500 [DECEA3]Forged Titanium[-].
 
-challengePlaceAmmoBench,Place Ammo Bench
-challengePlaceAmmoBenchShort,[DECEA3]Ammo Bench[-]
-challengePlaceAmmoBenchDesc,Place a Ammo Bench
+challengePlaceAmmoBench,Locked and Loaded
+challengePlaceAmmoBenchShort,Place the Ammo Bench.
+challengePlaceAmmoBenchDesc,Never run dry again. Give your ammo a proper home.\n\nPlace the [DECEA3]Ammo Bench[-].
 
-challengeCraftAdvGrenadeContact,"Craft Advanced Contant Grenades"
-challengeCraftAdvGrenadeContactShort,"[DECEA3]Advanced Contant Grenades[-] are a type of thrown [DECEA3]Explosive[-]"
-challengeCraftAdvGrenadeContactDesc,"Craft 50 Advanced Contant Grenades."
+challengeCraftAdvGrenadeContact,Short Fuse
+challengeCraftAdvGrenadeContactShort,Craft 50 Advanced Contact Grenades.
+challengeCraftAdvGrenadeContactDesc,"They go off the moment they land, so throw them like you mean it.\n\nCraft 50 [DECEA3]Advanced Contact Grenades[-]."
 
-challengeCraftAdvGrenade,"Craft Advanced Grenades"
-challengeCraftAdvGrenadeShort,"[DECEA3]Advanced Grenades[-] are a type of thrown [DECEA3]Explosive[-]"
-challengeCraftAdvGrenadeDesc,Craft 50 Advanced Grenades.
+challengeCraftAdvGrenade,Fire in the Hole
+challengeCraftAdvGrenadeShort,Craft 50 Advanced Grenades.
+challengeCraftAdvGrenadeDesc,For when one zombie is never just one zombie.\n\nCraft 50 [DECEA3]Advanced Grenades[-].
 
-challengePlaceRecycler,"Place Recycler"
-challengePlaceRecyclerShort,"Place Recycler"
-challengePlaceRecyclerDesc,"Place Recycler to begin Mass Scraping"
+challengePlaceRecycler,Waste Not
+challengePlaceRecyclerShort,Place the Recycler.
+challengePlaceRecyclerDesc,Yesterday's junk is tomorrow's supplies.\n\nPlace the [DECEA3]Recycler[-].
 
-challengeCraftStainLessSteelPolish,Craft Stainless Steel Polish
-challengeCraftStainLessSteelPolishShort,"[DECEA3]Steel Polish[-]"
-challengeCraftStainLessSteelPolishDesc,Craft 1000 Stainless Steel Polish
+challengeCraftStainLessSteelPolish,Spit and Polish
+challengeCraftStainLessSteelPolishShort,"Craft 1,000 Stainless Steel Polish."
+challengeCraftStainLessSteelPolishDesc,"Keep it shiny, even when nothing else is.\n\nCraft 1,000 [DECEA3]Stainless Steel Polish[-]."
 
 meleeWpnBatonT3LazerBaton,"Loveshack's Lazer Baton"
 
@@ -1156,6 +1156,10 @@ BigMamaPantiesDesc,"Looks like something is in them. lets find out."
 
 PartyGirlsPanties,"Party Girls Panties"
 PartyGirlsPantiesDesc,"Looks like something is in them. lets find out."
+
+BusinessManWallet,"Business Man Wallet"
+BusinessManWalletDesc,"Looks like there's some money in here."
+
 
 resourceForgedTitanium,"Forged Titanium"
 
@@ -1287,12 +1291,12 @@ BuffElectroHoldDesc,"Gives immunity to electricity for 5 minutes."
 
 resourceFragileGasMask,"Fragile Gas Mask"
 
-challengeBurntCraftReducer,Craft Fragile Gas Mask,
-challengeBurntCraftReducerDesc,Craft a [DECEA3]Fragile Gas Mask[-] to help increase your survival time while exploring the [DECEA3]Burnt Forest[-].\n\nCraft a [DECEA3]Fragile Gas Mask[-].
+challengeBurntCraftReducer,Breathe Easy
+challengeBurntCraftReducerDesc,The air in the Burnt Forest is not your friend. A mask buys you more time out there.\n\nCraft a [DECEA3]Fragile Gas Mask[-].
 challengeBurntCraftReducerShort,Craft a Fragile Gas Mask.
 
-challengeBurntUseReducer,Use Fragile Gas Mask
-challengeBurntUseReducerDesc,A shot of [DECEA3]Fragile Gas Mask[-] will help increase your survival time while exploring the [DECEA3]Burnt Forest[-].\n\nUse a [DECEA3]Fragile Gas Mask[-].
+challengeBurntUseReducer,Mask Up
+challengeBurntUseReducerDesc,A mask in your bag helps nobody. Put it to work before you explore the Burnt Forest.\n\nUse a [DECEA3]Fragile Gas Mask[-].
 challengeBurntUseReducerShort,Use a Fragile Gas Mask.
 
 
@@ -1327,3 +1331,303 @@ questRewardgunRifleT1HuntingRifleBundleDesc,A Hunting Rifle.\n\nA great choice f
 questRewardgunMGT1AK47Bundle,AK-47 Machine Gun Bundle
 questRewardgunMGT1AK47BundleDesc,An AK-47 Machine Gun.\n\nA great choice for those investing points into Fortitude Perks.
 
+perkDrunkenMasterName,Drunken Master
+perkDrunkenMasterDesc,"Specialize in fighting drunk. While beer, ale, vodka or moonshine is in your system, you deal more melee damage, regenerate stamina faster, take less damage, and regenerate health."
+perkDrunkenMasterRank1Desc,Buzzed
+perkDrunkenMasterRank1LongDesc,While drunk: +5% melee damage and +2 stamina regeneration per second.
+perkDrunkenMasterRank2Desc,Tipsy
+perkDrunkenMasterRank2LongDesc,While drunk: +7.5% melee damage and +4 stamina regeneration per second.
+perkDrunkenMasterRank3Desc,Merry
+perkDrunkenMasterRank3LongDesc,"While drunk: +10% melee damage, +6 stamina regeneration per second, -20% damage taken, and +2 health regeneration per second."
+perkDrunkenMasterRank4Desc,Hammered
+perkDrunkenMasterRank4LongDesc,"While drunk: +12.5% melee damage, +8 stamina regeneration per second, -25% damage taken, and +3 health regeneration per second."
+perkDrunkenMasterRank5Desc,Drunken Master
+perkDrunkenMasterRank5LongDesc,"While drunk: +15% melee damage, +10 stamina regeneration per second, -30% damage taken, and +4 health regeneration per second."
+
+buffDrunkenMasterName,Drunken Master
+buffDrunkenMasterDesc,"The Drunken Master perk is working. While beer, ale, vodka or moonshine is in your system, you hit harder, recover stamina and health faster, and take less damage."
+buffDrunkenMasterTooltip,Drunken Master bonuses are active
+
+perkFireRetardantName,Fire Retardant
+perkFireRetardantDesc,"Explosions hurt you less, and you are less likely to catch fire."
+perkFireRetardantRank1Desc,"Explosions -6% damage, 20% chance to resist catching fire"
+perkFireRetardantRank1LongDesc,"Explosions deal 6% less damage to you. When a burning attack would set you on fire, you have a 20% chance to ignore it."
+perkFireRetardantRank2Desc,"Explosions -12% damage, 40% chance to resist catching fire"
+perkFireRetardantRank2LongDesc,"Explosions deal 12% less damage to you. When a burning attack would set you on fire, you have a 40% chance to ignore it."
+perkFireRetardantRank3Desc,"Explosions -18% damage, 60% chance to resist catching fire"
+perkFireRetardantRank3LongDesc,"Explosions deal 18% less damage to you. When a burning attack would set you on fire, you have a 60% chance to ignore it."
+perkFireRetardantRank4Desc,"Explosions -24% damage, 80% chance to resist catching fire"
+perkFireRetardantRank4LongDesc,"Explosions deal 24% less damage to you. When a burning attack would set you on fire, you have an 80% chance to ignore it."
+perkFireRetardantRank5Desc,"Explosions -30% damage, cannot catch fire"
+perkFireRetardantRank5LongDesc,Explosions deal 30% less damage to you. You can no longer catch fire.
+perkLightningResistanceName,Lightning Resistance
+perkLightningResistanceDesc,You are less likely to get shocked by electric fences and shock attacks.
+perkLightningResistanceRank1Desc,20% chance to resist shock
+perkLightningResistanceRank1LongDesc,"When an electric fence or a shock attack would shock you, you have a 20% chance to ignore it."
+perkLightningResistanceRank2Desc,40% chance to resist shock
+perkLightningResistanceRank2LongDesc,"When an electric fence or a shock attack would shock you, you have a 40% chance to ignore it."
+perkLightningResistanceRank3Desc,60% chance to resist shock
+perkLightningResistanceRank3LongDesc,"When an electric fence or a shock attack would shock you, you have a 60% chance to ignore it."
+perkLightningResistanceRank4Desc,80% chance to resist shock
+perkLightningResistanceRank4LongDesc,"When an electric fence or a shock attack would shock you, you have an 80% chance to ignore it."
+perkLightningResistanceRank5Desc,immune to shock
+perkLightningResistanceRank5LongDesc,Electric fences and shock attacks no longer shock you.
+perkCorrosiveResistanceName,Corrosive Resistance
+perkCorrosiveResistanceDesc,You are less likely to get hurt by acid pools and sulfur burn.
+perkCorrosiveResistanceRank1Desc,20% chance to ignore acid pools
+perkCorrosiveResistanceRank1LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 20% chance to ignore the acid pool."
+perkCorrosiveResistanceRank2Desc,40% chance to ignore acid pools
+perkCorrosiveResistanceRank2LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 40% chance to ignore the acid pool."
+perkCorrosiveResistanceRank3Desc,60% chance to ignore acid pools
+perkCorrosiveResistanceRank3LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have a 60% chance to ignore the acid pool."
+perkCorrosiveResistanceRank4Desc,80% chance to ignore acid pools
+perkCorrosiveResistanceRank4LongDesc,"When a mutated zombie's vomit or an acid grenade hits you, you have an 80% chance to ignore the acid pool."
+perkCorrosiveResistanceRank5Desc,immune to acid pools and sulfur burn
+perkCorrosiveResistanceRank5LongDesc,"Acid pools from mutated zombie vomit and acid grenades no longer affect you, and you can walk on sulfur ground without catching sulfur burn."
+terrSulfurWaterPOI,Sulfuric Water
+terrSulfurWaterPOIDesc,Acid-green sulfuric pool. Place it in or near water: that water burns like sulfuric dirt when you stand or swim in it. It also burns when you walk on the dry pool.
+
+challengeGroupRawFoods,Fresh Cuts
+challengeRewardRawFoodsReward,Butcher Shop Reward
+challengeHarvestRawSteak,High Steaks
+challengeHarvestRawSteakShort,Harvest 25 Raw Steak.
+challengeHarvestRawSteakDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Steak[-] from bears.
+challengeHarvestRawVenison,Oh My Deer
+challengeHarvestRawVenisonShort,Harvest 50 Raw Venison.
+challengeHarvestRawVenisonDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 50 [DECEA3]Raw Venison[-] from deer.
+challengeHarvestRawRabbitLeg,Lucky Legs
+challengeHarvestRawRabbitLegShort,Harvest 25 Raw Rabbit Legs.
+challengeHarvestRawRabbitLegDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Rabbit Legs[-] from rabbits.
+challengeHarvestRawRabbitBody,Hare Today
+challengeHarvestRawRabbitBodyShort,Harvest 20 Raw Rabbit Bodies.
+challengeHarvestRawRabbitBodyDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 20 [DECEA3]Raw Rabbit Bodies[-] from rabbits.
+challengeHarvestRawSnakeMeat,Tastes Like Chicken
+challengeHarvestRawSnakeMeatShort,Harvest 20 Raw Snake Meat.
+challengeHarvestRawSnakeMeatDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 20 [DECEA3]Raw Snake Meat[-] from snakes.
+challengeHarvestRawSnakeEggs,Scrambled Snake
+challengeHarvestRawSnakeEggsShort,Harvest 25 Raw Snake Eggs.
+challengeHarvestRawSnakeEggsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Snake Eggs[-] from snakes.
+challengeHarvestRawChickenBreast,Breast in Show
+challengeHarvestRawChickenBreastShort,Harvest 25 Raw Chicken Breasts.
+challengeHarvestRawChickenBreastDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Breasts[-] from chickens.
+challengeHarvestRawChickenLegs,Drumstick Roll
+challengeHarvestRawChickenLegsShort,Harvest 25 Raw Chicken Legs.
+challengeHarvestRawChickenLegsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Legs[-] from chickens.
+challengeHarvestRawChickenWings,Winging It
+challengeHarvestRawChickenWingsShort,Harvest 25 Raw Chicken Wings.
+challengeHarvestRawChickenWingsDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Chicken Wings[-] from chickens.
+challengeHarvestRawBacon,Bringing Home the Bacon
+challengeHarvestRawBaconShort,Harvest 100 Raw Bacon.
+challengeHarvestRawBaconDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 100 [DECEA3]Raw Bacon[-] from boars.
+challengeHarvestRawBoarsFeet,Pig Feet
+challengeHarvestRawBoarsFeetShort,Harvest 25 Raw Boar's Feet.
+challengeHarvestRawBoarsFeetDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Boar's Feet[-] from boars.
+challengeHarvestRawRibHalves,Rib Ticklers
+challengeHarvestRawRibHalvesShort,Harvest 25 Raw Rib Halves.
+challengeHarvestRawRibHalvesDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Rib Halves[-] from boars.
+challengeHarvestRawPorkBelly,Belly Up
+challengeHarvestRawPorkBellyShort,Harvest 25 Raw Pork Belly.
+challengeHarvestRawPorkBellyDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Belly[-] from boars.
+challengeHarvestRawPorkShank,Shank You Very Much
+challengeHarvestRawPorkShankShort,Harvest 25 Raw Pork Shank.
+challengeHarvestRawPorkShankDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Shank[-] from boars.
+challengeHarvestRawPorkSteak,Pork Perfection
+challengeHarvestRawPorkSteakShort,Harvest 25 Raw Pork Steak.
+challengeHarvestRawPorkSteakDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 25 [DECEA3]Raw Pork Steak[-] from boars.
+challengeHarvestRawIntestine,Gut Feeling
+challengeHarvestRawIntestineShort,Harvest 100 Raw Intestine.
+challengeHarvestRawIntestineDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 100 [DECEA3]Raw Intestine[-] from animals.
+
+foodRawChickenBreast,Raw Chicken Breast
+foodRawChickenLegs,Raw Chicken Legs
+foodRawChickenWings,Raw Chicken Wings
+foodRawBacon,Raw Bacon
+foodRawBoarsFeet,Raw Boar's Feet
+foodRawRibHalves,Raw Rib Halves
+foodRawPorkBelly,Raw Pork Belly
+foodRawPorkShank,Raw Pork Shank
+foodRawPorkSteak,Raw Pork Steak
+foodRawIntestine,Raw Intestine
+
+xuiRawFoods,MrCaveman's Butcher Shop
+
+challengeGroupMoreRawFoods,Hog Heaven
+
+backpackXL,XL Backpack
+backpackXLDesc,"An extra large backpack with room for everything. Higher quality holds more, up to 272 total slots."
+challengeFarmingStrawberryDesc,"Red, ripe and worth guarding from the neighbors. Grow your own and bring in the crop.\n\nHarvest 50 [DECEA3]Strawberries[-] from your farm."
+challengeGathererCharcoal,Black Gold
+challengeGathererCharcoalShort,"Gather 1,000 Charcoal."
+challengeGathererCharcoalDesc,"Keep the forge hungry and the fire hot.\n\nGather 1,000 [DECEA3]Charcoal[-]."
+challengeKillHornets,Buzz Off
+challengeKillHornetsShort,Kill 50 hornets.
+challengeKillHornetsDesc,"Queen, radiated, infernal and charged hornets all count. Swat them all.\n\nKill 50 [DECEA3]hornets[-]."
+challengeKillBehemoths,Timber!
+challengeKillBehemothsShort,Kill 50 Behemoths.
+challengeKillBehemothsDesc,"The bigger they are, the more ammo they take. Radiated ones count.\n\nKill 50 [DECEA3]Behemoths[-]."
+challengeKillTickleMeDemos,No Laughing Matter
+challengeKillTickleMeDemosShort,Kill 50 Tickle Me Demos.
+challengeKillTickleMeDemosDesc,"Whatever you do, do not tickle it.\n\nKill 50 [DECEA3]Tickle Me Demos[-]."
+challengeKillPickle RickZombies,In a Pickle
+challengeKillPickle RickZombiesShort,Kill 50 Pickle Ricks.
+challengeKillPickle RickZombiesDesc,He turned himself into a pickle. Turn him into relish.\n\nKill 50 [DECEA3]Pickle Ricks[-].
+challengeKillJumping Bean,Bean Counter
+challengeKillJumpingBeanShort,Kill 50 Jumping Beans.
+challengeKillJumpingBeanDesc,They never stop bouncing. Count them as they drop.\n\nKill 50 [DECEA3]Jumping Beans[-].
+challengeKillBattleChickenZombies,Cluck Fight
+challengeKillBattleChickenZombiesShort,Kill 50 Battle Chickens.
+challengeKillBattleChickenZombiesDesc,Somebody armed the poultry. Disarm it.\n\nKill 50 [DECEA3]Battle Chickens[-].
+challengeKillBattleWolf,Leader of the Pack
+challengeKillBattleWolfShort,Kill 50 Battle Wolves.
+challengeKillBattleWolfDesc,A wolf built for war. Give it one.\n\nKill 50 [DECEA3]Battle Wolves[-].
+challengeKillFlaminCops,Too Hot to Handle
+challengeKillFlaminCopsShort,Kill 50 Flamin' Cops.
+challengeKillFlaminCopsDesc,The long arm of the law is on fire. Stay out of reach.\n\nKill 50 [DECEA3]Flamin' Cops[-].
+challengeKillRageChicken,Fowl Temper
+challengeKillRageChickenShort,Kill 50 Rage Chickens.
+challengeKillRageChickenDesc,All feathers and fury. Settle them down for good.\n\nKill 50 [DECEA3]Rage Chickens[-].
+challengeKillzombieHunter,Hunt the Hunter
+challengeKillzombieHunterShort,Kill 50 Hunters.
+challengeKillzombieHunterDesc,They think you are the prey. Correct them.\n\nKill 50 [DECEA3]Hunters[-].
+challengeKillzombieSkinless,Thin Skinned
+challengeKillzombieSkinlessShort,Kill 50 Skinless zombies.
+challengeKillzombieSkinlessDesc,"No skin, no manners. Walking and crawling kinds both count.\n\nKill 50 [DECEA3]Skinless zombies[-]."
+challengeKillzombieMummy,That's a Wrap
+challengeKillzombieMummyShort,Kill 50 Mummies.
+challengeKillzombieMummyDesc,"Ancient, dusty and still biting. Unwrap them the hard way.\n\nKill 50 [DECEA3]Mummies[-]."
+challengeKillzombieParasite,Pest Control
+challengeKillzombieParasiteShort,Kill 50 Parasites.
+challengeKillzombieParasiteDesc,Something is riding inside them. Put down host and passenger alike.\n\nKill 50 [DECEA3]Parasites[-].
+challengeKillzombieMutant,Survival of the Fittest
+challengeKillzombieMutantShort,Kill 50 Mutants.
+challengeKillzombieMutantDesc,The radiation had big plans for these ones. Cancel them.\n\nKill 50 [DECEA3]Mutants[-].
+challengeKillzombieWalker,Dead Man Walking
+challengeKillzombieWalkerShort,Kill 50 Walkers.
+challengeKillzombieWalkerDesc,"They walk, you shoot. A classic.\n\nKill 50 [DECEA3]Walkers[-]."
+challengeKillzombieColonelClank,Chain of Command
+challengeKillzombieColonelClankShort,Kill 50 Colonel Clanks.
+challengeKillzombieColonelClankDesc,The Colonel is still barking orders. Relieve him of duty.\n\nKill 50 [DECEA3]Colonel Clanks[-].
+challengeKillzombieButcher,Choice Cuts
+challengeKillzombieButcherShort,Kill 50 Butchers.
+challengeKillzombieButcherDesc,He is looking for fresh meat. Make sure it is not you.\n\nKill 50 [DECEA3]Butchers[-].
+challengeKillzombieSniper,Long Shot
+challengeKillzombieSniperShort,Kill 50 Snipers.
+challengeKillzombieSniperDesc,"They like to keep their distance. Close it, or beat them at their own game.\n\nKill 50 [DECEA3]Snipers[-]."
+challengeKillzombieCowboy,High Noon
+challengeKillzombieCowboyShort,Kill 50 Cowboys.
+challengeKillzombieCowboyDesc,This town is not big enough for the both of you.\n\nKill 50 [DECEA3]Cowboys[-].
+challengeKillzombieFarmer,Buy the Farm
+challengeKillzombieFarmerShort,Kill 50 Farmers.
+challengeKillzombieFarmerDesc,They want you off their land. Permanently.\n\nKill 50 [DECEA3]Farmers[-].
+challengeKillzombieStripper,Last Call
+challengeKillzombieStripperShort,Kill 50 Strippers.
+challengeKillzombieStripperDesc,The club closed with the world. Somebody tell them the shift is over.\n\nKill 50 [DECEA3]Strippers[-].
+challengeKillzombieClown,Not Funny
+challengeKillzombieClownShort,Kill 50 Clowns.
+challengeKillzombieClownDesc,Nobody is laughing. Make the circus leave town.\n\nKill 50 [DECEA3]Clowns[-].
+challengeKillzombieFeralSpaceman,"Houston, We Have a Problem"
+challengeKillzombieFeralSpacemanShort,Kill 50 Spacemen.
+challengeKillzombieFeralSpacemanDesc,They came back down wrong. Feral and radiated ones count.\n\nKill 50 [DECEA3]Spacemen[-].
+challengeKillzombieJason,Summer Camp Is Over
+challengeKillzombieJasonShort,Kill 50 Jasons.
+challengeKillzombieJasonDesc,"He never stays down for long, so make this one count.\n\nKill 50 [DECEA3]Jasons[-]."
+challengeKillzombieMrScream,Don't Answer the Phone
+challengeKillzombieMrScreamShort,Kill 50 Mr. Screams.
+challengeKillzombieMrScreamDesc,You know better than to ask who's there. Just swing.\n\nKill 50 [DECEA3]Mr. Screams[-].
+challengeKillzombieKaren,Speak to the Manager
+challengeKillzombieKarenShort,Kill 50 Karens.
+challengeKillzombieKarenDesc,"She has a complaint, and it is you.\n\nKill 50 [DECEA3]Karens[-]."
+xuiChallengeStage2,MrCaveman's Challenges: Stage 2
+challengeGroupZombieHunter,Dead and Buried
+challengeGroupZombieHunter2,Rogues Gallery
+mc_reward_desc,"Good work, survivor. You finished one of MrCaveman's challenges. Come and collect what you have earned."
+mc_reward_done,Nicely done. Here is your reward.
+quest_mc_killExplodingZombieDog,Bad Dog Reward
+quest_mc_killExplodingDireWolf,Big Bad Boom Reward
+quest_mc_killMiniBossGrace,Saying Grace Reward
+quest_mc_killPickleRick,In a Pickle Reward
+quest_mc_killzombieHunter,Hunt the Hunter Reward
+quest_mc_killzombieSkinless,Thin Skinned Reward
+quest_mc_killzombieMummy,That's a Wrap Reward
+quest_mc_killzombieParasite,Pest Control Reward
+quest_mc_killzombieMutant,Survival of the Fittest Reward
+quest_mc_killzombieWalker,Dead Man Walking Reward
+quest_mc_killzombieColonelClank,Chain of Command Reward
+quest_mc_killzombieButcher,Choice Cuts Reward
+quest_mc_killzombieSniper,Long Shot Reward
+quest_mc_killzombieCowboy,High Noon Reward
+quest_mc_killzombieFarmer,Buy the Farm Reward
+quest_mc_killzombieStripper,Last Call Reward
+quest_mc_killzombieClown,Not Funny Reward
+quest_mc_killzombieFeralSpaceman,"Houston, We Have a Problem Reward"
+quest_mc_killzombieJason,Summer Camp Is Over Reward
+quest_mc_killzombieMrScream,Don't Answer the Phone Reward
+quest_mc_killzombieKaren,Speak to the Manager Reward
+quest_mc_group_advanced_hunter,Big Game Hunter Reward
+quest_mc_group_advanced_farmer,Green Thumb Reward
+quest_mc_group_advanced_gatherer,Deep Digger Reward
+quest_mc_group_advanced_crafting,Workshop Reward
+quest_mc_group_zombie_advanced_slayer,Freak Show Reward
+quest_mc_group_zombie_elite_slayer,Elite Slayer Reward
+blockcommand_TEFeatureLockPickable:pick,Pick Lock
+quest_tier7_infested_clear,Tier 7 Infestation
+quest_tier7_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier8_infested_clear,Tier 8 Infestation
+quest_tier8_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier9_infested_clear,Tier 9 Infestation
+quest_tier9_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier10_infested_clear,Tier 10 Infestation
+quest_tier10_infested_clear_offer,Holy Shit! A major settlement has been overrun by a colony of infested zombies. Use extreme caution and clear the threat at [DECEA3]{poi.name}[-].
+quest_tier7_complete,Tier 7 Complete
+quest_tier7_complete_description,Special reward for completing tier 7 quests.
+quest_tier7_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier8_complete,Tier 8 Complete
+quest_tier8_complete_description,Special reward for completing tier 8 quests.
+quest_tier8_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier9_complete,Tier 9 Complete
+quest_tier9_complete_description,Special reward for completing tier 9 quests.
+quest_tier9_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+quest_tier10_complete,Tier 10 Complete
+quest_tier10_complete_description,Special reward for completing tier 10 quests.
+quest_tier10_complete_completion,Thank you survivor for finishing those tasks for me. Here is a reward for all your hard work.
+adminT7QuestTicket,Dev: T7 Quest Ticket
+adminT8QuestTicket,Dev: T8 Quest Ticket
+adminT9QuestTicket,Dev: T9 Quest Ticket
+adminT10QuestTicket,Dev: T10 Quest Ticket
+cntQuestInfestedT7,Tier 7 Infested Cache
+cntQuestInfestedT8,Tier 8 Infested Cache
+cntQuestInfestedT9,Tier 9 Infested Cache
+cntQuestInfestedT10,Tier 10 Infested Cache
+quest_tier4_buried_supplies,Tier 4 Buried Supplies
+quest_tier5_buried_supplies,Tier 5 Buried Supplies
+quest_tier6_buried_supplies,Tier 6 Buried Supplies
+quest_tier4_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 12). Don't forget you're going to need a shovel."
+quest_tier5_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 16). Don't forget you're going to need a shovel."
+quest_tier6_buried_supplies_offer,"One of my couriers had a little run in with a Cassadore lackey. He was able to lose him but had to bury the shipment. I'm only interested in our supplies, you can keep the rest of the loot. Be warned the drop mark may be a little off and the search circle is wider than usual (radius 20). Don't forget you're going to need a shovel."
+drugRockCrushers, Rock Crushers
+drugRockCrushersDesc,Gives you the ability to destroy all the Ores
+buffDrugRockCrushersTooltip,Break all that Shit!!!
+drugBoostRange, Boost Rangers
+drugBoostRangeDesc,Gives you the ability to destroy all your enemies.
+buffDrugBoostRangeTooltip,Shoot those Mother Fuckers!!!
+drugLeeching, Leechers
+drugLeechingDesc,Takes health from the zombies.
+buffDrugLeechingTooltip,Take those Bitches Health!!!
+drugFasty, Fasty's
+drugFastDesc,Gives you the ability of the Flash.
+buffDrugFastTooltip,I'm fast as Fuck boy!!!
+drugManofSteel, The Man of Steel
+drugManofSteelDesc,Make you like the Man of Steel for 30 sec.
+buffDrugManofSteelTooltip,I am the Man of Steel!!!
+drugHeadShotxp-bonus, Head Shot XP-Bonus
+drugHeadShotxp-bonusDesc,Gives you more XP when you shoot the head.
+buffDrugHeadShotxp-bonusTooltip,"Boom, headshot!!!"
+DrugResourceful, Resourcefulness
+DrugResourcefulDesc,Helps you craft faster.
+buffDrugResourcefulTooltip,Time to get Resourceful!!!
+itemThorsLegendaryBelt,Thor's Legendary Belt
+resourceTungstenBar,Tungsten Bar
+lblCategoryGemSynthesizing,Gem Synthesizing
+resourcePlatinumNugget,Platinum Nugget
+statFireResistance,Fire Resistance
+statLightningResistance,Lightning Resistance

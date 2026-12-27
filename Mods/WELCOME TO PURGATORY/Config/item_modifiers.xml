@@ -401,8 +401,8 @@
             <property name="ShowQuality" value="true"/>
 		    <property name="QualityMin" value="1"/>
             <effect_group>
-			    <passive_effect name="ReloadSpeedMultiplier" operation="base_add" value=".1,.2,.3,.4,.5,.6" tier="1,2,3,4,5,6"/>
-                <display_value name="dReloadSpeedMultiplier" value=".1,.2,.3,.4,.5,.6" tier="1,2,3,4,5,6"/>
+			    <passive_effect name="ReloadSpeedMultiplier" operation="base_add" value=".1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <display_value name="dReloadSpeedMultiplier" value=".1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
                 <passive_effect name="RoundsPerMinute" operation="base_add" value="45"/>
             </effect_group>
         </item_modifier>
@@ -416,8 +416,8 @@
 			<property name="DisplayType" value="modGunMagazineExtender"/>
 			<property name="QualityMin" value="1"/>
 			<effect_group>
-				<passive_effect name="MagazineSize" operation="base_add" value="2,4,6,8,10,12" tier="1,2,3,4,5,6"/>
-				<display_value name="dMagazineSize" value="2,4,6,8,10,12" tier="1,2,3,4,5,6"/>
+				<passive_effect name="MagazineSize" operation="base_add" value="2,4,6,8,10,12,14,16,18,20,22,24" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+				<display_value name="dMagazineSize" value="2,4,6,8,10,12,14,16,18,20,22,24" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
 				<passive_effect name="RoundsPerMinute" operation="base_add" value="45"/>
 			</effect_group>
 		</item_modifier>
@@ -669,8 +669,8 @@
             <property name="QualityMin" value="1"/>
             
             <effect_group>
-                <passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".25,.5,.75,1,1.25,1.5" tier="1,2,3,4,5,6"/>
-                    <display_value name="dReloadSpeed" value=".25,.5,.75,1,1.25,1.5" tier="1,2,3,4,5,6"/>
+                <passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".25,.5,.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                    <display_value name="dReloadSpeed" value=".25,.5,.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
             </effect_group>
                             
         </item_modifier>
@@ -720,10 +720,10 @@
             <property name="QualityMin" value="1"/>
 
             <effect_group>
-                <passive_effect name="MagazineSize" operation="perc_add" value="1,1.5,2,2.5,3,4" tier="1,2,3,4,5,6"/>
-                <display_value name="dMagazineSize" value="1,1.5,2,2.5,3,4" tier="1,2,3,4,5,6"/>
-                <passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="-.25,-.2,-.15,-.1,-.05,0" tier="1,2,3,4,5,6"/>
-                <display_value name="dReloadSpeedMul" value="-.25,-.2,-.149,-.1,-.05,0" tier="1,2,3,4,5,6"/>
+                <passive_effect name="MagazineSize" operation="perc_add" value="1,1.5,2,2.5,3,4,4.6,5.2,5.8,6.4,7,7.6" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <display_value name="dMagazineSize" value="1,1.5,2,2.5,3,4,4.6,5.2,5.8,6.4,7,7.6" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="-.25,-.2,-.15,-.1,-.05,0,.05,.1,.15,.2,.25,.3" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <display_value name="dReloadSpeedMul" value="-.25,-.2,-.149,-.1,-.05,0,.05,.1,.15,.2,.25,.3" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
             </effect_group>
         </item_modifier>
 
@@ -738,10 +738,10 @@
             <property name="QualityMin" value="1"/>
 
             <effect_group>
-                <passive_effect name="RunSpeed" operation="perc_add" value="0.1,0.15,0.2,0.25,0.3,0.35" tier="1,2,3,4,5,6"/>
-                <display_value name="dRunSpeed" value="0.1,0.15,0.2,0.25,0.3,0.35" tier="1,2,3,4,5,6"/>
-                <passive_effect name="WalkSpeed" operation="perc_add" value="0.1,0.15,0.2,0.25,0.3,0.35" tier="1,2,3,4,5,6"/>
-                <display_value name="dWalkSpeed" value="0.1,0.15,0.2,0.25,0.3,0.35" tier="1,2,3,4,5,6"/>
+                <passive_effect name="RunSpeed" operation="perc_add" value="0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <display_value name="dRunSpeed" value="0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <passive_effect name="WalkSpeed" operation="perc_add" value="0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
+                <display_value name="dWalkSpeed" value="0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65" tier="1,2,3,4,5,6,7,8,9,10,11,12"/>
                 <passive_effect name="PhysicalDamageResist" operation="base_add" value="2"/>
 
             </effect_group>
@@ -793,7 +793,7 @@
             <property name="QualityMin" value="1"/>
             <property name="Group" value="Clothing"/>
             <effect_group tiered="true">
-                <passive_effect name="DegradationMax" operation="base_set" value="500,1000" tier="1,6" tag="mod"/>
+                <passive_effect name="DegradationMax" operation="base_set" value="500,1600" tier="1,12" tag="mod"/>
                 <passive_effect name="HypothermalResist" operation="base_add" value="1"/>
                 <passive_effect name="HyperthermalResist" operation="base_add" value="1"/>
             </effect_group>
@@ -837,4 +837,1120 @@
 
 	</append>
 
+
+    <!-- Tier 12: vanilla tier ladders extended to quality 12 (35 entries, 86 tiered effects, 0 triggered quality lists) -->
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/passive_effect[@name='MagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/passive_effect[@name='MagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/display_value[@name='dMagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMagazineExtender']/effect_group/display_value[@name='dMagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/passive_effect[@name='MagazineSize' and @value='.5,.6,.7,.8,.9,1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/passive_effect[@name='MagazineSize' and @value='.5,.6,.7,.8,.9,1']" name="value">.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.4,1.5,1.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/display_value[@name='dMagazineSize' and @value='.5,.6,.7,.8,.9,1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/display_value[@name='dMagazineSize' and @value='.5,.6,.7,.8,.9,1']" name="value">.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.4,1.5,1.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/passive_effect[@name='ReloadSpeedMultiplier' and @value='-.25,-.2,-.15,-.1,-.05,0']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/passive_effect[@name='ReloadSpeedMultiplier' and @value='-.25,-.2,-.15,-.1,-.05,0']" name="value">-.25,-.2,-.15,-.1,-.05,0,.05,.1,.15,.2,.25,.3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/display_value[@name='dReloadSpeedMul' and @value='-.25,-.2,-.149,-.1,-.05,0']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunDrumMagazineExtender']/effect_group/display_value[@name='dReloadSpeedMul' and @value='-.25,-.2,-.149,-.1,-.05,0']" name="value">-.25,-.2,-.149,-.1,-.05,0,.05,.1,.15,.2,.25,.3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/passive_effect[@name='MagazineSize' and @value='2,4,6,8,10,12']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/passive_effect[@name='MagazineSize' and @value='2,4,6,8,10,12']" name="value">2,4,6,8,10,12,14,16,18,20,22,24</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/display_value[@name='dMagazineSize' and @value='2,4,6,8,10,12']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunShotgunTubeExtenderMagazine']/effect_group/display_value[@name='dMagazineSize' and @value='2,4,6,8,10,12']" name="value">2,4,6,8,10,12,14,16,18,20,22,24</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunCrippleEm']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunCrippleEm']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunCrippleEm']/effect_group/display_value[@name='dCrippleChance' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunCrippleEm']/effect_group/display_value[@name='dCrippleChance' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/passive_effect[@name='ProjectileVelocity' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/passive_effect[@name='ProjectileVelocity' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/display_value[@name='dProjectileVelocity' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowPolymerString']/effect_group/display_value[@name='dProjectileVelocity' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/passive_effect[@name='SpreadMultiplierAiming' and @value='-.02,-.04,-.06,-.08,-.1,-.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/passive_effect[@name='SpreadMultiplierAiming' and @value='-.02,-.04,-.06,-.08,-.1,-.15']" name="value">-.02,-.04,-.06,-.08,-.1,-.15,-.176,-.202,-.228,-.254,-.28,-.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/display_value[@name='dSpreadMultiplierAiming' and @value='.02,.04,.06,.08,.1,.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/display_value[@name='dSpreadMultiplierAiming' and @value='.02,.04,.06,.08,.1,.15']" name="value">.02,.04,.06,.08,.1,.15,.176,.202,.228,.254,.28,.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/passive_effect[@name='SpreadMultiplierHip' and @value='-.02,-.04,-.06,-.08,-.1,-.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/passive_effect[@name='SpreadMultiplierHip' and @value='-.02,-.04,-.06,-.08,-.1,-.15']" name="value">-.02,-.04,-.06,-.08,-.1,-.15,-.176,-.202,-.228,-.254,-.28,-.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/display_value[@name='dSpreadMultiplierHip' and @value='.02,.04,.06,.08,.1,.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunBowArrowRest']/effect_group/display_value[@name='dSpreadMultiplierHip' and @value='.02,.04,.06,.08,.1,.15']" name="value">.02,.04,.06,.08,.1,.15,.176,.202,.228,.254,.28,.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/passive_effect[@name='EntityDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/passive_effect[@name='EntityDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/display_value[@name='dAnimalDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/display_value[@name='dAnimalDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeTheHunter']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeRadRemover']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeRadRemover']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeRadRemover']/effect_group/display_value[@name='dRegenerationBlocker' and @value='15,30,45,60,75,90']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeRadRemover']/effect_group/display_value[@name='dRegenerationBlocker' and @value='15,30,45,60,75,90']" name="value">15,30,45,60,75,90,105,120,135,150,165,180</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/passive_effect[@name='BlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/passive_effect[@name='BlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/display_value[@name='dBlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/display_value[@name='dBlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-.04,-.06,-.08,-.1,-.12,-.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-.04,-.06,-.08,-.1,-.12,-.15']" name="value">-.04,-.06,-.08,-.1,-.12,-.15,-.172,-.194,-.216,-.238,-.26,-.282</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.04,-.06,-.08,-.1,-.12,-.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeTemperedBlade']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.04,-.06,-.08,-.1,-.12,-.15']" name="value">-.04,-.06,-.08,-.1,-.12,-.15,-.172,-.194,-.216,-.238,-.26,-.282</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeSerratedBlade']/effect_group/display_value[@name='dBleedChance' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeSerratedBlade']/effect_group/display_value[@name='dBleedChance' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWeightedHead']/effect_group/display_value[@name='dStunChance' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWeightedHead']/effect_group/display_value[@name='dStunChance' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeStructuralBrace']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-0.05,-0.1,-0.15,-0.2,-0.25,-0.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeStructuralBrace']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-0.05,-0.1,-0.15,-0.2,-0.25,-0.3']" name="value">-0.05,-0.1,-0.15,-0.2,-0.25,-0.3,-0.35,-0.4,-0.45,-0.5,-0.55,-0.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeStructuralBrace']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeStructuralBrace']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="value">-.05,-.1,-.149,-.2,-.25,-.299,-.349,-.399,-.448,-.498,-.548,-.598</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/passive_effect[@name='StaminaLoss' and @value='-0.05,-0.1,-0.15,-0.2,-0.25,-0.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/passive_effect[@name='StaminaLoss' and @value='-0.05,-0.1,-0.15,-0.2,-0.25,-0.3']" name="value">-0.05,-0.1,-0.15,-0.2,-0.25,-0.3,-0.35,-0.4,-0.45,-0.5,-0.55,-0.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/passive_effect[@name='WeaponHandling' and @value='.02,.04,.06,.08,.1,.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/passive_effect[@name='WeaponHandling' and @value='.02,.04,.06,.08,.1,.15']" name="value">.02,.04,.06,.08,.1,.15,.176,.202,.228,.254,.28,.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/display_value[@name='dStaminaLoss' and @value='-0.05,-0.1,-0.149,-0.2,-0.25,-0.299']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/display_value[@name='dStaminaLoss' and @value='-0.05,-0.1,-0.149,-0.2,-0.25,-0.299']" name="value">-0.05,-0.1,-0.149,-0.2,-0.25,-0.299,-0.349,-0.399,-0.448,-0.498,-0.548,-0.598</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/display_value[@name='dWeaponHandling' and @value='.02,.04,.06,.08,.1,.15']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeErgonomicGrip']/effect_group/display_value[@name='dWeaponHandling' and @value='.02,.04,.06,.08,.1,.15']" name="value">.02,.04,.06,.08,.1,.15,.176,.202,.228,.254,.28,.306</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFortifyingGrip']/effect_group/display_value[@name='dHPRegenValue' and @value='1,1,1,1,1,2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFortifyingGrip']/effect_group/display_value[@name='dHPRegenValue' and @value='1,1,1,1,1,2']" name="value">1,1,1,1,1,2,2,2,3,3,3,3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFortifyingGrip']/effect_group/display_value[@name='dHPRegenTime' and @value='10,8,7,6,5,5']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFortifyingGrip']/effect_group/display_value[@name='dHPRegenTime' and @value='10,8,7,6,5,5']" name="value">10,8,7,6,5,5,4,3,2,1,0,-1</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBarbedWire']/effect_group/display_value[@name='dbarbBleedPrimary' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBarbedWire']/effect_group/display_value[@name='dbarbBleedPrimary' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBarbedWire']/effect_group/display_value[@name='dbarbBleedSecondary' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBarbedWire']/effect_group/display_value[@name='dbarbBleedSecondary' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalSpikes']/effect_group/display_value[@name='dmeatlSpikes' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalSpikes']/effect_group/display_value[@name='dmeatlSpikes' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalChain']/effect_group/display_value[@name='dmetalChain' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalChain']/effect_group/display_value[@name='dmetalChain' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBurningShaft']/effect_group/display_value[@name='dburningShaft' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeClubBurningShaft']/effect_group/display_value[@name='dburningShaft' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/passive_effect[@name='BlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/passive_effect[@name='BlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/passive_effect[@name='EntityDamage' and @value='-.05,-.1,-.15,-.2,-.25,-.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/passive_effect[@name='EntityDamage' and @value='-.05,-.1,-.15,-.2,-.25,-.3']" name="value">-.05,-.1,-.15,-.2,-.25,-.3,-.35,-.4,-.45,-.5,-.55,-.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/display_value[@name='dBlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/display_value[@name='dBlockDamage' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/display_value[@name='dEntityDamage' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeFiremansAxeMod']/effect_group/display_value[@name='dEntityDamage' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="value">-.05,-.1,-.149,-.2,-.25,-.299,-.349,-.399,-.448,-.498,-.548,-.598</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeGraveDigger']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeGraveDigger']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeGraveDigger']/effect_group/display_value[@name='dBlockDamageDirt' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeGraveDigger']/effect_group/display_value[@name='dBlockDamageDirt' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeBunkerBuster']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeBunkerBuster']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeBunkerBuster']/effect_group/display_value[@name='dBlockDamageStone' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeBunkerBuster']/effect_group/display_value[@name='dBlockDamageStone' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeIronBreaker']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeIronBreaker']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeIronBreaker']/effect_group/display_value[@name='dBlockDamageMetal' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeIronBreaker']/effect_group/display_value[@name='dBlockDamageMetal' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWoodSplitter']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWoodSplitter']/effect_group/passive_effect[@name='DamageModifier' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWoodSplitter']/effect_group/display_value[@name='dBlockDamageWood' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeWoodSplitter']/effect_group/display_value[@name='dBlockDamageWood' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeDiamondTip']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-.05,-.1,-.15,-.2,-.25,-.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeDiamondTip']/effect_group/passive_effect[@name='DegradationPerUse' and @value='-.05,-.1,-.15,-.2,-.25,-.3']" name="value">-.05,-.1,-.15,-.2,-.25,-.3,-.35,-.4,-.45,-.5,-.55,-.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeDiamondTip']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modMeleeDiamondTip']/effect_group/display_value[@name='dDegradationPerUse' and @value='-.05,-.1,-.149,-.2,-.25,-.299']" name="value">-.05,-.1,-.149,-.2,-.25,-.299,-.349,-.399,-.448,-.498,-.548,-.598</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankSmall']/effect_group/passive_effect[@name='MagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankSmall']/effect_group/passive_effect[@name='MagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankSmall']/effect_group/display_value[@name='dMagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankSmall']/effect_group/display_value[@name='dMagazineSize' and @value='.1,.2,.3,.4,.5,.6']" name="value">.1,.2,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankLarge']/effect_group/passive_effect[@name='MagazineSize' and @value='.6,.7,.8,.9,1,2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankLarge']/effect_group/passive_effect[@name='MagazineSize' and @value='.6,.7,.8,.9,1,2']" name="value">.6,.7,.8,.9,1,2,2.28,2.56,2.84,3.12,3.4,3.68</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankLarge']/effect_group/display_value[@name='dMagazineSize' and @value='.6,.7,.8,.9,1,2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modFuelTankLarge']/effect_group/display_value[@name='dMagazineSize' and @value='.6,.7,.8,.9,1,2']" name="value">.6,.7,.8,.9,1,2,2.28,2.56,2.84,3.12,3.4,3.68</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT1']/effect_group/passive_effect[@name='HypothermalResist' and @value='1,1.3,1.6,1.9,2.2,2.5']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT1']/effect_group/passive_effect[@name='HypothermalResist' and @value='1,1.3,1.6,1.9,2.2,2.5']" name="value">1,1.3,1.6,1.9,2.2,2.5,2.8,3.1,3.4,3.7,4,4.3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT1']/effect_group/passive_effect[@name='HyperthermalResist' and @value='1,1.3,1.6,1.9,2.2,2.5']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT1']/effect_group/passive_effect[@name='HyperthermalResist' and @value='1,1.3,1.6,1.9,2.2,2.5']" name="value">1,1.3,1.6,1.9,2.2,2.5,2.8,3.1,3.4,3.7,4,4.3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT2']/effect_group/passive_effect[@name='HypothermalResist' and @value='2.8,3.1,3.4,3.7,4,4.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT2']/effect_group/passive_effect[@name='HypothermalResist' and @value='2.8,3.1,3.4,3.7,4,4.3']" name="value">2.8,3.1,3.4,3.7,4,4.3,4.6,4.9,5.2,5.5,5.8,6.1</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT2']/effect_group/passive_effect[@name='HyperthermalResist' and @value='2.8,3.1,3.4,3.7,4,4.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT2']/effect_group/passive_effect[@name='HyperthermalResist' and @value='2.8,3.1,3.4,3.7,4,4.3']" name="value">2.8,3.1,3.4,3.7,4,4.3,4.6,4.9,5.2,5.5,5.8,6.1</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT3']/effect_group/passive_effect[@name='HypothermalResist' and @value='4.6,4.9,5.2,5.5,5.8,6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT3']/effect_group/passive_effect[@name='HypothermalResist' and @value='4.6,4.9,5.2,5.5,5.8,6']" name="value">4.6,4.9,5.2,5.5,5.8,6,6.28,6.56,6.84,7.12,7.4,7.68</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT3']/effect_group/passive_effect[@name='HyperthermalResist' and @value='4.6,4.9,5.2,5.5,5.8,6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorInsulatedLinerT3']/effect_group/passive_effect[@name='HyperthermalResist' and @value='4.6,4.9,5.2,5.5,5.8,6']" name="value">4.6,4.9,5.2,5.5,5.8,6,6.28,6.56,6.84,7.12,7.4,7.68</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorBandolier']/effect_group/display_value[@name='dBandolier' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorBandolier']/effect_group/display_value[@name='dBandolier' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/passive_effect[@name='BarteringBuying' and @value='.05,.06,.07,.08,.09,.1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/passive_effect[@name='BarteringBuying' and @value='.05,.06,.07,.08,.09,.1']" name="value">.05,.06,.07,.08,.09,.1,.11,.12,.13,.14,.15,.16</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/passive_effect[@name='BarteringSelling' and @value='.05,.06,.07,.08,.09,.1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/passive_effect[@name='BarteringSelling' and @value='.05,.06,.07,.08,.09,.1']" name="value">.05,.06,.07,.08,.09,.1,.11,.12,.13,.14,.15,.16</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/display_value[@name='dAttributeLevel' and @value='1,1,1,1,1,1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/display_value[@name='dAttributeLevel' and @value='1,1,1,1,1,1']" name="value">1,1,1,1,1,1,1,1,1,1,1,1</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/display_value[@name='dBarteringBuying' and @value='.05,.06,.07,.08,.09,.1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorCigar']/effect_group/display_value[@name='dBarteringBuying' and @value='.05,.06,.07,.08,.09,.1']" name="value">.05,.06,.07,.08,.09,.1,.11,.12,.13,.14,.15,.16</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='LootStage' and @value='1,2,3,4,5,6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='LootStage' and @value='1,2,3,4,5,6']" name="value">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='PlayerExpGain' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='PlayerExpGain' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='TreasureBlocksPerReduction' and @value='-1,-1,-1,-1,-1,-2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/passive_effect[@name='TreasureBlocksPerReduction' and @value='-1,-1,-1,-1,-1,-2']" name="value">-1,-1,-1,-1,-1,-2,-2,-2,-3,-3,-3,-3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dLootStage' and @value='1,2,3,4,5,6']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dLootStage' and @value='1,2,3,4,5,6']" name="value">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dPlayerExpGain' and @value='.05,.1,.15,.2,.25,.3']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dPlayerExpGain' and @value='.05,.1,.15,.2,.25,.3']" name="value">.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dTreasureBlocksPerReduction' and @value='-1,-1,-1,-1,-1,-2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modArmorTreasureHunter']/effect_group/display_value[@name='dTreasureBlocksPerReduction' and @value='-1,-1,-1,-1,-1,-2']" name="value">-1,-1,-1,-1,-1,-2,-2,-2,-3,-3,-3,-3</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleFuelSaver']/effect_group/passive_effect[@name='VehicleFuelUsePer' and @value='.9,.8,.7,.6,.5,.4']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleFuelSaver']/effect_group/passive_effect[@name='VehicleFuelUsePer' and @value='.9,.8,.7,.6,.5,.4']" name="value">.9,.8,.7,.6,.5,.4,.3,.2,.1,0,-.1,-.2</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleFuelSaver']/effect_group/display_value[@name='dVehicleFuelUsePer' and @value='-.1,-.2,-.299,-.4,-.5,-.599']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleFuelSaver']/effect_group/display_value[@name='dVehicleFuelUsePer' and @value='-.1,-.2,-.299,-.4,-.5,-.599']" name="value">-.1,-.2,-.299,-.4,-.5,-.599,-.699,-.799,-.898,-.998,-1.098,-1.198</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleReserveFuelTank']/effect_group/passive_effect[@name='VehicleFuelMaxPer' and @value='1.5,1.6,1.7,1.8,1.9,2']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleReserveFuelTank']/effect_group/passive_effect[@name='VehicleFuelMaxPer' and @value='1.5,1.6,1.7,1.8,1.9,2']" name="value">1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.3,2.4,2.5,2.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleReserveFuelTank']/effect_group/display_value[@name='dVehicleFuelMaxPer' and @value='.5,.6,.7,.8,.9,1']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modVehicleReserveFuelTank']/effect_group/display_value[@name='dVehicleFuelMaxPer' and @value='.5,.6,.7,.8,.9,1']" name="value">.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.4,1.5,1.6</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="tier">1,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/passive_effect[@name='DegradationMax' and @value='10,60']" name="value">10,120</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/passive_effect[@name='JunkDroneModCooldown' and @value='10,9,8,7,6,5']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/passive_effect[@name='JunkDroneModCooldown' and @value='10,9,8,7,6,5']" name="value">10,9,8,7,6,5,4,3,2,1,0,-1</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/display_value[@name='dEntityDamage' and @value='6,7,8,9,10,12']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/display_value[@name='dEntityDamage' and @value='6,7,8,9,10,12']" name="value">6,7,8,9,10,12,13,14,16,17,18,19</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/display_value[@name='dStunCoolDown' and @value='10,9,8,7,6,5']" name="tier">1,2,3,4,5,6,7,8,9,10,11,12</setattribute>
+    <setattribute xpath="/item_modifiers/item_modifier[@name='modRoboticDroneStunWeaponMod']/effect_group/display_value[@name='dStunCoolDown' and @value='10,9,8,7,6,5']" name="value">10,9,8,7,6,5,4,3,2,1,0,-1</setattribute>
+
+
+	<!-- ===== merged from zzMrCaveman's Accessory's ===== -->
+
+    <append xpath="/item_modifiers">
+
+        <item_modifier name="modCutFlawedRuby" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modRuby"/>
+            <property name="CustomIcon" value="CutRuby"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modRubyDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <property name="CustomIconBackgroundTint" value="#3a7d3a"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutRuby" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modRuby"/>
+            <property name="CustomIcon" value="CutRuby"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modRubyDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attPerception" operation="base_add" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantRuby" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modRuby"/>
+            <property name="CustomIcon" value="CutRuby"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modRubyDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <property name="CustomIconBackgroundTint" value="#0000FF"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attPerception" operation="base_add" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineRuby" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modRuby"/>
+            <property name="CustomIcon" value="CutRuby"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modRubyDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <property name="CustomIconBackgroundTint" value="#800080"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attPerception" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedDiamond" installable_tags="jewelryAttachments" modifier_tags="boostStrength" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modDiamond"/>
+            <property name="CustomIcon" value="CutDiamond"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modDiamondDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attStrength" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutDiamond" installable_tags="jewelryAttachments" modifier_tags="boostStrength" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modDiamond"/>
+            <property name="CustomIcon" value="CutDiamond"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modDiamondDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attStrength" operation="base_add" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantDiamond" installable_tags="jewelryAttachments" modifier_tags="boostStrength" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modDiamond"/>
+            <property name="CustomIcon" value="CutDiamond"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modDiamondDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attStrength" operation="base_add" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineDiamond" installable_tags="jewelryAttachments" modifier_tags="boostStrength" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modDiamond"/>
+            <property name="CustomIcon" value="CutDiamond"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modDiamondDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attStrength" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedGarnet" installable_tags="jewelryAttachments" modifier_tags="boostFortitude" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modGarnet"/>
+            <property name="CustomIcon" value="CutGarnet"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modGarnetDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attFortitude" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutGarnet" installable_tags="jewelryAttachments" modifier_tags="boostFortitude" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modGarnet"/>
+            <property name="CustomIcon" value="CutGarnet"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modGarnetDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attFortitude" operation="base_add" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantGarnet" installable_tags="jewelryAttachments" modifier_tags="boostFortitude" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modGarnet"/>
+            <property name="CustomIcon" value="CutGarnet"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modGarnetDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attFortitude" operation="base_add" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineGarnet" installable_tags="jewelryAttachments" modifier_tags="boostFortitude" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modGarnet"/>
+            <property name="CustomIcon" value="CutGarnet"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modGarnetDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attFortitude" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedJade" installable_tags="jewelryAttachments" modifier_tags="boostAgility" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modJade"/>
+            <property name="CustomIcon" value="CutJade"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modJadeDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attAgility" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutJade" installable_tags="jewelryAttachments" modifier_tags="boostAgility" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modJade"/>
+            <property name="CustomIcon" value="CutJade"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modJadeDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attAgility" operation="base_add" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantJade" installable_tags="jewelryAttachments" modifier_tags="boostAgility" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modJade"/>
+            <property name="CustomIcon" value="CutJade"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modJadeDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attAgility" operation="base_add" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineJade" installable_tags="jewelryAttachments" modifier_tags="boostAgility" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modJade"/>
+            <property name="CustomIcon" value="CutJade"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modJadeDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attAgility" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedSapphire" installable_tags="jewelryAttachments" modifier_tags="boostIntellect" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modSapphire"/>
+            <property name="CustomIcon" value="CutSapphire"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modSapphireDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attIntellect" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutSapphire" installable_tags="jewelryAttachments" modifier_tags="boostIntellect" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modSapphire"/>
+            <property name="CustomIcon" value="CutSapphire"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modSapphireDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attIntellect" operation="base_add" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantSapphire" installable_tags="jewelryAttachments" modifier_tags="boostIntellect" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modSapphire"/>
+            <property name="CustomIcon" value="CutSapphire"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modSapphireDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attIntellect" operation="base_add" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineSapphire" installable_tags="jewelryAttachments" modifier_tags="boostIntellect" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modSapphire"/>
+            <property name="CustomIcon" value="CutSapphire"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modSapphireDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="AttributeLevel" tags="attIntellect" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedAquamarine" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAquamarine"/>
+            <property name="CustomIcon" value="CutAquamarine"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAquamarineDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="1"/>
+                <passive_effect name="FoodChangeOT" operation="base_add" value="1"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutAquamarine" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAquamarine"/>
+            <property name="CustomIcon" value="CutAquamarine"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAquamarineDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="2"/>
+                <passive_effect name="FoodChangeOT" operation="base_add" value="2"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantAquamarine" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAquamarine"/>
+            <property name="CustomIcon" value="CutAquamarine"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAquamarineDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="3"/>
+                <passive_effect name="FoodChangeOT" operation="base_add" value="3"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineAquamarine" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAquamarine"/>
+            <property name="CustomIcon" value="CutAquamarine"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAquamarineDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="4"/>
+                <passive_effect name="FoodChangeOT" operation="base_add" value="4"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedAmethyst" installable_tags="jewelryAttachments" modifier_tags="BuffResistance" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAmethyst"/>
+            <property name="CustomIcon" value="CutAmethyst"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAmethystDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="PhysicalDamageResist" operation="base_add" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutAmethyst" installable_tags="jewelryAttachments" modifier_tags="BuffResistance" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAmethyst"/>
+            <property name="CustomIcon" value="CutAmethyst"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAmethystDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="PhysicalDamageResist" operation="base_add" value="2"/>
+           </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantAmethyst" installable_tags="jewelryAttachments" modifier_tags="BuffResistance" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAmethyst"/>
+            <property name="CustomIcon" value="CutAmethyst"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAmethystDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="PhysicalDamageResist" operation="base_add" value="3"/>
+           </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineAmethyst" installable_tags="jewelryAttachments" modifier_tags="BuffResistance" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modAmethyst"/>
+            <property name="CustomIcon" value="CutAmethyst"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modAmethystDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="PhysicalDamageResist" operation="base_add" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedBlueTopaz" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modBlueTopaz"/>
+            <property name="CustomIcon" value="CutBlueTopaz"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modBlueTopazDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="PlayerExpGain" operation="perc_add" value=".5"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dPlayerExpGain" value=".5"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBlueTopaz" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modBlueTopaz"/>
+            <property name="CustomIcon" value="CutBlueTopaz"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modBlueTopazDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="PlayerExpGain" operation="perc_add" value="1.0"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dPlayerExpGain" value="1.0"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantBlueTopaz" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modBlueTopaz"/>
+            <property name="CustomIcon" value="CutBlueTopaz"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modBlueTopazDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="PlayerExpGain" operation="perc_add" value="1.5"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dPlayerExpGain" value="1.5"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineBlueTopaz" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modBlueTopaz"/>
+            <property name="CustomIcon" value="CutBlueTopaz"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modBlueTopazDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="PlayerExpGain" operation="perc_add" value="20"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dPlayerExpGain" value="2.0"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedOpal" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modOpal"/>
+            <property name="CustomIcon" value="CutOpal"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modOpalDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="1" tag="selfOtherPlayers" />
+                <passive_effect name="FoodChangeOT" operation="base_add" value="1" tag="selfOtherPlayers" />
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="1"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutOpal" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modOpal"/>
+            <property name="CustomIcon" value="CutOpal"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modOpalDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="2" tag="selfOtherPlayers" />
+                <passive_effect name="FoodChangeOT" operation="base_add" value="2" tag="selfOtherPlayers" />
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="2"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantOpal" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modOpal"/>
+            <property name="CustomIcon" value="CutOpal"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modOpalDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="3" tag="selfOtherPlayers" />
+                <passive_effect name="FoodChangeOT" operation="base_add" value="3" tag="selfOtherPlayers" />
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="3"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineOpal" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modOpal"/>
+            <property name="CustomIcon" value="CutOpal"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modOpalDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <passive_effect name="HealthChangeOT" operation="base_add" value="4" tag="selfOtherPlayers" />
+                <passive_effect name="FoodChangeOT" operation="base_add" value="4" tag="selfOtherPlayers" />
+            </effect_group>
+            <effect_group>
+                <display_value name="dHealthAmount" value="4"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedPearl" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modPearl"/>
+            <property name="CustomIcon" value="CutPeral"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modPearlDesc"/>
+            <property name="MaxModsAllowed" value="4"/>
+            <effect_group tiered="false">
+                <requirement name="IsNight"/>
+                <passive_effect name="LootStage" operation="perc_add" value="10"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <passive_effect name="LootStage" operation="perc_add" value="5"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dLootStage" value="10"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPearl" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modPearl"/>
+            <property name="CustomIcon" value="CutPeral"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modPearlDesc"/>
+            <property name="MaxModsAllowed" value="3"/>
+            <effect_group tiered="false">
+                <requirement name="IsNight"/>
+                <passive_effect name="LootStage" operation="perc_add" value="20"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <passive_effect name="LootStage" operation="perc_add" value="10"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dLootStage" value="20"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantPearl" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modPearl"/>
+            <property name="CustomIcon" value="CutPeral"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modPearlDesc"/>
+            <property name="MaxModsAllowed" value="2"/>
+            <effect_group tiered="false">
+                <requirement name="IsNight"/>
+                <passive_effect name="LootStage" operation="perc_add" value="30"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <passive_effect name="LootStage" operation="perc_add" value="15"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dLootStage" value="30"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristinePearl" installable_tags="jewelryAttachments" modifier_tags="boostPerception" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modPearl"/>
+            <property name="CustomIcon" value="CutPeral"/>
+            <property name="TraderStageTemplate" value="modsTier2"/>
+            <property name="Material" value="Msteel"/>
+            <property name="EconomicValue" value="1000"/>
+            <property name="DescriptionKey" value="modPearlDesc"/>
+            <property name="MaxModsAllowed" value="1"/>
+            <effect_group tiered="false">
+                <requirement name="IsNight"/>
+                <passive_effect name="LootStage" operation="perc_add" value="40"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <passive_effect name="LootStage" operation="perc_add" value="20"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dLootStage" value="40"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+        <item_modifier name="modCutFlawedMalachite" installable_tags="jewelryAttachments" modifier_tags="DoubleDamage" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modMalachite"/>
+            <property name="CustomIcon" value="CutMalachite"/>
+            <property name="DescriptionKey" value="ModMalachiteDesc"/>
+            <!--Do double damage to evil / undead-->
+            <effect_group tiered="false">
+                <passive_effect name="EntityDamage" operation="perc_add" value="0.5"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <requirement name="EntityTagCompare" target="other" tags="Bosszombie"/>
+                <passive_effect name="EntityDamage" operation="perc_add" value="1.0"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dEntityDamage" value="0.5"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutMalachite" installable_tags="jewelryAttachments" modifier_tags="DoubleDamage" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modMalachite"/>
+            <property name="CustomIcon" value="CutMalachite"/>
+            <property name="DescriptionKey" value="ModMalachiteDesc"/>
+            <!--Do double damage to evil / undead-->
+            <effect_group tiered="false">
+                <passive_effect name="EntityDamage" operation="perc_add" value="1.0"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <requirement name="EntityTagCompare" target="other" tags="Bosszombie"/>
+                <passive_effect name="EntityDamage" operation="perc_add" value="2.0"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dEntityDamage" value="1.0"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutBrilliantMalachite" installable_tags="jewelryAttachments" modifier_tags="DoubleDamage" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modMalachite"/>
+            <property name="CustomIcon" value="CutMalachite"/>
+            <property name="DescriptionKey" value="ModMalachiteDesc"/>
+            <!--Do double damage to evil / undead-->
+            <effect_group tiered="false">
+                <passive_effect name="EntityDamage" operation="perc_add" value="1.5"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <requirement name="EntityTagCompare" target="other" tags="Bosszombie"/>
+                <passive_effect name="EntityDamage" operation="perc_add" value="3.0"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dEntityDamage" value="1.5"/>
+            </effect_group>
+        </item_modifier>
+
+        <item_modifier name="modCutPristineMalachite" installable_tags="jewelryAttachments" modifier_tags="DoubleDamage" blocked_tags="noMods" type="attachment">
+            <property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+            <property name="DisplayType" value="modMalachite"/>
+            <property name="CustomIcon" value="CutMalachite"/>
+            <property name="DescriptionKey" value="ModMalachiteDesc"/>
+            <!--Do double damage to evil / undead-->
+            <effect_group tiered="false">
+                <passive_effect name="EntityDamage" operation="perc_add" value="2.0"/>
+            </effect_group>
+            <effect_group tiered="false">
+                <requirement name="EntityTagCompare" target="other" tags="Bosszombie"/>
+                <passive_effect name="EntityDamage" operation="perc_add" value="4.0"/>
+            </effect_group>
+            <effect_group>
+                <display_value name="dEntityDamage" value="2.0"/>
+            </effect_group>
+        </item_modifier>
+
+
+
+		<item_modifier name="modCutFlawedCarnelian" installable_tags="jewelryAttachments" modifier_tags="fireRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutCarnelian"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modCarnelian"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="1" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="1"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffFireRetardant002"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffFireRetardant002"/>
+			</effect_group>
+            <effect_group>
+                <display_value name="dFireResistance" value="0.25"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutCarnelian" installable_tags="jewelryAttachments" modifier_tags="fireRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutCarnelian"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modCarnelian"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="2" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="2"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffFireRetardant003"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffFireRetardant003"/>
+			</effect_group>
+            <effect_group>
+                <display_value name="dFireResistance" value="0.50"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutBrilliantCarnelian" installable_tags="jewelryAttachments" modifier_tags="fireRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutCarnelian"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modCarnelian"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="3" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="3"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffFireRetardant004"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffFireRetardant004"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dFireResistance" value="0.75"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutPristineCarnelian" installable_tags="jewelryAttachments" modifier_tags="fireRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutCarnelian"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modCarnelian"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="4" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="4"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffFireRetardant005"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffFireRetardant005"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dFireResistance" value="1"/>
+            </effect_group>
+		</item_modifier>
+
+
+
+		<item_modifier name="modCutFlawedJasper" installable_tags="jewelryAttachments" modifier_tags="LightningRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutJasper"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modJasper"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="1" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="1"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffLightningRetardant002"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffLightningRetardant002"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dLightningResistance" value="0.25"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutJasper" installable_tags="jewelryAttachments" modifier_tags="LightningRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutJasper"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modJasper"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="2" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="2"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffLightningRetardant003"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffLightningRetardant003"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dLightningResistance" value="0.5"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutBrilliantJasper" installable_tags="jewelryAttachments" modifier_tags="LightningRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutJasper"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modJasper"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="3" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="3"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffLightningRetardant004"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffLightningRetardant004"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dLightningResistance" value="0.75"/>
+            </effect_group>
+		</item_modifier>
+
+		<item_modifier name="modCutPristineJasper" installable_tags="jewelryAttachments" modifier_tags="LightningRetardant" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" param1="CustomIcon"/>
+			<property name="CustomIcon" value="CutJasper"/>
+			<property name="TraderStageTemplate" value="modsTier2"/>
+			<property name="DisplayType" value="modJasper"/>
+			<property name="Material" value="Mcloth"/>
+			<property name="EconomicValue" value="700"/>
+
+			<effect_group tiered="false">
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="4" tags="heat"/>
+				<display_value name="dElementalDamageResist" value="4"/>
+			</effect_group>
+
+			<effect_group tiered="false">
+				<requirement name="IsEquipped"/>
+				<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffLightningRetardant005"/>
+				<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffLightningRetardant005"/>
+			</effect_group>
+
+            <effect_group>
+                <display_value name="dLightningResistance" value="1"/>
+            </effect_group>
+		</item_modifier>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </append>
+	<!-- ===== end zzMrCaveman's Accessory's ===== -->
 </configs>

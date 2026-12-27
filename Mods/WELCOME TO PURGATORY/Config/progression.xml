@@ -219,7 +219,7 @@
 		<display_entry item="meleeWpnSledgeT2HardenSledgehammer" unlock_level="26,29,33,37,41,45" />
 		<effect_group>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,75" value="1" tags="meleeWpnSledgeT2HardenSledgehammer"/>
-			<passive_effect name="CraftingTier" operation="base_add" level="25,30,35,36,43,51" value="1,2,3,4,5" tags="meleeWpnSledgeT2HardenSledgehammer"/>
+			<passive_effect name="CraftingTier" operation="base_add" level="30,35,39,44,48,53,57,62,66,71,75" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnSledgeT2HardenSledgehammer"/>
 		</effect_group>
 	</append>
 
@@ -270,14 +270,14 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="36,100" value="1" tags="meleeWpnBladeT3Katana"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="76,100" value="1" tags="meleeWpnBladeT4Chevalier"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="meleeWpnBladeT0BoneKnife"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="meleeWpnBladeT0BoneDagger"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="15,20,25,30,35,100" value="1,2,3,4,5,5" tags="meleeWpnBladeT1HuntingKnife"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="15,20,25,30,35,100" value="1,2,3,4,5,5" tags="meleeWpnBladeT1RustyKatana"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="30,35,36,43,51,100" value="1,2,3,4,5,5" tags="meleeWpnBladeT2Wakizashi"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="43,51,59,67,75" value="1,2,3,4,5,5" tags="meleeWpnBladeT3Machete"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="43,51,59,67,75" value="1,2,3,4,5,5" tags="meleeWpnBladeT3Katana"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="80,85,90,95,100" value="1,2,3,4,5" tags="meleeWpnBladeT4Chevalier"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT0BoneKnife"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT0BoneDagger"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="15,20,25,30,35,46,57,68,78,89,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT1HuntingKnife"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="15,20,25,30,35,46,57,68,78,89,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT1RustyKatana"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="30,35,36,43,51,59,67,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT2Wakizashi"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="43,51,59,67,75,79,83,88,92,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT3Machete"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="43,51,59,67,75,79,83,88,92,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT3Katana"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="78,80,83,85,87,89,91,93,96,98,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBladeT4Chevalier"/>
             </effect_group>
         </crafting_skill>
     </insertBefore>
@@ -311,11 +311,11 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="46,100" value="1" tags="gunHandgunT3SMG5"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="71,100" value="1" tags="gunHandgunT3DesertVulture"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunHandgunT0PipePistol"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunHandgunT1Pistol"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="29,33,37,41,45,100" value="1,2,3,4,5,5" tags="gunHandgunT2Magn"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="50,55,60,65,70,100" value="1,2,3,4,5,5" tags="gunHandgunT3SMG5"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="76,82,88,94,100" value="1,2,3,4,5" tags="gunHandgunT3DesertVulture"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT0PipePistol"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT1Pistol"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="29,33,37,41,45,54,63,73,82,91,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT2Magn"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="50,55,60,65,70,75,80,85,90,95,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT3SMG5"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="74,76,79,82,84,87,89,92,95,97,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT3DesertVulture"/>
             </effect_group>
         </crafting_skill>
 
@@ -334,11 +334,11 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="46,100" value="1" tags="gunHandgunT3Pistol10mm"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="71,100" value="1" tags="gunHandgunT3Fn502"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunHandgun45LongColtT1"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunHandgunT2Pistol10mm"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="29,33,37,41,45,100" value="1,2,3,4,5,5" tags="gunHandgunT3Revolver50cal"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="50,55,60,65,70,100" value="1,2,3,4,5,5" tags="gunHandgunT3Pistol10mm"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="76,82,88,94,100" value="1,2,3,4,5" tags="gunHandgunT3Fn502"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgun45LongColtT1"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT2Pistol10mm"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="29,33,37,41,45,54,63,73,82,91,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT3Revolver50cal"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="50,55,60,65,70,75,80,85,90,95,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT3Pistol10mm"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="74,76,79,82,84,87,89,92,95,97,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunT3Fn502"/>
             </effect_group>
         </crafting_skill>
 
@@ -359,11 +359,11 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,140" value="1" tags="gunShotgunT3AutoShotgun"/>
 			    <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,140" value="1" tags="gunShotgunT4Spas"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,140" value="1,2,3,4,5,5" tags="gunShotgunT0PipeShotgun"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,140" value="1,2,3,4,5,5" tags="gunShotgunT1DoubleBarrel"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,140" value="1,2,3,4,5,5" tags="gunShotgunT2PumpShotgun"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100,140" value="1,2,3,4,5" tags="gunShotgunT3AutoShotgun"/>
-            	<passive_effect name="CraftingTier" operation="base_add" level="109,115,122,130,140" value="1,2,3,4,5" tags="gunShotgunT4Spas"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,32,53,75,97,118,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT0PipeShotgun"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,44,63,83,102,121,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT1DoubleBarrel"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,73,87,100,113,127,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT2PumpShotgun"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100,107,113,120,127,133,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT3AutoShotgun"/>
+            	<passive_effect name="CraftingTier" operation="base_add" level="68,75,83,90,97,104,111,118,126,133,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT4Spas"/>
             </effect_group>
         </crafting_skill>
 
@@ -380,10 +380,10 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="gunShotgunT3Remington870"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,100" value="1" tags="gunShotgunT3SR410"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunT0Shotgun20guage"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunShotgunT2DoubleBarrel20g"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,100" value="1,2,3,4,5,5" tags="gunShotgunT3Remington870"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100" value="1,2,3,4,5" tags="gunShotgunT3SR410"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunT0Shotgun20guage"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT2DoubleBarrel20g"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,67,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT3Remington870"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="65,68,72,75,79,82,86,89,93,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunShotgunT3SR410"/>
             </effect_group>
         </crafting_skill>
 
@@ -403,11 +403,11 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,140" value="1" tags="gunRifleT3SniperRifle"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="71,140" value="1" tags="gunRifleT4SniperRifle"/>
 		
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,140" value="1,2,3,4,5,5" tags="gunRifleT0PipeRifle"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,140" value="1,2,3,4,5,5" tags="gunHandgunMarlin22LR"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,140" value="1,2,3,4,5,5" tags="gunRifleT2LeverActionRifle"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,140" value="1,2,3,4,5,5" tags="gunRifleT3SniperRifle"/>
-            	<passive_effect name="CraftingTier" operation="base_add" level="110,118,124,132,140" value="1,2,3,4,5" tags="gunRifleT4SniperRifle"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,32,53,75,97,118,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT0PipeRifle"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,44,63,83,102,121,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunMarlin22LR"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,73,87,100,113,127,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT2LeverActionRifle"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="68,75,83,90,97,104,111,118,126,133,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT3SniperRifle"/>
+            	<passive_effect name="CraftingTier" operation="base_add" level="77,84,90,96,102,109,115,121,127,134,140" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT4SniperRifle"/>
             </effect_group>
         </crafting_skill>
 
@@ -424,10 +424,10 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="gunRifleT2BigHenry45"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,140" value="1" tags="gunRifleT3Rifle4Bore"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunHandgunMarlin22LR"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunRifleT2Browning22LR"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,100" value="1,2,3,4,5" tags="gunRifleT2BigHenry45"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100" value="1,2,3,4,5,5" tags="gunRifleT3Rifle4Bore"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunHandgunMarlin22LR"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT2Browning22LR"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="33,39,46,53,60,66,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT2BigHenry45"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="65,68,72,75,79,82,86,89,93,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunRifleT3Rifle4Bore"/>
             </effect_group>
         </crafting_skill>
 
@@ -445,10 +445,10 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="gunMGT2TacticalAR"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,100" value="1" tags="gunMGT3M60"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunMGT0PipeMachineGun"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunMGT1AK47"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,100" value="1,2,3,4,5,5" tags="gunMGT2TacticalAR"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100" value="1,2,3,4,5" tags="gunMGT3M60"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT0PipeMachineGun"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT1AK47"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,67,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT2TacticalAR"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="65,68,72,75,79,82,86,89,93,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT3M60"/>
             </effect_group>
         </crafting_skill>
 
@@ -467,11 +467,11 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="GunMGAR-57"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,100" value="1" tags="GunMGP90"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="gunMGT0PipeMachineGun556"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunMGT2STB"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,100" value="1,2,3,4,5,5" tags="gunMGT3Scar"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,100" value="1,2,3,4,5,5" tags="GunMGAR-57"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="68,76,84,92,100" value="1,2,3,4,5" tags="GunMGP90"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT0PipeMachineGun556"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT2STB"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,67,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunMGT3Scar"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="32,39,46,53,60,67,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="GunMGAR-57"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="65,68,72,75,79,82,86,89,93,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="GunMGP90"/>
             </effect_group>
         </crafting_skill>
 
@@ -524,7 +524,7 @@
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="4,120" value="1" tags="gunT0GrenadeLauncher"/>
                 
-                <passive_effect name="CraftingTier" operation="base_add" level="4,6,8,10,12" value="1,2,3,4,5" tags="gunT0GrenadeLauncher"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="15,25,36,46,57,67,78,88,99,109,120" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunT0GrenadeLauncher"/>
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="12,120" value="1" tags="thrownDynamite"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="16,120" value="1" tags="thrownGrenadeContact"/>
@@ -532,7 +532,7 @@
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="18,120" value="1" tags="gunT1GrenadeLauncher"/>
                 
-                <passive_effect name="CraftingTier" operation="base_add" level="18,22,26,30,34" value="1,2,3,4,5" tags="gunT1GrenadeLauncher"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="27,37,46,55,64,74,83,92,101,111,120" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunT1GrenadeLauncher"/>
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="25,120" value="1" tags="mineAirFilter"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="30,120" value="1" tags="resourceGunPowderBundle"/>
@@ -543,15 +543,15 @@
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="42,120" value="1" tags="gunT3GrenadeLauncher"/>
                 
-                <passive_effect name="CraftingTier" operation="base_add" level="42,48,54,60,66" value="1,2,3,4,5" tags="gunT3GrenadeLauncher"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="49,56,63,70,77,85,92,99,106,113,120" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunT3GrenadeLauncher"/>
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="45,120" value="1" tags="resourceRocketTip,resourceRocketCasing,ammoRocketFrag,ammoRocketHE"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="50,120" value="1" tags="thrownAdvGrenadeContact,thrownAdvGrenade"/>
 
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="50,120" value="1" tags="gunExplosivesT3RocketLauncher"/>
                 
-                <passive_effect name="CraftingTier" operation="base_add" level="60,70,80,90,120" value="1,2,3,4,5" tags="gunExplosivesT3RocketLauncher"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="70,80,90,100,110,120" value="1,2,3,4,5" tags="gunExplosivesT4MultiRocketLauncher"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="56,63,69,75,82,88,95,101,107,114,120" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunExplosivesT3RocketLauncher"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="75,79,84,88,93,97,102,106,111,115,120" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunExplosivesT4MultiRocketLauncher"/>
             </effect_group>
         </crafting_skill>
 
@@ -572,12 +572,12 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="76,100" value="1" tags="gunBotT3JunkDrone"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="76,100" value="1" tags="meleeWpnBatonT3LazerBaton"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="meleeWpnBatonT0PipeBaton"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,100" value="1,2,3,4,5,5" tags="gunBotT1JunkSledge"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="30,35,40,45,50,100" value="1,2,3,4,5,5" tags="meleeWpnBatonT2StunBaton"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="55,60,65,70,75,100" value="1,2,3,4,5,5" tags="gunBotT2JunkTurret"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="80,85,90,95,100" value="1,2,3,4,5" tags="gunBotT3JunkDrone"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="80,85,90,95,100" value="1,2,3,4,5" tags="meleeWpnBatonT3LazerBaton"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBatonT0PipeBaton"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="13,16,19,22,25,38,50,63,75,88,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunBotT1JunkSledge"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="30,35,40,45,50,58,67,75,83,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBatonT2StunBaton"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="55,60,65,70,75,79,83,88,92,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunBotT2JunkTurret"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="78,80,83,85,87,89,91,93,96,98,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="gunBotT3JunkDrone"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="78,80,83,85,87,89,91,93,96,98,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBatonT3LazerBaton"/>
             </effect_group>
         </crafting_skill>
 
@@ -601,8 +601,8 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="1,100" value="1" tags="armorPrimitiveMaster,armorPrimitiveHelmet,armorPrimitiveOutfit,armorPrimitiveGloves,armorPrimitiveBoots"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="11,100" value="1" tags="armorLightMaster,armorMediumMaster,armorHeavyMaster,armorLumberjackHelmet,armorLumberjackOutfit,armorLumberjackGloves,armorLumberjackBoots,armorPreacherHelmet,armorPreacherOutfit,armorPreacherGloves,armorPreacherBoots,armorRogueHelmet,armorRogueOutfit,armorRogueGloves,armorRogueBoots,armorAthleticHelmet,armorAthleticOutfit,armorAthleticGloves,armorAthleticBoots,armorEnforcerHelmet,armorEnforcerOutfit,armorEnforcerGloves,armorEnforcerBoots,armorFarmerHelmet,armorFarmerOutfit,armorFarmerGloves,armorFarmerBoots,armorBikerHelmet,armorBikerOutfit,armorBikerGloves,armorBikerBoots,armorScavengerHelmet,armorScavengerOutfit,armorScavengerGloves,armorScavengerBoots,armorRangerHelmet,armorRangerOutfit,armorRangerGloves,armorRangerBoots,armorCommandoHelmet,armorCommandoOutfit,armorCommandoGloves,armorCommandoBoots,armorAssassinHelmet,armorAssassinOutfit,armorAssassinGloves,armorAssassinBoots,armorMinerHelmet,armorMinerOutfit,armorMinerGloves,armorMinerBoots,armorNomadHelmet,armorNomadOutfit,armorNomadGloves,armorNomadBoots,armorNerdHelmet,armorNerdOutfit,armorNerdGloves,armorNerdBoots,armorRaiderHelmet,armorRaiderOutfit,armorRaiderGloves,armorRaiderBoots"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,100" value="1,2,3,4,5,5" tags="armorPrimitiveMaster,armorPrimitiveHelmet,armorPrimitiveOutfit,armorPrimitiveGloves,armorPrimitiveBoots"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="20,40,60,80,100" value="1,2,3,4,5" tags="armorLightMaster,armorMediumMaster,armorHeavyMaster,armorLumberjackHelmet,armorLumberjackOutfit,armorLumberjackGloves,armorLumberjackBoots,armorPreacherHelmet,armorPreacherOutfit,armorPreacherGloves,armorPreacherBoots,armorRogueHelmet,armorRogueOutfit,armorRogueGloves,armorRogueBoots,armorAthleticHelmet,armorAthleticOutfit,armorAthleticGloves,armorAthleticBoots,armorEnforcerHelmet,armorEnforcerOutfit,armorEnforcerGloves,armorEnforcerBoots,armorFarmerHelmet,armorFarmerOutfit,armorFarmerGloves,armorFarmerBoots,armorBikerHelmet,armorBikerOutfit,armorBikerGloves,armorBikerBoots,armorScavengerHelmet,armorScavengerOutfit,armorScavengerGloves,armorScavengerBoots,armorRangerHelmet,armorRangerOutfit,armorRangerGloves,armorRangerBoots,armorCommandoHelmet,armorCommandoOutfit,armorCommandoGloves,armorCommandoBoots,armorAssassinHelmet,armorAssassinOutfit,armorAssassinGloves,armorAssassinBoots,armorMinerHelmet,armorMinerOutfit,armorMinerGloves,armorMinerBoots,armorNomadHelmet,armorNomadOutfit,armorNomadGloves,armorNomadBoots,armorNerdHelmet,armorNerdOutfit,armorNerdGloves,armorNerdBoots,armorRaiderHelmet,armorRaiderOutfit,armorRaiderGloves,armorRaiderBoots"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="2,4,6,8,10,25,40,55,70,85,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="armorPrimitiveMaster,armorPrimitiveHelmet,armorPrimitiveOutfit,armorPrimitiveGloves,armorPrimitiveBoots"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="19,27,35,43,51,60,68,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="armorLightMaster,armorMediumMaster,armorHeavyMaster,armorLumberjackHelmet,armorLumberjackOutfit,armorLumberjackGloves,armorLumberjackBoots,armorPreacherHelmet,armorPreacherOutfit,armorPreacherGloves,armorPreacherBoots,armorRogueHelmet,armorRogueOutfit,armorRogueGloves,armorRogueBoots,armorAthleticHelmet,armorAthleticOutfit,armorAthleticGloves,armorAthleticBoots,armorEnforcerHelmet,armorEnforcerOutfit,armorEnforcerGloves,armorEnforcerBoots,armorFarmerHelmet,armorFarmerOutfit,armorFarmerGloves,armorFarmerBoots,armorBikerHelmet,armorBikerOutfit,armorBikerGloves,armorBikerBoots,armorScavengerHelmet,armorScavengerOutfit,armorScavengerGloves,armorScavengerBoots,armorRangerHelmet,armorRangerOutfit,armorRangerGloves,armorRangerBoots,armorCommandoHelmet,armorCommandoOutfit,armorCommandoGloves,armorCommandoBoots,armorAssassinHelmet,armorAssassinOutfit,armorAssassinGloves,armorAssassinBoots,armorMinerHelmet,armorMinerOutfit,armorMinerGloves,armorMinerBoots,armorNomadHelmet,armorNomadOutfit,armorNomadGloves,armorNomadBoots,armorNerdHelmet,armorNerdOutfit,armorNerdGloves,armorNerdBoots,armorRaiderHelmet,armorRaiderOutfit,armorRaiderGloves,armorRaiderBoots"/>
             </effect_group>
         </crafting_skill>
 
@@ -794,7 +794,7 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="100,100" value="1" tags="solarbankT3"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="55,100" value="1" tags="carBattery"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="60,70,80,90,100" value="1,2,3,4,5" tags="carBattery"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="59,63,67,71,75,80,84,88,92,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="carBattery"/>
 
             </effect_group>
         </crafting_skill>
@@ -827,9 +827,9 @@
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="modCrossbowMagazineExtender,modGunShotgunTubeExtenderMagazine,modMeleeFiremansAxeMod,modGunBowArrowRest,modMeleeClubBarbedWire,modFuelTankLarge,modGunCrippleEm,modMeleeBunkerBuster,modMeleeClubBurningShaft,modMeleeFortifyingGrip,modVehicleFuelSaver,modVehicleReserveFuelTank,modArmorCigar"/>
                 <passive_effect name="RecipeTagUnlocked" operation="base_set" level="61,100" value="1" tags="modLightWeight,modSpeedLoader,modGunDrumTurretMagazineExtender,modMeleeClubMetalChain,modMeleeDiamondTip,modArmorBandolier,modGunBowPolymerString,modGunDrumMagazineExtender,modGunMeleeRadRemover,modMeleeClubMetalSpikes,modMeleeErgonomicGrip,modMeleeIronBreaker,modMeleeTemperedBlade,modRoboticDroneStunWeaponMod"/>
 
-                <passive_effect name="CraftingTier" operation="base_add" level="21,31,40,50,60,100" value="1,2,3,4,5,5" tags="modFacialPiercings,modArrowReload,modFuelTankSmall,modGunMagazineExtender,modGunMeleeTheHunter,modMeleeGraveDigger,modMeleeSerratedBlade,modMeleeStructuralBrace,modMeleeWeightedHead,modMeleeWoodSplitter"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="37,48,58,69,80,100" value="1,2,3,4,5,5" tags="modCrossbowMagazineExtender,modGunShotgunTubeExtenderMagazine,modMeleeFiremansAxeMod,modGunBowArrowRest,modMeleeClubBarbedWire,modFuelTankLarge,modGunCrippleEm,modMeleeBunkerBuster,modMeleeClubBurningShaft,modMeleeFortifyingGrip,modVehicleFuelSaver,modVehicleReserveFuelTank,modArmorCigar"/>
-                <passive_effect name="CraftingTier" operation="base_add" level="69,77,84,92,100" value="1,2,3,4,5" tags="modLightWeight,modSpeedLoader,modGunDrumTurretMagazineExtender,modMeleeClubMetalChain,modMeleeDiamondTip,modArmorBandolier,modGunBowPolymerString,modGunDrumMagazineExtender,modGunMeleeRadRemover,modMeleeClubMetalSpikes,modMeleeErgonomicGrip,modMeleeIronBreaker,modMeleeTemperedBlade,modRoboticDroneStunWeaponMod"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="21,31,40,50,60,67,73,80,87,93,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="modFacialPiercings,modArrowReload,modFuelTankSmall,modGunMagazineExtender,modGunMeleeTheHunter,modMeleeGraveDigger,modMeleeSerratedBlade,modMeleeStructuralBrace,modMeleeWeightedHead,modMeleeWoodSplitter"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="37,48,58,69,80,83,87,90,93,97,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="modCrossbowMagazineExtender,modGunShotgunTubeExtenderMagazine,modMeleeFiremansAxeMod,modGunBowArrowRest,modMeleeClubBarbedWire,modFuelTankLarge,modGunCrippleEm,modMeleeBunkerBuster,modMeleeClubBurningShaft,modMeleeFortifyingGrip,modVehicleFuelSaver,modVehicleReserveFuelTank,modArmorCigar"/>
+                <passive_effect name="CraftingTier" operation="base_add" level="65,68,72,75,79,82,86,89,93,96,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="modLightWeight,modSpeedLoader,modGunDrumTurretMagazineExtender,modMeleeClubMetalChain,modMeleeDiamondTip,modArmorBandolier,modGunBowPolymerString,modGunDrumMagazineExtender,modGunMeleeRadRemover,modMeleeClubMetalSpikes,modMeleeErgonomicGrip,modMeleeIronBreaker,modMeleeTemperedBlade,modRoboticDroneStunWeaponMod"/>
             </effect_group>
         </crafting_skill>
     </append>
@@ -846,4 +846,338 @@
         </passive_effect>
     </append>
 
+
+    <!-- Tier 12: surviving vanilla crafting skills reach quality 12 at max level -->
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT0StoneAxe,meleeToolShovelT0StoneShovel']" name="level">2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT0StoneAxe,meleeToolShovelT0StoneShovel']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT1IronPickaxe,meleeToolShovelT1IronShovel,meleeToolAxeT1IronFireaxe']" name="level">13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT1IronPickaxe,meleeToolShovelT1IronShovel,meleeToolAxeT1IronFireaxe']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT2SteelPickaxe,meleeToolShovelT2SteelShovel,meleeToolAxeT2SteelAxe']" name="level">32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT2SteelPickaxe,meleeToolShovelT2SteelShovel,meleeToolAxeT2SteelAxe']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT3Auger,meleeToolAxeT3Chainsaw']" name="level">65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolPickT3Auger,meleeToolAxeT3Chainsaw']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT1ClawHammer']" name="level">8,12,16,20,25,29,33,38,42,46,50</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT1ClawHammer']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT3Nailgun']" name="level">28,30,33,35,37,39,41,43,46,48,50</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolRepairT3Nailgun']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT1Wrench']" name="level">8,12,16,20,25,33,42,50,58,67,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT1Wrench']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT2Ratchet']" name="level">30,35,40,45,50,54,58,63,67,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT2Ratchet']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT3ImpactDriver']" name="level">53,55,58,60,62,64,66,68,71,73,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']//passive_effect[@name='CraftingTier' and @tags='meleeToolSalvageT3ImpactDriver']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT0LeatherKnuckles']" name="level">2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT0LeatherKnuckles']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT1IronKnuckles']" name="level">15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT1IronKnuckles']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT3SteelKnuckles']" name="level">40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']//passive_effect[@name='CraftingTier' and @tags='meleeWpnKnucklesT3SteelKnuckles']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT0WoodenClub']" name="level">2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT0WoodenClub']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT1BaseballBat']" name="level">15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT1BaseballBat']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT3SteelClub']" name="level">40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']//passive_effect[@name='CraftingTier' and @tags='meleeWpnClubT3SteelClub']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT0StoneSledgehammer']" name="level">2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT0StoneSledgehammer']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT1IronSledgehammer']" name="level">15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT1IronSledgehammer']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT3SteelSledgehammer']" name="level">40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSledgeT3SteelSledgehammer']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT0PrimitiveBow']" name="level">2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT0PrimitiveBow']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT1WoodenBow']" name="level">12,14,16,18,20,29,38,48,57,66,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT1WoodenBow']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT1IronCrossbow']" name="level">23,26,29,32,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT1IronCrossbow']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT3CompoundBow']" name="level">39,43,47,51,55,58,62,65,68,72,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT3CompoundBow']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT3CompoundCrossbow']" name="level">58,59,61,63,65,66,68,70,72,73,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']//passive_effect[@name='CraftingTier' and @tags='gunBowT3CompoundCrossbow']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT0StoneSpear']" name="level">2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT0StoneSpear']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT1IronSpear']" name="level">15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT1IronSpear']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT3SteelSpear']" name="level">40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']//passive_effect[@name='CraftingTier' and @tags='meleeWpnSpearT3SteelSpear']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackSmall']" name="level">10,15,20,25,30,42,53,65,77,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackSmall']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackMedium']" name="level">45,50,55,60,65,71,77,83,88,94,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackMedium']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackLarge']" name="level">77,80,82,84,86,89,91,93,95,98,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']//passive_effect[@name='CraftingTier' and @tags='backpackLarge']" name="value">1,2,3,4,5,6,7,8,9,10,11</setattribute>
+
+    <!-- Tier 12: Elisk armor recipes and quality 1-12 in Purgatory's craftingArmor skill -->
+    <insertBefore xpath="//crafting_skill[@name='craftingArmor']/effect_group">
+        <display_entry icon="armorMilitaryHelmet" name_key="groupMilitaryCraft" has_quality="true" unlock_level="11,19,27,35,43,51,60,68,76,84,92,100">
+			<unlock_entry item="armorMilitaryOutfit" unlock_tier="1" recipes="armorMilitaryHelmet,armorMilitaryOutfit,armorMilitaryGloves,armorMilitaryBoots" />
+		</display_entry>
+        <display_entry icon="armorRiotHelmet" name_key="groupRiotCraft" has_quality="true" unlock_level="11,19,27,35,43,51,60,68,76,84,92,100">
+			<unlock_entry item="armorRiotOutfit" unlock_tier="1" recipes="armorRiotHelmet,armorRiotOutfit,armorRiotGloves,armorRiotBoots" />
+		</display_entry>
+        <display_entry icon="armorSWATHelmet" name_key="groupSWATCraft" has_quality="true" unlock_level="11,19,27,35,43,51,60,68,76,84,92,100">
+			<unlock_entry item="armorSWATOutfit" unlock_tier="1" recipes="armorSWATHelmet,armorSWATOutfit,armorSWATGloves,armorSWATBoots" />
+		</display_entry>
+    </insertBefore>
+    <append xpath="//crafting_skill[@name='craftingArmor']/effect_group">
+        <passive_effect name="RecipeTagUnlocked" operation="base_set" level="11,100" value="1" tags="armorMilitaryHelmet,armorMilitaryOutfit,armorMilitaryGloves,armorMilitaryBoots"/>
+        <passive_effect name="CraftingTier" operation="base_add" level="19,27,35,43,51,60,68,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="armorMilitaryHelmet,armorMilitaryOutfit,armorMilitaryGloves,armorMilitaryBoots"/>
+        <passive_effect name="RecipeTagUnlocked" operation="base_set" level="11,100" value="1" tags="armorRiotHelmet,armorRiotOutfit,armorRiotGloves,armorRiotBoots"/>
+        <passive_effect name="CraftingTier" operation="base_add" level="19,27,35,43,51,60,68,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="armorRiotHelmet,armorRiotOutfit,armorRiotGloves,armorRiotBoots"/>
+        <passive_effect name="RecipeTagUnlocked" operation="base_set" level="11,100" value="1" tags="armorSWATHelmet,armorSWATOutfit,armorSWATGloves,armorSWATBoots"/>
+        <passive_effect name="CraftingTier" operation="base_add" level="19,27,35,43,51,60,68,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="armorSWATHelmet,armorSWATOutfit,armorSWATGloves,armorSWATBoots"/>
+    </append>
+
+
+    <!-- Tier 12: repair recipe progression tags for Magnum 44, Hunting Rifle, Junk Baton and Multi Rocket Launcher -->
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']//passive_effect[@name='CraftingTier' and @tags='gunHandgunT2Magn']" name="tags">gunHandgunT2Magnum44</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']//passive_effect[@name='RecipeTagUnlocked' and @tags='gunHandgunMarlin22LR']" name="tags">gunRifleT1HuntingRifle</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']//passive_effect[@name='CraftingTier' and @tags='gunHandgunMarlin22LR']" name="tags">gunRifleT1HuntingRifle</setattribute>
+    <append xpath="//crafting_skill[@name='craftingRobotics']/effect_group">
+        <passive_effect name="RecipeTagUnlocked" operation="base_set" level="11,100" value="1" tags="meleeWpnBatonT1JunkBaton"/>
+        <passive_effect name="CraftingTier" operation="base_add" level="19,27,35,43,51,60,68,76,84,92,100" value="1,2,3,4,5,6,7,8,9,10,11" tags="meleeWpnBatonT1JunkBaton"/>
+    </append>
+    <append xpath="//crafting_skill[@name='craftingExplosives']/effect_group">
+        <passive_effect name="RecipeTagUnlocked" operation="base_set" level="70,120" value="1" tags="gunExplosivesT4MultiRocketLauncher"/>
+    </append>
+
+
+    <!-- Tier 12: recipe progression (skill UI quality unlocks) scaled to 12 levels per recipe -->
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']/display_entry[@icon='meleeToolRepairT0StoneAxe' and @name_key='harvestToolsStone']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']/display_entry[@icon='meleeToolPickT1IronPickaxe' and @name_key='harvestToolsIron']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']/display_entry[@icon='meleeToolPickT2SteelPickaxe' and @name_key='harvestToolsSteel']" name="unlock_level">26,32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHarvestingTools']/display_entry[@icon='meleeToolPickT3Auger' and @name_key='harvestToolsMechanical']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']/display_entry[@item='meleeToolRepairT1ClawHammer']" name="unlock_level">4,8,12,16,20,25,29,33,38,42,46,50</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRepairTools']/display_entry[@item='meleeToolRepairT3Nailgun']" name="unlock_level">26,28,30,33,35,37,39,41,43,46,48,50</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']/display_entry[@item='meleeToolSalvageT1Wrench']" name="unlock_level">4,8,12,16,20,25,33,42,50,58,67,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']/display_entry[@item='meleeToolSalvageT2Ratchet']" name="unlock_level">26,30,35,40,45,50,54,58,63,67,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSalvageTools']/display_entry[@item='meleeToolSalvageT3ImpactDriver']" name="unlock_level">51,53,55,58,60,62,64,66,68,71,73,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT0BoneKnife']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT0BoneDagger']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT1HuntingKnife']" name="unlock_level">11,15,20,25,30,35,46,57,68,78,89,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT1RustyKatana']" name="unlock_level">11,15,20,25,30,35,46,57,68,78,89,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT2Wakizashi']" name="unlock_level">25,30,35,36,43,51,59,67,76,84,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT3Machete']" name="unlock_level">36,43,51,59,67,75,79,83,88,92,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT3Katana']" name="unlock_level">36,43,51,59,67,75,79,83,88,92,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBlades']/display_entry[@item='meleeWpnBladeT4Chevalier']" name="unlock_level">76,78,80,83,85,87,89,91,93,96,98,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']/display_entry[@item='meleeWpnKnucklesT0LeatherKnuckles']" name="unlock_level">1,2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']/display_entry[@item='meleeWpnKnucklesT1IronKnuckles']" name="unlock_level">11,15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingKnuckles']/display_entry[@item='meleeWpnKnucklesT3SteelKnuckles']" name="unlock_level">36,40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']/display_entry[@item='meleeWpnClubT0WoodenClub']" name="unlock_level">1,2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']/display_entry[@item='meleeWpnClubT1BaseballBat']" name="unlock_level">11,15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingClubs']/display_entry[@item='meleeWpnClubT3SteelClub']" name="unlock_level">36,40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']/display_entry[@item='meleeWpnSledgeT0StoneSledgehammer']" name="unlock_level">1,2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']/display_entry[@item='meleeWpnSledgeT1IronSledgehammer']" name="unlock_level">11,15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']/display_entry[@item='meleeWpnSledgeT3SteelSledgehammer']" name="unlock_level">36,40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSledgehammers']/display_entry[@item='meleeWpnSledgeT2HardenSledgehammer']" name="unlock_level">26,30,35,39,44,48,53,57,62,66,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']/display_entry[@item='gunBowT0PrimitiveBow']" name="unlock_level">1,2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']/display_entry[@item='gunBowT1WoodenBow']" name="unlock_level">11,12,14,16,18,20,29,38,48,57,66,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']/display_entry[@item='gunBowT1IronCrossbow']" name="unlock_level">21,23,26,29,32,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']/display_entry[@item='gunBowT3CompoundBow']" name="unlock_level">36,39,43,47,51,55,58,62,65,68,72,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBows']/display_entry[@item='gunBowT3CompoundCrossbow']" name="unlock_level">56,58,59,61,63,65,66,68,70,72,73,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']/display_entry[@item='meleeWpnSpearT0StoneSpear']" name="unlock_level">1,2,4,6,8,10,21,32,43,53,64,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']/display_entry[@item='meleeWpnSpearT1IronSpear']" name="unlock_level">11,15,20,25,30,35,42,48,55,62,68,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingSpears']/display_entry[@item='meleeWpnSpearT3SteelSpear']" name="unlock_level">36,40,43,47,50,54,57,61,64,68,71,75</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']/display_entry[@item='gunHandgunT0PipePistol']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']/display_entry[@item='gunHandgunT1Pistol']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']/display_entry[@item='gunHandgunT2Magnum44']" name="unlock_level">26,29,33,37,41,45,54,63,73,82,91,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']/display_entry[@item='gunHandgunT3SMG5']" name="unlock_level">46,50,55,60,65,70,75,80,85,90,95,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHandguns']/display_entry[@item='gunHandgunT3DesertVulture']" name="unlock_level">71,74,76,79,82,84,87,89,92,95,97,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMedHandguns']/display_entry[@item='gunHandgun45LongColtT1']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMedHandguns']/display_entry[@item='gunHandgunT2Pistol10mm']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMedHandguns']/display_entry[@item='gunHandgunT3Revolver50cal']" name="unlock_level">26,29,33,37,41,45,54,63,73,82,91,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMedHandguns']/display_entry[@item='gunHandgunT3Pistol10mm']" name="unlock_level">46,50,55,60,65,70,75,80,85,90,95,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMedHandguns']/display_entry[@item='gunHandgunT3Fn502']" name="unlock_level">71,74,76,79,82,84,87,89,92,95,97,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingShotguns']/display_entry[@item='gunShotgunT0PipeShotgun']" name="unlock_level">1,2,4,6,8,10,32,53,75,97,118,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingShotguns']/display_entry[@item='gunShotgunT1DoubleBarrel']" name="unlock_level">11,13,16,19,22,25,44,63,83,102,121,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingShotguns']/display_entry[@item='gunShotgunT2PumpShotgun']" name="unlock_level">26,32,39,46,53,60,73,87,100,113,127,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingShotguns']/display_entry[@item='gunShotgunT3AutoShotgun']" name="unlock_level">61,68,76,84,92,100,107,113,120,127,133,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingShotguns']/display_entry[@item='gunShotgunT4Spas']" name="unlock_level">61,68,75,83,90,97,104,111,118,126,133,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='crafting20gShotguns']/display_entry[@item='gunT0Shotgun20guage']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='crafting20gShotguns']/display_entry[@item='gunShotgunT2DoubleBarrel20g']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='crafting20gShotguns']/display_entry[@item='gunShotgunT3Remington870']" name="unlock_level">26,32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='crafting20gShotguns']/display_entry[@item='gunShotgunT3SR410']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']/display_entry[@item='gunRifleT0PipeRifle']" name="unlock_level">1,2,4,6,8,10,32,53,75,97,118,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']/display_entry[@item='gunRifleT1HuntingRifle']" name="unlock_level">11,13,16,19,22,25,44,63,83,102,121,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']/display_entry[@item='gunRifleT2LeverActionRifle']" name="unlock_level">26,32,39,46,53,60,73,87,100,113,127,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']/display_entry[@item='gunRifleT3SniperRifle']" name="unlock_level">61,68,75,83,90,97,104,111,118,126,133,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRifles']/display_entry[@item='gunRifleT4SniperRifle']" name="unlock_level">71,77,84,90,96,102,109,115,121,127,134,140</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyRifles']/display_entry[@item='gunHandgunMarlin22LR']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyRifles']/display_entry[@item='gunRifleT2Browning22LR']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyRifles']/display_entry[@item='gunRifleT2BigHenry45']" name="unlock_level">26,33,39,46,53,60,66,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyRifles']/display_entry[@item='gunRifleT3Rifle4Bore']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMachineGuns']/display_entry[@item='gunMGT0PipeMachineGun']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMachineGuns']/display_entry[@item='gunMGT1AK47']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMachineGuns']/display_entry[@item='gunMGT2TacticalAR']" name="unlock_level">26,32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingMachineGuns']/display_entry[@item='gunMGT3M60']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyMachineGuns']/display_entry[@item='gunMGT0PipeMachineGun556']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyMachineGuns']/display_entry[@item='gunMGT2STB']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyMachineGuns']/display_entry[@item='gunMGT3Scar']" name="unlock_level">26,32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyMachineGuns']/display_entry[@item='GunMGAR-57']" name="unlock_level">26,32,39,46,53,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingHeavyMachineGuns']/display_entry[@item='GunMGP90']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingExplosives']/display_entry[@icon='gunT0GrenadeLauncher' and @name_key='explosivesT1-4']" name="unlock_level">4,15,25,36,46,57,67,78,88,99,109,120</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingExplosives']/display_entry[@icon='gunT1GrenadeLauncher' and @name_key='explosivesT2-4']" name="unlock_level">18,27,37,46,55,64,74,83,92,101,111,120</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingExplosives']/display_entry[@icon='gunT3GrenadeLauncher' and @name_key='explosivesT3-4']" name="unlock_level">42,49,56,63,70,77,85,92,99,106,113,120</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingExplosives']/display_entry[unlock_entry[@item='gunExplosivesT3RocketLauncher']]" name="unlock_level">50,56,63,69,75,82,88,95,101,107,114,120</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingExplosives']/display_entry[unlock_entry[@item='gunExplosivesT4MultiRocketLauncher']]" name="unlock_level">70,75,79,84,88,93,97,102,106,111,115,120</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='meleeWpnBatonT0PipeBaton']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='gunBotT1JunkSledge']" name="unlock_level">11,13,16,19,22,25,38,50,63,75,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='meleeWpnBatonT1JunkBaton']" name="unlock_level">11,19,27,35,43,51,60,68,76,84,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='meleeWpnBatonT2StunBaton']" name="unlock_level">26,30,35,40,45,50,58,67,75,83,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='gunBotT2JunkTurret']" name="unlock_level">51,55,60,65,70,75,79,83,88,92,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='gunBotT3JunkDrone']" name="unlock_level">76,78,80,83,85,87,89,91,93,96,98,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingRobotics']/display_entry[@item='meleeWpnBatonT3LazerBaton']" name="unlock_level">76,78,80,83,85,87,89,91,93,96,98,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingArmor']/display_entry[@icon='armorPrimitiveHelmet' and @name_key='armorT1']" name="unlock_level">1,2,4,6,8,10,25,40,55,70,85,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingArmor']/display_entry[@icon='armorLumberjackHelmet' and @name_key='armorT2']" name="unlock_level">11,19,27,35,43,51,60,68,76,84,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingArmor']/display_entry[@icon='armorAssassinHelmet' and @name_key='armorT3']" name="unlock_level">11,19,27,35,43,51,60,68,76,84,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingArmor']/display_entry[@icon='armorRaiderHelmet' and @name_key='armorT4']" name="unlock_level">11,19,27,35,43,51,60,68,76,84,92,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingElectrician']/display_entry[@icon='carBattery' and @name_key='electricianT5']" name="unlock_level">55,59,63,67,71,75,80,84,88,92,96,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']/display_entry[@item='backpackSmall']" name="unlock_level">5,10,15,20,25,30,42,53,65,77,88,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']/display_entry[@item='backpackMedium']" name="unlock_level">40,45,50,55,60,65,71,77,83,88,94,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingBackpack']/display_entry[@item='backpackLarge']" name="unlock_level">75,77,80,82,84,86,89,91,93,95,98,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingItemMods']/display_entry[@icon='modFuelTankSmall' and @name_key='craftingItemModsTier1']" name="unlock_level">11,21,31,40,50,60,67,73,80,87,93,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingItemMods']/display_entry[@icon='modFuelTankLarge' and @name_key='craftingItemModsTier2']" name="unlock_level">26,37,48,58,69,80,83,87,90,93,97,100</setattribute>
+    <setattribute xpath="//crafting_skill[@name='craftingItemMods']/display_entry[@icon='modGunDrumMagazineExtender' and @name_key='craftingItemModsTier3']" name="unlock_level">61,65,68,72,75,79,82,86,89,93,96,100</setattribute>
+
+
+	<!-- Drunken Master perk -->
+	<append xpath="/progression/perks">
+		<perk name="perkDrunkenMaster" parent="skillFortitudeSurvival" name_key="perkDrunkenMasterName" desc_key="perkDrunkenMasterDesc" icon="ui_game_symbol_beer">
+			<level_requirements level="1"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="1" desc_key="reqFortitudeLevel01"/></level_requirements>
+			<level_requirements level="2"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="3" desc_key="reqFortitudeLevel03"/></level_requirements>
+			<level_requirements level="3"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="5" desc_key="reqFortitudeLevel05"/></level_requirements>
+			<level_requirements level="4"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="7" desc_key="reqFortitudeLevel07"/></level_requirements>
+			<level_requirements level="5"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="10" desc_key="reqFortitudeLevel10"/></level_requirements>
+
+			<effect_group>
+				<!-- Everything here only works while drunk -->
+				<requirement name="HasBuff" buff="buffBeer,buffVodka,buffDrunkGrandpasMoonshine,buffDrunkGrandpasAwesomeSauce,buffDrunkGrandpasLearningElixir"/>
+
+				<passive_effect name="EntityDamage" operation="perc_add" level="1,2,3,4,5" value=".05,.075,.1,.125,.15" tags="melee"/>
+				<passive_effect name="StaminaChangeOT" operation="base_add" level="1,2,3,4,5" value="2,4,6,8,10"/>
+				<passive_effect name="GeneralDamageResist" operation="base_add" level="3,4,5" value=".2,.25,.3"/>
+				<passive_effect name="HealthChangeOT" operation="base_add" level="3,4,5" value="2,3,4"/>
+
+				<effect_description level="1" desc_key="perkDrunkenMasterRank1Desc" long_desc_key="perkDrunkenMasterRank1LongDesc"/>
+				<effect_description level="2" desc_key="perkDrunkenMasterRank2Desc" long_desc_key="perkDrunkenMasterRank2LongDesc"/>
+				<effect_description level="3" desc_key="perkDrunkenMasterRank3Desc" long_desc_key="perkDrunkenMasterRank3LongDesc"/>
+				<effect_description level="4" desc_key="perkDrunkenMasterRank4Desc" long_desc_key="perkDrunkenMasterRank4LongDesc"/>
+				<effect_description level="5" desc_key="perkDrunkenMasterRank5Desc" long_desc_key="perkDrunkenMasterRank5LongDesc"/>
+			</effect_group>
+		</perk>
+	</append>
+
+	<!-- Fire, lightning and corrosive resistance perks -->
+	<append xpath="/progression/perks">
+		<perk name="perkFireRetardant" parent="skillFortitudeSurvival" name_key="perkFireRetardantName" desc_key="perkFireRetardantDesc" icon="ui_game_symbol_fire">
+			<level_requirements level="1"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="1" desc_key="reqFortitudeLevel01"/></level_requirements>
+			<level_requirements level="2"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="3" desc_key="reqFortitudeLevel03"/></level_requirements>
+			<level_requirements level="3"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="5" desc_key="reqFortitudeLevel05"/></level_requirements>
+			<level_requirements level="4"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="7" desc_key="reqFortitudeLevel07"/></level_requirements>
+			<level_requirements level="5"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="10" desc_key="reqFortitudeLevel10"/></level_requirements>
+			<effect_group>
+				<passive_effect name="ExplosionIncomingDamage" operation="perc_add" level="1,2,3,4,5" value="-.06,-.12,-.18,-.24,-.3"/>
+				<passive_effect name="BuffResistance" operation="base_add" level="1,2,3,4,5" value=".2,.4,.6,.8,1" tags="buffBurningFlamingArrow,buffBurningMolotov,buffBurningEnvironmentHack,buffBurningEnvironment,buffBurningElement,buffHazardBurningElement,buffTwitchBurn"/>
+				<effect_description level="1" desc_key="perkFireRetardantRank1Desc" long_desc_key="perkFireRetardantRank1LongDesc"/>
+				<effect_description level="2" desc_key="perkFireRetardantRank2Desc" long_desc_key="perkFireRetardantRank2LongDesc"/>
+				<effect_description level="3" desc_key="perkFireRetardantRank3Desc" long_desc_key="perkFireRetardantRank3LongDesc"/>
+				<effect_description level="4" desc_key="perkFireRetardantRank4Desc" long_desc_key="perkFireRetardantRank4LongDesc"/>
+				<effect_description level="5" desc_key="perkFireRetardantRank5Desc" long_desc_key="perkFireRetardantRank5LongDesc"/>
+			</effect_group>
+		</perk>
+		<perk name="perkLightningResistance" parent="skillFortitudeSurvival" name_key="perkLightningResistanceName" desc_key="perkLightningResistanceDesc" icon="ui_game_symbol_electric_power">
+			<level_requirements level="1"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="1" desc_key="reqFortitudeLevel01"/></level_requirements>
+			<level_requirements level="2"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="3" desc_key="reqFortitudeLevel03"/></level_requirements>
+			<level_requirements level="3"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="5" desc_key="reqFortitudeLevel05"/></level_requirements>
+			<level_requirements level="4"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="7" desc_key="reqFortitudeLevel07"/></level_requirements>
+			<level_requirements level="5"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="10" desc_key="reqFortitudeLevel10"/></level_requirements>
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" level="1,2,3,4,5" value=".2,.4,.6,.8,1" tags="buffShocked,buffShockedRJR,buffTwitchShocked"/>
+				<effect_description level="1" desc_key="perkLightningResistanceRank1Desc" long_desc_key="perkLightningResistanceRank1LongDesc"/>
+				<effect_description level="2" desc_key="perkLightningResistanceRank2Desc" long_desc_key="perkLightningResistanceRank2LongDesc"/>
+				<effect_description level="3" desc_key="perkLightningResistanceRank3Desc" long_desc_key="perkLightningResistanceRank3LongDesc"/>
+				<effect_description level="4" desc_key="perkLightningResistanceRank4Desc" long_desc_key="perkLightningResistanceRank4LongDesc"/>
+				<effect_description level="5" desc_key="perkLightningResistanceRank5Desc" long_desc_key="perkLightningResistanceRank5LongDesc"/>
+			</effect_group>
+		</perk>
+		<perk name="perkCorrosiveResistance" parent="skillFortitudeSurvival" name_key="perkCorrosiveResistanceName" desc_key="perkCorrosiveResistanceDesc" icon="ui_game_symbol_water">
+			<level_requirements level="1"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="1" desc_key="reqFortitudeLevel01"/></level_requirements>
+			<level_requirements level="2"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="3" desc_key="reqFortitudeLevel03"/></level_requirements>
+			<level_requirements level="3"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="5" desc_key="reqFortitudeLevel05"/></level_requirements>
+			<level_requirements level="4"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="7" desc_key="reqFortitudeLevel07"/></level_requirements>
+			<level_requirements level="5"><requirement name="ProgressionLevel" progression_name="attFortitude" operation="GTE" value="10" desc_key="reqFortitudeLevel10"/></level_requirements>
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" level="1,2,3,4,5" value=".2,.4,.6,.8,1" tags="buffRadiationPool"/>
+				<!-- Sulfur burn is only blocked at the top level -->
+				<passive_effect name="BuffResistance" operation="base_add" level="5" value="1" tags="buffSulfurBurnCatch"/>
+				<effect_description level="1" desc_key="perkCorrosiveResistanceRank1Desc" long_desc_key="perkCorrosiveResistanceRank1LongDesc"/>
+				<effect_description level="2" desc_key="perkCorrosiveResistanceRank2Desc" long_desc_key="perkCorrosiveResistanceRank2LongDesc"/>
+				<effect_description level="3" desc_key="perkCorrosiveResistanceRank3Desc" long_desc_key="perkCorrosiveResistanceRank3LongDesc"/>
+				<effect_description level="4" desc_key="perkCorrosiveResistanceRank4Desc" long_desc_key="perkCorrosiveResistanceRank4LongDesc"/>
+				<effect_description level="5" desc_key="perkCorrosiveResistanceRank5Desc" long_desc_key="perkCorrosiveResistanceRank5LongDesc"/>
+			</effect_group>
+		</perk>
+	</append>
+
+	<!-- Pack Rat goes to 148 magazines and unlocks the XL Backpack -->
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/@max_level">148</set>
+	<insertAfter xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/display_entry[@item='backpackLarge']"><display_entry item="backpackXL" unlock_level="104,108,112,116,120,124,128,132,136,140,144,148"/></insertAfter>
+	<append xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group"><passive_effect name="RecipeTagUnlocked" operation="base_set" level="104,148" value="1" tags="backpackXL"/><passive_effect name="CraftingTier" operation="base_add" level="108,112,116,120,124,128,132,136,140,144,148" value="1,2,3,4,5,6,7,8,9,10,11" tags="backpackXL"/></append>
+	<!-- Keep the other backpacks unlocked, at full quality, past 100 -->
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='RecipeTagUnlocked' and @tags='backpackSmall']/@level">5,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackSmall']/@level">10,15,20,25,30,42,53,65,77,88,100,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackSmall']/@value">1,2,3,4,5,6,7,8,9,10,11,11</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='RecipeTagUnlocked' and @tags='backpackMedium']/@level">40,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackMedium']/@level">45,50,55,60,65,71,77,83,88,94,100,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackMedium']/@value">1,2,3,4,5,6,7,8,9,10,11,11</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='RecipeTagUnlocked' and @tags='backpackLarge']/@level">75,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackLarge']/@level">77,80,82,84,86,89,91,93,95,98,100,148</set>
+	<set xpath="/progression/crafting_skills/crafting_skill[@name='craftingBackpack']/effect_group/passive_effect[@name='CraftingTier' and @tags='backpackLarge']/@value">1,2,3,4,5,6,7,8,9,10,11,11</set>
+	<set xpath="//passive_effect[@name='LootProb' and @tags='backpackCSM']/requirement[@operation='LT']/@value">148</set>
+	<set xpath="//passive_effect[@name='LootProb' and @tags='backpackCSM']/requirement[@operation='Equals']/@value">148</set>
+
+	<!-- ===== merged from zzMrCaveman's Accessory's ===== -->
+
+	<csv xpath="//crafting_skill[@name='craftingWorkstations']//unlock_entry[contains(@item, 'toolAnvil')]/@item" op="add">PreciousMetalForge</csv>
+    <csv xpath="//crafting_skill[@name='craftingWorkstations']//passive_effect[@name='RecipeTagUnlocked' and contains(@tags, 'toolAnvil')]/@tags" op="add">PreciousMetalForge</csv>
+
+	<csv xpath="//crafting_skill[@name='craftingWorkstations']//unlock_entry[contains(@item, 'toolAnvil')]/@item" op="add">JewelryBench</csv>
+    <csv xpath="//crafting_skill[@name='craftingWorkstations']//passive_effect[@name='RecipeTagUnlocked' and contains(@tags, 'toolAnvil')]/@tags" op="add">JewelryBench</csv>
+
+
+
+    <append xpath="/progression/perks">
+            <!-- *** ammo_SKILLS -->
+        <crafting_skill name="CraftingJewelry" min_level="1" max_level="240" parent="attCrafting" name_key="CraftingJewelryName" desc_key="CraftingJewelryDesc" long_desc_key="CraftingJewelryLongDesc" icon="ui_game_symbol_jewelry">
+
+            <display_entry icon="itemCopperBand" name_key="jewelryT1-1,jewelryT1-2" has_quality="true" unlock_level="40,60,80,96,112,128,144,160,180,200,220,240" >
+                <unlock_entry item="itemCopperBand,itemCopperNeckless,itemCopperPiercing,itemCopperBelt,itemCopperBracelet" unlock_tier="1"/>
+                <unlock_entry item="itemIronBand,itemIronNeckless,itemIronPiercing,itemIronBelt,itemIronBracelet" unlock_tier="3"/>
+            </display_entry>
+            <display_entry icon="itemSilverBand" name_key="jewelryT2-1,jewelryT2-2" has_quality="true" unlock_level="120,120,120,120,120,128,144,160,180,200,220,240" >
+                <unlock_entry item="itemSilverBand,itemSilverNeckless,itemSilverPiercing,itemSilverBelt,itemSilverBracelet" unlock_tier="5"/>
+                <unlock_entry item="itemGoldBand,itemGoldNeckless,itemGoldPiercing,itemGoldBelt,itemGoldBracelet" unlock_tier="8"/>
+            </display_entry>
+            <display_entry icon="itemPlatinumBand" name_key="jewelryT3-1,jewelryT3-2" has_quality="true" unlock_level="200,200,200,200,200,200,200,200,200,200,220,240" >
+                <unlock_entry item="itemPlatinumBand,itemPlatinumNeckless,itemPlatinumPiercing,itemPlatinumBelt,itemPlatinumBracelet" unlock_tier="10"/>
+                <unlock_entry item="itemTungstenBand,itemTungstenNeckless,itemTungstenPiercing,itemTungstenBelt,itemTungstenBracelet" unlock_tier="12"/>
+            </display_entry>
+            
+
+            <effect_group>
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="40,240" value="1" tags="itemCopperBand,itemCopperNeckless,itemCopperPiercing,itemCopperBelt,itemCopperBracelet"/>
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="80,240" value="1" tags="itemIronBand,itemIronNeckless,itemIronPiercing,itemIronBelt,itemIronBracelet"/>
+            
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="120,240" value="1" tags="itemSilverBand,itemSilverNeckless,itemSilverPiercing,itemSilverBelt,itemSilverBracelet"/>
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="160,240" value="1" tags="itemGoldBand,itemGoldNeckless,itemGoldPiercing,itemGoldBelt,itemGoldBracelet"/>
+
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="200,240" value="1" tags="itemPlatinumBand,itemPlatinumNeckless,itemPlatinumPiercing,itemPlatinumBelt,itemPlatinumBracelet"/>
+                <passive_effect name="RecipeTagUnlocked" operation="base_set" level="240,240" value="1" tags="itemTungstenBand,itemTungstenNeckless,itemTungstenPiercing,itemTungstenBelt,itemTungstenBracelet"/>
+            				<!-- Tier 12: crafted jewelry quality scales from 1 to 12 -->
+				<passive_effect name="CraftingTier" operation="base_add" level="60,80,96,112,128,144,160,180,200,220,240" value="1,2,3,4,5,6,7,8,9,10,11" tags="itemCopperBand,itemIronBand,itemSilverBand,itemGoldBand,itemPlatinumBand,itemTungstenBand,itemCopperNeckless,itemIronNeckless,itemSilverNeckless,itemGoldNeckless,itemPlatinumNeckless,itemTungstenNeckless,itemRadGoldNeckless,itemCopperPiercing,itemIronPiercing,itemSilverPiercing,itemGoldPiercing,itemPlatinumPiercing,itemTungstenPiercing,itemCopperBelt,itemIronBelt,itemSilverBelt,itemGoldBelt,itemPlatinumBelt,itemTungstenBelt,itemThorsLegendaryBelt,itemCopperBracelet,itemIronBracelet,itemSilverBracelet,itemGoldBracelet,itemPlatinumBracelet,itemTungstenBracelet"/>
+				</effect_group>
+        </crafting_skill>
+
+    </append>
+	<!-- ===== end zzMrCaveman's Accessory's ===== -->
 </configs>

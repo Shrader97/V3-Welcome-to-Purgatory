@@ -2157,4 +2157,1234 @@
 
 
 
+
+    <!-- Tier 12: buff level-indexed effects apply for the full buff duration -->
+    <setattribute xpath="//buff[@name='buffPerkCharismaticNature']/effect_group/passive_effect[@name='HealthChangeOT']" name="level">0,10</setattribute>
+    <setattribute xpath="//buff[@name='buffPerkCharismaticNature']/effect_group/passive_effect[@name='HealthChangeOT']" name="value">.5</setattribute>
+    <setattribute xpath="//buff[@name='buffEnforcerCriminalPursuit']/effect_group/passive_effect[@name='StaminaChangeOT']" name="level">0,20</setattribute>
+    <setattribute xpath="//buff[@name='buffBatterupStealingBases']/effect_group/passive_effect[@name='StaminaChangeOT']" name="level">0,20</setattribute>
+
+
+    <!-- Tier 12: vanilla armor full set bonus buffs work for quality 1-12 -->
+    <setattribute xpath="//buff[@name='buffStatusCheck02']/effect_group/triggered_effect[@action='AddBuff' and @buff='buffPreacherFullSetBonusCheck']/requirement[@name='ArmorGroupLowestQuality' and @operation='Equals' and @value='6']" name="operation">GTE</setattribute>
+	<append xpath="/buffs/buff[@name='buffLumberjackSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.35" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.4" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.45" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.5" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.55" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupLumberjack" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorLumberjackFSBDisplay01" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorLumberjackFSBDisplay01"/>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-.6" tags="primary,secondary">
+				<requirement name="HoldingItemHasTags" tags="axe"/>
+			</passive_effect>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffPreacherSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="45"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".45" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="50"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".5" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="55"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".55" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="60"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".6" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="65"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".65" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupPreacher" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay01" operation="set" value="70"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".7" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+			<passive_effect name="BuffResistance" operation="base_add" value="1" tags="buffInfectionCatch"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorPreacherFSBDisplay02" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorPreacherFSBDisplay01,.armorPreacherFSBDisplay02"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffRogueSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".35" tags="dukes"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".4" tags="dukes"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".45" tags="dukes"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".5" tags="dukes"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".55" tags="dukes"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRogue" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRogueFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRogueFSBDisplay"/>
+			<passive_effect name="LootQuantity" operation="perc_add" value=".6" tags="dukes"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffAthleticSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.7"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.7"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.8"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.8"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="90"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="90"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.9"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.9"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAthletic" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAthleticFSBDisplay" operation="set" value="100"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAthleticFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-1"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffEnforcerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".55">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".6">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".65">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".7">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".75">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupEnforcer" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorEnforcerFSBDisplay01" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorEnforcerFSBDisplay01"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".8">
+				<requirement name="HoldingItemHasTags" tags="enforcerReload"/>
+			</passive_effect>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffFarmerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorFarmerFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorFarmerFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="7"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.45"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.45"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="8"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.5"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.5"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="9"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.55"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.55"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="10"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.6"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.6"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="11"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.65"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.65"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupFarmer" operation="Equals" value="12"/>
+			<requirement name="HoldingItemHasTags" tags="farmerFoodBonus"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="set" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerMulti" operation="multiply" value="1.7"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="set" value="@foodHealthFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmerSub" operation="subtract" value="@foodHealthFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@foodHealthFarmerSub"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="set" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerMulti" operation="multiply" value="1.7"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="set" value="@foodStaminaFarmerMulti"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodStaminaFarmerSub" operation="subtract" value="@foodStaminaFarmer"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@foodStaminaFarmerSub"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffBikerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="7"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="7"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="22"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="22"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".22" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="8"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="8"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="24"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="24"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".24" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="9"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="9"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="26"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="26"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".26" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="10"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="10"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="28"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="28"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".28" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="11"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="11"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="30"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="30"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".3" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupBiker" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="12"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay01" operation="set" value="12"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="32"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorBikerFSBDisplay02" operation="set" value="32"/>
+			<passive_effect name="VehicleFuelUsePer" operation="perc_subtract" value=".32" tags="bikerSetBonus"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorBikerFSBDisplay01,.armorBikerFSBDisplay02"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffScavengerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="22"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="22"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".22"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="24"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="24"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".24"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="26"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="26"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".26"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="28"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="28"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".28"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="30"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="30"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".3"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupScavenger" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="32"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorScavengerFSBDisplay" operation="set" value="32"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorScavengerFSBDisplay"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".32"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffRangerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".55">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".6">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".65">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".7">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".75">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRanger" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRangerFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRangerFSBDisplay"/>
+			<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value=".8">
+				<requirement name="HoldingItemHasTags" tags="rangerDamage"/>
+			</passive_effect>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffCommandoSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".55"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".6"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".65"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".75"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupCommando" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$treatedCommando" operation="set" value=".8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorCommandoFSBDisplay" operation="set" value="80"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$treatedCommando,.armorCommandoFSBDisplay"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffAssassinSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="115"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="115"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.15"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="130"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="130"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.3"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="145"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="145"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.45"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="160"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="160"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.6"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="175"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="175"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.75"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupAssassin" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="190"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorAssassinFSBDisplay" operation="set" value="190"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorAssassinFSBDisplay"/>
+			<passive_effect name="EnemySearchDuration" operation="perc_add" value="1.9"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffMinerSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.4">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.45">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.5">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.55">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.6">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupMiner" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorMinerFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorMinerFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.65">
+				<requirement name="HoldingItemHasTags" tags="miningTool"/>
+			</passive_effect>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffNomadSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="35"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.35"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.35"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.4"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.4"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.45"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.45"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.5"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.5"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.55"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.55"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNomad" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNomadFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNomadFSBDisplay"/>
+			<passive_effect name="FoodLossPerStaminaPointGained" operation="perc_add" value="-.6"/>
+			<passive_effect name="WaterLossPerStaminaPointGained" operation="perc_add" value="-.6"/>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffNerdSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="40"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.4">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="45"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.45">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.5">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.55">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.6">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupNerd" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorNerdFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorNerdFSBDisplay"/>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-.65">
+				<requirement name="HoldingItemHasTags" tags="tool,weapon"/>
+			</passive_effect>
+		</effect_group>
+	</append>
+	<append xpath="/buffs/buff[@name='buffRaiderSetBonus']">
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="7"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="50"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".5" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="8"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="55"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".55" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="9"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="60"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".6" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="10"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="65"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".65" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="11"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="70"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".7" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+		<effect_group>
+			<requirement name="ArmorGroupLowestQuality" group_name="groupRaider" operation="Equals" value="12"/>
+			<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".armorRaiderFSBDisplay" operation="set" value="75"/>
+			<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar=".armorRaiderFSBDisplay"/>
+			<passive_effect name="BuffResistance" operation="base_add" value=".75" tags="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffAbrasionCatch,buffLaceration,buffInfectionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInjuryBleedingBarbedWire"/>
+		</effect_group>
+	</append>
+
+
+	<!-- ===== merged from zzMrCaveman - Special Candies ===== -->
+
+    <append xpath="/buffs">
+
+        <buff name="buffDrugRockCrushers" name_key="buffDrugRockCrushers" description_key="buffDrugRockCrushersDesc" tooltip_key="buffDrugRockCrushersTooltip" icon="ui_game_symbol_twitch_strength_melee" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="250"/>
+            <display_value value=".buffDrugRockCrushersDisplay"/>
+            <display_value_format value="time"/>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$buffDrugRockCrushersDuration" operation="subtract" value="@$MetabolismDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugRockCrushersDisplay" operation="set" value="@$buffDrugRockCrushersDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugRockCrushersDisplay" operation="divide" value="@$MetabolismDuration"/>
+            </effect_group>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="RemoveBuff" buff="buffDrugRockCrushers">
+                    <requirement name="CVarCompare" cvar="$buffDrugRockCrushersDuration" operation="LTE" value="0"/>
+                </triggered_effect>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar=".buffDrugRockCrushersDisplay" operation="set" value="0"/>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar="$buffDrugRockCrushersDuration" operation="set" value="0"/>
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="EntityDamage" operation="perc_add" value="10">
+                    <requirement name="HoldingItemHasTags" tags="melee"/>
+                </passive_effect>
+                <passive_effect name="BlockDamage" operation="perc_add" value="100">
+                    <requirement name="HoldingItemHasTags" tags="melee"/>
+                </passive_effect>
+                <passive_effect name="StaminaLoss" operation="perc_add" value="-0.9">
+                    <requirement name="HoldingItemHasTags" tags="melee"/>
+                </passive_effect>
+            </effect_group>
+         </buff>
+
+        <buff name="buffDrugBoostRange" name_key="buffDrugBoostRange" description_key="buffDrugBoostRange" tooltip_key="buffDrugBoostRangeTooltip" icon="ui_game_symbol_twitch_strength_melee" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="250"/>
+            <display_value value=".buffDrugBoostRangeDisplay"/>
+            <display_value_format value="time"/>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$buffDrugBoostRangeDuration" operation="subtract" value="@$MetabolismDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugBoostRangeDisplay" operation="set" value="@$buffDrugBoostRangeDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugBoostRangeDisplay" operation="divide" value="@$MetabolismDuration"/>
+            </effect_group>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="RemoveBuff" buff="buffDrugBoostRange">
+                    <requirement name="CVarCompare" cvar="$buffDrugBoostRangeDuration" operation="LTE" value="0"/>
+                </triggered_effect>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar=".buffDrugBoostRangeDisplay" operation="set" value="0"/>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar="$buffDrugBoostRangeDuration" operation="set" value="0"/>
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="EntityDamage" operation="perc_add" value="10">
+                    <requirement name="HoldingItemHasTags" tags="ranged"/>
+                </passive_effect>
+                <passive_effect name="BlockDamage" operation="perc_add" value="100">
+                    <requirement name="HoldingItemHasTags" tags="ranged"/>
+                </passive_effect>
+                <passive_effect name="StaminaLoss" operation="perc_add" value="-0.9">
+                    <requirement name="HoldingItemHasTags" tags="ranged"/>
+                </passive_effect>
+            </effect_group>
+         </buff>
+
+        <buff name="buffDrugLeeching" name_key="buffDrugLeeching" description_key="buffDrugLeeching" tooltip_key="buffDrugLeechingTooltip" icon="ui_game_symbol_twitch_strength_melee" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="250"/>
+            <display_value value=".buffDrugLeechingDisplay"/>
+            <display_value_format value="time"/>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,3" tags="twitch_buffLeech"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="twitch_buffLeech"/>
+
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_good_buff_ended" play_in_head="true" />
+            </effect_group>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfAttackedOther" action="AddBuff" buff="twitch_buffLeechHeal"/>
+                <triggered_effect trigger="onSelfAttackedOther" action="AddBuff" buff="twitch_buffLeechSound"/>
+            </effect_group>
+        </buff>
+
+        <!-- *** twitch_buffLeechHeal -->
+        <!-- Healing handler for twitch_buffLeech -->
+        <buff name="twitch_buffLeechHeal" hidden="true">
+            <stack_type value="replace"/>
+            <duration value="1"/>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" tags="twitch_buffLeech"/>
+                <triggered_effect trigger="onSelfBuffStart" action="AddHealth" health="5" />
+                <triggered_effect trigger="onSelfBuffUpdate" action="AddHealth" health="5" />
+                <passive_effect name="FoodLossPerHealthPointGained" operation="base_set" value="0" />
+            </effect_group>
+        </buff>
+
+        <buff name="buffDrugFast" name_key="buffDrugFast" description_key="buffDrugFastDesc" tooltip_key="buffDrugFastTooltip" icon="ui_game_symbol_twitch_fast" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="200"/>
+            <display_value value="duration"/>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$buffDrugFastDuration" operation="subtract" value="@$MetabolismDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugFastDisplay" operation="set" value="@$buffDrugFastDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDruFastgFastDisplay" operation="divide" value="@$MetabolismDuration"/>
+            </effect_group>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="RemoveBuff" buff="buffDrugFast">
+                    <requirement name="CVarCompare" cvar="$buffDrugFastDuration" operation="LTE" value="0"/>
+                </triggered_effect>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar=".buffDrugFastDisplay" operation="set" value="0"/>
+                <triggered_effect trigger="onSelfBuffRemove" action="ModifyCVar" cvar="$buffDrugFastDuration" operation="set" value="0"/>
+            </effect_group>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,12" tags="buffDrugFast"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="buffDrugFast"/>
+
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_good_buff_ended" play_in_head="true" />
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="WalkSpeed" operation="base_set" value="2.3"/>
+                <passive_effect name="RunSpeed" operation="base_set" value="3"/>
+
+                <passive_effect name="StaminaChangeOT" operation="perc_add" value="1" tags="running"/>
+                <passive_effect name="StaminaChangeOT" operation="perc_add" value="1" tags="walking"/>
+            </effect_group>
+         </buff>
+
+        <buff name="buffDrugManofSteel" name_key="buffDrugManofSteel" description_key="buffDrugbuffManofSteelDesc" tooltip_key="buffDrugManofSteelTooltip" icon="ui_game_symbol_twitch_fast" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="30"/>
+            <display_value value="duration"/>
+
+            <effect_group>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$buffDrugManofSteelDuration" operation="subtract" value="@$MetabolismDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugManofSteelDisplay" operation="set" value="@$buffDrugManofSteelDuration"/>
+                <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".buffDrugManofSteelDisplay" operation="divide" value="@$MetabolismDuration"/>
+            </effect_group>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,3" tags="buffDrugManofSteel"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="buffDrugManofSteel"/>
+
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_good_buff_ended" play_in_head="true" />
+            </effect_group>
+
+            <effect_group>
+            <passive_effect name="GeneralDamageResist" operation="base_add" value="1"/>
+ 			<passive_effect name="ElementalDamageResist" operation="base_add" value="200" tags="cold,heat,electrical"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="200"/>
+			<passive_effect name="PhysicalDamageResist" operation="base_add" value="200" tags="coredamageresist"/>
+			<passive_effect name="ElementalDamageResist" operation="base_add" value="200" tags="heat,electrical"/>
+            
+            </effect_group>
+         </buff>
+
+        <buff name="buffDrugHeadShotxp-bonus" name_key="buffDrugHeadShotxp-bonus" description_key="buffDrugbuffHeadShotxp-bonusDesc" tooltip_key="buffDrugHeadShotxp-bonusTooltip" icon="ui_game_symbol_skills" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="200"/>
+            <display_value value="duration"/>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,6" tags="twitch_buffHeadshotOnly"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="twitch_buffHeadshotOnly"/>
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,6" tags="twitch_buffLearner"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="twitch_buffLearner"/>
+
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_bad_buff_ended" play_in_head="true" />
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_good_buff_ended" play_in_head="true" />
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="HeadShotOnly" operation="base_set" value="1"/>
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="DamageModifier" operation="perc_add" value="5" tags="head"/>
+                <passive_effect name="PlayerExpGain" operation="perc_add" value="2"/>
+            </effect_group>
+         </buff>
+
+        <buff name="buffDrugResourceful" name_key="buffDrugResourceful" description_key="buffDrugResourcefulDesc" tooltip_key="buffDrugResourcefulTooltip" icon="ui_game_symbol_resource" icon_color="175,175,255">
+            <stack_type value="replace"/>
+            <duration value="200"/>
+            <display_value value="duration"/>
+
+            <effect_group>
+                <!-- Blinks the display -->
+                <passive_effect name="BuffBlink" operation="base_set" value="2" duration="0,3" tags="buffDrugResourceful"/>
+                <triggered_effect trigger="onSelfEnteredGame" action="RemoveBuff" buff="buffDrugResourceful"/>
+
+                <triggered_effect trigger="onSelfBuffFinish" action="PlaySound" sound="twitch_good_buff_ended" play_in_head="true" />
+
+            </effect_group>
+
+            <effect_group>
+                <passive_effect name="HarvestCount" operation="perc_add" value="1" />
+                <passive_effect name="CraftingTime" operation="perc_add" value="-1"/>
+                <passive_effect name="ScrappingTime" operation="perc_add" value="-1"/>
+            </effect_group>
+         </buff>
+
+    </append>
+	<!-- ===== end zzMrCaveman - Special Candies ===== -->
+
+	<!-- ===== merged from zzMrCaveman's Accessory's ===== -->
+
+    <append xpath="/buffs">
+
+    	<buff name="buffFireRetardant002" name_key="modFireRetardant" description_key="modFireRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".25" tags="buffBurningMolotov,buffBurningFlamingArrow,buffBurningElement,buffBurningEnvironment,buffBurningEnvironmentHack,buffHazardBurningElement"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="1" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="1"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffFireRetardantResistedDisplay002" name_key="buffFireRetardantResistedDisplayName" description_key="buffFireRetardantResistedDisplayDesc" tooltip_key="buffFireRetardantResistedDisplayTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Fire"/>
+		</buff>
+
+    	<buff name="buffFireRetardant003" name_key="modFireRetardant" description_key="modFireRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".50" tags="buffBurningMolotov,buffBurningFlamingArrow,buffBurningElement,buffBurningEnvironment,buffBurningEnvironmentHack,buffHazardBurningElement"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="2" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="2"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffFireRetardantResistedDisplay003" name_key="buffFireRetardantResistedDisplayName" description_key="buffFireRetardantResistedDisplayDesc" tooltip_key="buffFireRetardantResistedDisplayTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Fire"/>
+		</buff>
+
+    	<buff name="buffFireRetardant004" name_key="modFireRetardant" description_key="modFireRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".75" tags="buffBurningMolotov,buffBurningFlamingArrow,buffBurningElement,buffBurningEnvironment,buffBurningEnvironmentHack,buffHazardBurningElement"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="3" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="3"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffFireRetardantResistedDisplay004" name_key="buffFireRetardantResistedDisplayName" description_key="buffFireRetardantResistedDisplayDesc" tooltip_key="buffFireRetardantResistedDisplayTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Fire"/>
+		</buff>
+
+    	<buff name="buffFireRetardant005" name_key="modFireRetardant" description_key="modFireRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value="1.0" tags="buffBurningMolotov,buffBurningFlamingArrow,buffBurningElement,buffBurningEnvironment,buffBurningEnvironmentHack,buffHazardBurningElement"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="4" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="4"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffFireRetardantResistedDisplay005" name_key="buffFireRetardantResistedDisplayName" description_key="buffFireRetardantResistedDisplayDesc" tooltip_key="buffFireRetardantResistedDisplayTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Fire"/>
+		</buff>
+
+
+
+    	<buff name="buffLightningRetardant002" name_key="modLightningRetardant" description_key="modLightningRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".25" tags="buffShocked"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="1" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="1"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffLightningRetardant002" name_key="buffLightningRetardantName" description_key="buffLightningRetardantDesc" tooltip_key="buffLightningRetardantTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Lightning"/>
+		</buff>
+
+    	<buff name="buffLightningRetardant003" name_key="modLightningRetardant" description_key="modLightningRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".50" tags="buffShocked"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="2" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="2"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffLightningRetardant003" name_key="buffLightningRetardantName" description_key="buffLightningRetardantDesc" tooltip_key="buffLightningRetardantTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Lightning"/>
+		</buff>
+
+    	<buff name="buffLightningRetardant004" name_key="modLightningRetardant" description_key="modLightningRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value=".75" tags="buffShocked"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="3" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="3"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffLightningRetardant004" name_key="buffLightningRetardantName" description_key="buffLightningRetardantDesc" tooltip_key="buffLightningRetardantTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Lightning"/>
+		</buff>
+
+    	<buff name="buffLightningRetardant005" name_key="modLightningRetardant" description_key="modLightningRetardantDesc" icon="ui_game_symbol_fire" icon_color="0,160,255" hidden="true" remove_on_death="false">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<update_rate value=".25"/>
+
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value="1.0" tags="buffShocked"/>
+				<passive_effect name="ElementalDamageResist" operation="base_add" value="4" tags="heat"/>
+				<passive_effect name="HyperthermalResist" operation="base_add" value="4"/>
+			</effect_group>
+		</buff>
+
+		<buff name="buffLightningRetardant005" name_key="buffLightningRetardantName" description_key="buffLightningRetardantDesc" tooltip_key="buffLightningRetardantTooltip" icon="ui_game_symbol_fire" icon_color="0,160,255" icon_blink="true">
+			<stack_type value="replace"/>
+			<duration value="2"/>
+			<display_value_key value="Resisted Lightning"/>
+		</buff>
+		
+    </append>
+	<!-- ===== end zzMrCaveman's Accessory's ===== -->
 </configs>

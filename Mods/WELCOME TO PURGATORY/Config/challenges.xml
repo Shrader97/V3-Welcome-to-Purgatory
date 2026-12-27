@@ -21,7 +21,8 @@
 
 <insertAfter xpath="/challenges/challenge_category[@name='Twitch']">
 	<challenge_category name="MrCaveman's Challenge's" title_key="xuiChallenge" icon="ui_game_symbol_star"/>
-	<challenge_category name="MrCaveman's Challenge's Stage 2" title_key="xuiChallenge" icon="ui_game_symbol_rank2"/>
+	<challenge_category name="MrCaveman's Challenge's Stage 2" title_key="xuiChallengeStage2" icon="ui_game_symbol_rank2"/>
+	<challenge_category name="MrCaveman's Raw Foods" title_key="xuiRawFoods" icon="ui_game_symbol_animal_tracker"/>
 </insertAfter>
 
 <insertAfter xpath="/challenges/challenge_group[@category='Twitch'][@name='Silly']">
@@ -44,12 +45,22 @@
 	<challenge_group category="MrCaveman's Challenge's" name="Elite Zombes" title_key="challengeGroupEliteZombieSlayer"
 	reward_text_key="challengeRewardBonusEliteSlayerReward" reward_event="challenge_group_reward_zombie_elite_slayer" hidden_by="Basics"/>
 
+	<!-- Raw Foods: one challenge for each custom raw food from animals.
+	     Own category: the challenge window shows at most 6 groups per category. No hidden_by: open from the start.
+	     A group row shows at most 10 challenges, so the boar cuts are in a second group (More Raw Foods).
+	     Keep active_challenge_count equal to the number of challenges in each group. -->
+	<challenge_group category="MrCaveman's Raw Foods" name="Raw Foods" title_key="challengeGroupRawFoods" active_challenge_count="10"
+	reward_text_key="challengeRewardRawFoodsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Raw Foods" name="More Raw Foods" title_key="challengeGroupMoreRawFoods" active_challenge_count="6"
+	reward_text_key="challengeRewardRawFoodsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
 	<!-- *** CHALLENGE_REWARDS_PAGE_05 -->
-	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Hunter" title_key="challengeGroupAdvancedHunter"
+	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Hunter" title_key="challengeGroupZombieHunter"
 	reward_text_key="challengeRewardBonusAdvancedHunterReward" reward_event="challenge_group_reward_advanced_hunter" link_challenges="true" hidden_by="Basics"/>
 
-	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Hunter 2" title_key="challengeGroupAdvancedHunter"
-	reward_text_key="challengeRewardBonusAdvancedHunterReward" reward_event="challenge_group_reward_advanced_Hunter" link_challenges="true" hidden_by="Basics"/>
+	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Hunter 2" title_key="challengeGroupZombieHunter2"
+	reward_text_key="challengeRewardBonusAdvancedHunterReward" reward_event="challenge_group_reward_advanced_hunter" link_challenges="true" hidden_by="Basics"/>
 
 	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Gatherer" title_key="challengeGroupAdvancedGatherer"
 	reward_text_key="challengeRewardBonusAdvancedGathererReward" reward_event="challenge_group_reward_advanced_gatherer" link_challenges="true" hidden_by="Basics"/>
@@ -70,13 +81,13 @@
 	<!-- Hunter -->
 	<challenge name="killExplodingZombieDog" title_key="challengeKillExplodingZombieDog" icon="ui_game_symbol_tracking_wolf" icon_color="0,0,255" group="Advanced Hunter"
 	short_description_key="challengeKillExplodingZombieDogShort" description_key="challengeKillExplodingZombieDogDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_Exploding_Zombie_Dog_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killExplodingZombieDog">
 		<objective type="Kill" entity_names="animalExplodingZombieDog" count="50"/>
 	</challenge>
 
 	<challenge name="killExplodingDireWolf" title_key="challengeKillExplodingDireWolf" icon="ui_game_symbol_tracking_wolf" group="Advanced Hunter"
 	short_description_key="challengeKillExplodingDireWolfShort" description_key="challengeKillExplodingDireWolfDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_ExplodingDireWolf_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killExplodingDireWolf">
 		<objective type="Kill" entity_names="animalExplodingDireWolf" count="50"/>
 	</challenge>
 
@@ -88,7 +99,7 @@
 
 	<challenge name="killMiniBossGrace" title_key="challengeKillMiniBossGrace" icon="ui_game_symbol_tracking_pig" group="Advanced Hunter"
 	short_description_key="challengeKillMiniBossGraceShort" description_key="challengeKillMiniBossGraceDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_MiniBossGrace_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killMiniBossGrace">
 		<objective type="Kill" entity_names="animalMiniBossGrace" count="50"/>
 	</challenge>
 
@@ -188,6 +199,106 @@
 		short_description_key="challengeFarmingOnionShort" description_key="challengeFarmingOnionDesc"
 		reward_text_key="challenge_reward_2000xp" reward_event="challenge_reward_2000">
 		<objective type="Harvest" item="foodCropOnion" count="50" block_tag="challenge_farming"/>
+	</challenge>
+
+	<!-- Raw Foods (MrCaveman's Challenge's): one harvest challenge for each custom raw food from animals. Raw Foods group: bear, deer, rabbit, snake, chicken and intestine. More Raw Foods group: boar cuts. -->
+
+	<challenge name="harvestRawSteak" title_key="challengeHarvestRawSteak" icon="ui_game_symbol_tracking_bear" group="Raw Foods"
+		short_description_key="challengeHarvestRawSteakShort" description_key="challengeHarvestRawSteakDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Steak" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawVenison" title_key="challengeHarvestRawVenison" icon="ui_game_symbol_tracking_deer" group="Raw Foods"
+		short_description_key="challengeHarvestRawVenisonShort" description_key="challengeHarvestRawVenisonDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Venison" count="50" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawRabbitLeg" title_key="challengeHarvestRawRabbitLeg" icon="ui_game_symbol_tracking_rabbit" group="Raw Foods"
+		short_description_key="challengeHarvestRawRabbitLegShort" description_key="challengeHarvestRawRabbitLegDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Rabbit Leg" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawRabbitBody" title_key="challengeHarvestRawRabbitBody" icon="ui_game_symbol_tracking_rabbit" group="Raw Foods"
+		short_description_key="challengeHarvestRawRabbitBodyShort" description_key="challengeHarvestRawRabbitBodyDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Rabbit Body" count="20" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawSnakeMeat" title_key="challengeHarvestRawSnakeMeat" icon="ui_game_symbol_tracking_snake" group="Raw Foods"
+		short_description_key="challengeHarvestRawSnakeMeatShort" description_key="challengeHarvestRawSnakeMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Snake Meat" count="20" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawSnakeEggs" title_key="challengeHarvestRawSnakeEggs" icon="ui_game_symbol_tracking_snake" group="Raw Foods"
+		short_description_key="challengeHarvestRawSnakeEggsShort" description_key="challengeHarvestRawSnakeEggsDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Snake Eggs" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawChickenBreast" title_key="challengeHarvestRawChickenBreast" icon="ui_game_symbol_tracking_chicken" group="Raw Foods"
+		short_description_key="challengeHarvestRawChickenBreastShort" description_key="challengeHarvestRawChickenBreastDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawChickenBreast" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawChickenLegs" title_key="challengeHarvestRawChickenLegs" icon="ui_game_symbol_tracking_chicken" group="Raw Foods"
+		short_description_key="challengeHarvestRawChickenLegsShort" description_key="challengeHarvestRawChickenLegsDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawChickenLegs" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawChickenWings" title_key="challengeHarvestRawChickenWings" icon="ui_game_symbol_tracking_chicken" group="Raw Foods"
+		short_description_key="challengeHarvestRawChickenWingsShort" description_key="challengeHarvestRawChickenWingsDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawChickenWings" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawIntestine" title_key="challengeHarvestRawIntestine" icon="ui_game_symbol_animal_tracker" group="Raw Foods"
+		short_description_key="challengeHarvestRawIntestineShort" description_key="challengeHarvestRawIntestineDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawIntestine" count="100" is_block="false"/>
+	</challenge>
+
+	<!-- More Raw Foods: the boar cuts -->
+
+	<challenge name="harvestRawBacon" title_key="challengeHarvestRawBacon" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawBaconShort" description_key="challengeHarvestRawBaconDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawBacon" count="100" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawBoarsFeet" title_key="challengeHarvestRawBoarsFeet" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawBoarsFeetShort" description_key="challengeHarvestRawBoarsFeetDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawBoarsFeet" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawRibHalves" title_key="challengeHarvestRawRibHalves" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawRibHalvesShort" description_key="challengeHarvestRawRibHalvesDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawRibHalves" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawPorkBelly" title_key="challengeHarvestRawPorkBelly" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawPorkBellyShort" description_key="challengeHarvestRawPorkBellyDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawPorkBelly" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawPorkShank" title_key="challengeHarvestRawPorkShank" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawPorkShankShort" description_key="challengeHarvestRawPorkShankDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawPorkShank" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawPorkSteak" title_key="challengeHarvestRawPorkSteak" icon="ui_game_symbol_tracking_pig" group="More Raw Foods"
+		short_description_key="challengeHarvestRawPorkSteakShort" description_key="challengeHarvestRawPorkSteakDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="foodRawPorkSteak" count="25" is_block="false"/>
 	</challenge>
 
 	<!-- Advanced Gatherer -->
@@ -337,7 +448,7 @@
 
 	<challenge name="killPickleRick" title_key="challengeKillPickle RickZombies" icon="ui_game_symbol_zombie" group="Advanced Zombies"
 		short_description_key="challengeKillPickle RickZombiesShort" description_key="challengeKillPickle RickZombiesDesc"
-		reward_text_key="challengeKillRewardMods" reward_event="reward_pickle_rick_zombie_slayer">
+		reward_text_key="challengeKillRewardMods" reward_event="mc_reward_killPickleRick">
 		<objective type="Kill" entity_names="Pickle Rick" count="50"/>
 	</challenge>
 
@@ -476,55 +587,55 @@
 
 	<challenge name="killzombieHunter" title_key="challengeKillzombieHunter" icon="ui_game_symbol_zombie" icon_color="0,0,255" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieHunterShort" description_key="challengeKillzombieHunterDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieHunter_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieHunter">
 		<objective type="Kill" entity_names="zombieHunter,zombieFeralHunter,zombieRadiatedHunter,zombieChargedHunter,zombieInfernalHunter,zombieSuperRadiatedHunter" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieSkinless" title_key="challengeKillzombieSkinless" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieSkinlessShort" description_key="challengeKillzombieSkinlessDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieSkinless_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieSkinless">
 		<objective type="Kill" entity_names="zombieSkinless,zombieSkinlessSpider" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieMummy" title_key="challengeKillzombieMummy" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieMummyShort" description_key="challengeKillzombieMummyDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieMummy">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieMummy">
 		<objective type="Kill" entity_names="zombieMummy,zombieFeralMummy,zombieMummyRadiated,zombieMummyCharged,zombieMummyInfernal,zombieMummySuperRadiated,zombieDryedMummy,zombieDryedFeralMummy,zombieDryedRadiatedMummy,zombieDryedChargedMummy,zombieDryedInfernalMummy,zombieDryedSuperRadiatedMummy" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieParasite" title_key="challengeKillzombieParasite" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieParasiteShort" description_key="challengeKillzombieParasiteDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieParasite_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieParasite">
 		<objective type="Kill" entity_names="zombieParasite,zombieParasiteFeral,zombieParasiteRadiated,zombieParasiteCharged,zombieParasiteInfernal,zombieParasiteSuperRadiated,zombieParasiteCrawler,zombieParasiteFeralCrawler,zombieParasiteRadiatedCrawler,zombieParasiteChargedCrawler,zombieParasiteInfernalCrawler,zombieParasiteSuperRadiatedCrawler,zombieParasiteSpider,zombieParasiteFeralSpider,zombieParasiteRadiatedSpider,zombieParasiteChargedSpider,zombieParasiteInfernalSpider,zombieParasiteSuperRadiatedSpider" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieMutant" title_key="challengeKillzombieMutant" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieMutantShort" description_key="challengeKillzombieMutantDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieMutant_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieMutant">
 		<objective type="Kill" entity_names="zombieMutant,zombieMutantFeral,zombieMutantRadiated,zombieMutantCharged,zombieMutantInfernal,zombieMutantSuperRadiated" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieWalker" title_key="challengeKillzombieWalker" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieWalkerShort" description_key="challengeKillzombieWalkerDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieWalker_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieWalker">
 		<objective type="Kill" entity_names="zombieWalker,zombieFeralWalker,zombieRadiatedWalker,zombieChargedWalker,zombieInfernalWalker,zombieSuperRadiatedWalker" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieColonelClank" title_key="challengeKillzombieColonelClank" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieColonelClankShort" description_key="challengeKillzombieColonelClankDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieColonelClank_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieColonelClank">
 		<objective type="Kill" entity_names="zombieColonelClank,zombieFeralColonelClank,zombieRadiatedColonelClank,zombieChargedColonelClank,zombieInfernalColonelClank,zombieSuperRadiatedColonelClank" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieButcher" title_key="challengeKillzombieButcher" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieButcherShort" description_key="challengeKillzombieButcherDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieButcher_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieButcher">
 		<objective type="Kill" entity_names="zombieButcher,zombieFeralButcher,zombieRadiatedButcher,zombieChargedButcher,zombieInfernalButcher,zombieSuperRadiatedButcher" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieSniper" title_key="challengeKillzombieSniper" icon="ui_game_symbol_zombie" group="More Advanced Hunter"
 	short_description_key="challengeKillzombieSniperShort" description_key="challengeKillzombieSniperDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieButcher_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieSniper">
 		<objective type="Kill" entity_names="zombieSniper,zombieFeralSniper,zombieRadiatedSniper,zombieChargedSniper,zombieInfernalSniper,zombieSuperRadiatedSniper" count="50"/>
 	</challenge>
 
@@ -537,49 +648,49 @@
 
 	<challenge name="killzombieCowboy" title_key="challengeKillzombieCowboy" icon="ui_game_symbol_zombie" icon_color="0,0,255" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieCowboyShort" description_key="challengeKillzombieCowboyDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_Exploding_Zombie_Dog_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieCowboy">
 		<objective type="Kill" entity_names="zombieCowboy,zombieCowboyFeral,zombieCowboyRadiated" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieFarmer" title_key="challengeKillzombieFarmer" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieFarmerShort" description_key="challengeKillzombieFarmerDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieFarmer_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieFarmer">
 		<objective type="Kill" entity_names="zombieFarmer,zombieFarmerFeral,zombieRadiatedFarmer" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieStripper" title_key="challengeKillzombieStripper" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieStripperShort" description_key="challengeKillzombieStripperDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieStripper_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieStripper">
 		<objective type="Kill" entity_names="zombieStripper,zombieStripperFeral,zombieRadiatedStripper" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieClown" title_key="challengeKillzombieClown" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieClownShort" description_key="challengeKillzombieClownDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieClown_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieClown">
 		<objective type="Kill" entity_names="zombieClown" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieFeralSpaceman" title_key="challengeKillzombieFeralSpaceman" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieFeralSpacemanShort" description_key="challengeKillzombieFeralSpacemanDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieFeralSpaceman_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieFeralSpaceman">
 		<objective type="Kill" entity_names="zombieFeralSpaceman,zombieRadiatedSpaceman" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieJason" title_key="challengeKillzombieJason" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieJasonShort" description_key="challengeKillzombieJasonDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieJason_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieJason">
 		<objective type="Kill" entity_names="zombieJason,zombieJasonFeral,zombieRadiatedJason" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieMrScream" title_key="challengeKillzombieMrScream" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieMrScreamShort" description_key="challengeKillzombieMrScreamDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieMrScream_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieMrScream">
 		<objective type="Kill" entity_names="zombieMrScream,zombieMrFeralScream,zombieMrRadiatedScream" count="50"/>
 	</challenge>
 
 	<challenge name="killzombieKaren" title_key="challengeKillzombieKaren" icon="ui_game_symbol_zombie" group="More Advanced Hunter 2"
 	short_description_key="challengeKillzombieKarenShort" description_key="challengeKillzombieKarenDesc"
-	reward_text_key="challengeKillRewardReading" reward_event="reward_zombieKaren_hunter">
+	reward_text_key="challengeKillRewardReading" reward_event="mc_reward_killzombieKaren">
 		<objective type="Kill" entity_names="zombieKaren,zombieKarenFeral,zombieKarenRadiated" count="50"/>
 	</challenge>
 

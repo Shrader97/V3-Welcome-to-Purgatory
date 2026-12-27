@@ -6,7 +6,7 @@
   <Property name="StaminaCost" value="5"/>
   <Property name="Cooldown" value="0.2"/>
   <Property name="ForwardBoost" value="1"/>
-  <Property name="ControllerForce" value="0.2"/>
+  <Property name="ControllerForce" value="0.4"/>
 
   <!-- Keys -->
   <Property name="ToggleKey" value="None"/>
@@ -14,17 +14,22 @@
   <Property name="JumpKey" value="Space"/>
   <Property name="Debug" value="true"/>
 
-  <!-- Unlock methods: any enabled one unlocks the double jump -->
+  <!-- Unlock methods: any enabled one unlocks Double Jump.
+       PerkLevelTriple and BooksRequiredTriple unlock Triple Jump.
+       If you change 120 here, also change 120 in Config/items.xml. -->
   <Property name="UseBuff" value="true"/>
   <Property name="BuffName" value="buffKangaroo"/>
 
   <Property name="UsePerk" value="true"/>
   <Property name="PerkName" value="perkCanguro"/>
   <Property name="PerkLevelRequired" value="2"/>
+  <Property name="PerkLevelTriple" value="5"/>
 
   <Property name="UseBooks" value="true"/>
   <Property name="BookCvar" value="kangarooReads"/>
   <Property name="BooksRequired" value="60"/>
+  <Property name="BooksRequiredTriple" value="120"/>
+  <Property name="TripleExtraJumps" value="2"/>
 
   <!-- Messages: text and color (hex RGB, FF0000 = red, 00FF00 = green, FFFFFF = white) -->
   <!-- In ProgressText you can use {current} and {required} -->
@@ -32,4 +37,6 @@
   <Property name="ProgressColor" value="00FF00"/>
   <Property name="UnlockText" value="You unlocked Double Jump! Press jump again in mid-air."/>
   <Property name="UnlockColor" value="FF0000"/>
+  <Property name="TripleUnlockText" value="You unlocked TRIPLE JUMP! Press jump again in mid-air for a third jump."/>
+  <Property name="TripleUnlockColor" value="FFD700"/>
 </Config>
