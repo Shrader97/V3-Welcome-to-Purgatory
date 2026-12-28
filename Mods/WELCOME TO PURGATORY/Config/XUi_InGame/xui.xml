@@ -237,4 +237,10 @@
 		</window_group>
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Powered Stove ===== -->
+	<!-- The stove no longer has a wood slot -->
+	<remove xpath="/xui/window_group[@name='workstation_WorkingStove']/window[@name='windowFuel']"/>
+	<!-- ===== end of Powered Stove ===== -->
 </configs>

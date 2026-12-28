@@ -4872,7 +4872,7 @@
         <item name="gunRifleT4SniperRifle">
             <property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,largeTopAttachments,stock,magazine,firingMode,bottomAttachments,attPerception,perkDeadEye,attachmentsIncluded,canHaveCosmetic,rifleSkill"/>
             <property name="DisplayType" value="rangedGun"/>
-            <property name="HoldType" value="77"/>
+            <property name="HoldType" value="11"/>
             <property name="Meshfile" value="#@modfolder:Resources/sniperrifle.unity3d?T4SniperRifle"/>
             <property name="Material" value="MRifleParts"/>
             <property name="Weight" value="7"/>
@@ -20494,4 +20494,1042 @@
 
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<!-- Tools -->
+	<append xpath="/items/item[@name='meleeToolRepairT0StoneAxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="8"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolRepairT0TazasStoneAxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="8"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolPickT1IronPickaxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="10"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolPickT2SteelPickaxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="12"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolShovelT0StoneShovel']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="10"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolShovelT1IronShovel']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="12"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolShovelT2SteelShovel']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="15"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolAxeT3Chainsaw']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolPickT3Auger']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolAxeT1IronFireaxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="10"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolAxeT2SteelAxe']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="12"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="15">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<!-- Weapons -->
+	
+	<!-- Blunt -->
+	<append xpath="/items/item[@name='meleeWpnClubT0WoodenClub']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnClubT3SteelClub']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnClubT1CandyClub']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolRepairT1ClawHammer']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolSalvageT1Wrench']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolSalvageT2Ratchet']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolSalvageT3ImpactDriver']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnClubT1BaseballBat']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnSledgeT0StoneSledgehammer']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnSledgeT1IronSledgehammer']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnSledgeT3SteelSledgehammer']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="15">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<!-- Bladed -->
+	<append xpath="/items/item[@name='meleeWpnBladeT0BoneKnife']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+		
+	<append xpath="/items/item[@name='meleeWpnBladeT1HuntingKnife']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnBladeT1CandyKnife']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnBladeT3Machete']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<!-- Electric -->
+	<append xpath="/items/item[@name='meleeWpnBatonT0PipeBaton']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnBatonT2StunBaton']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<!-- Turret -->
+	<append xpath="/items/item[@name='gunBotT2JunkTurret']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Turret_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Turret_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunBotT1JunkSledge']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Turret_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Turret_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+
+	<!-- Javelin -->
+	<append xpath="/items/item[@name='meleeWpnSpearT0StoneSpear']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnSpearT1IronSpear']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnSpearT3SteelSpear']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="14">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<!-- Fist -->
+	<append xpath="/items/item[@name='meleeWpnKnucklesT0LeatherKnuckles']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnKnucklesT1IronKnuckles']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeWpnKnucklesT3SteelKnuckles']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeHandPlayer']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolFlashlight02']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="1">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolTorch']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="1">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<!-- Archery -->
+	<append xpath="/items/item[@name='gunBowT0PrimitiveBow']">	
+		<effect_group name="Action Skills">
+			
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="6">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunBowT1WoodenBow']">	
+		<effect_group name="Action Skills">
+			
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="8">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunBowT3CompoundBow']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="10">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="30"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunBowT1IronCrossbow']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunBowT3CompoundCrossbow']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="12">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoArrowStone']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoArrowIron']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="1">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoArrowSteelAP']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="2">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="6"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoArrowFlaming']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="3">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="9"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoCrossbowBoltStone']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoCrossbowBoltIron']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="1">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoCrossbowBoltSteelAP']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="2">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="6"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='ammoCrossbowBoltExploding']">	
+		<effect_group name="Action Skills" tiered="false">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="4">
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="12"/>
+		</effect_group>
+	</append>
+	
+	<!-- Pistols -->
+	<append xpath="/items/item[@name='gunHandgunT0PipePistol']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunHandgunT1Pistol']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='meleeToolRepairT3Nailgun']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="3"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunHandgunT2Magnum44']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="15">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="60"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunHandgunT3DesertVulture']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="17">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="65"/>
+		</effect_group>
+	</append>
+	
+	<!-- Shotguns -->
+	<append xpath="/items/item[@name='gunShotgunT0PipeShotgun']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="40"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunShotgunT2PumpShotgun']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunShotgunT1DoubleBarrel']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunShotgunT3AutoShotgun']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+		</effect_group>
+	</append>
+	
+	<!-- Rifles -->
+	<append xpath="/items/item[@name='gunRifleT0PipeRifle']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="8">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="36"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunRifleT1HuntingRifle']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunRifleT2LeverActionRifle']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunRifleT3SniperRifle']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+		</effect_group>
+	</append>
+	
+	<!-- Automatics -->
+	<append xpath="/items/item[@name='gunMGT0PipeMachineGun']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunHandgunT3SMG5']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="6">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="24"/>
+		</effect_group>
+	</append>
+	
+	<append xpath="/items/item[@name='gunMGT1AK47']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+		</effect_group>
+	</append>
+		
+	<append xpath="/items/item[@name='gunMGT2TacticalAR']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+		</effect_group>
+	</append>
+		
+	<append xpath="/items/item[@name='gunMGT3M60']">	
+		<effect_group name="Action Skills">
+			<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+				<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+		</effect_group>
+	</append>
+
+	<!-- Weapons from the Purgatory mod. Skipped when Purgatory is not installed -->
+			<!-- Pistols -->
+			<append xpath="/items/item[@name='gunHandgunT2Pistol10mm']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunHandgunT3Pistol10mm']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunHandgunT3Fn502']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='GunMGRuger45']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<!-- Pistols -->
+			<append xpath="/items/item[@name='gunHandgun45LongColtT1']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="15">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="60"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunHandgunMarlin22LR']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="15">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="60"/>
+				</effect_group>
+			</append>
+			<!-- Pistols -->
+			<append xpath="/items/item[@name='gunHandgunT3Revolver50cal']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="17">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="65"/>
+				</effect_group>
+			</append>
+			<!-- Shotguns -->
+			<append xpath="/items/item[@name='gunT0Shotgun20guage']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<!-- Shotguns -->
+			<append xpath="/items/item[@name='gunShotgunT2DoubleBarrel20g']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunShotgunT3Remington870']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunShotgunT3SR410']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunShotgunT4Spas']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="1">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="45"/>
+				</effect_group>
+			</append>
+			<!-- Rifles -->
+			<append xpath="/items/item[@name='gunRifleT2BigHenry45']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunRifleT2Browning22LR']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunRifleT3Rifle4Bore']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunHandgunT2Magnum4Bore']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunRifleT4SniperRifle']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="40"/>
+				</effect_group>
+			</append>
+			<!-- Automatics -->
+			<append xpath="/items/item[@name='gunMGT0PipeMachineGun556']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunMGT2STB']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunMGT3Scar']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="8">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="32"/>
+				</effect_group>
+			</append>
+			<!-- Automatics -->
+			<append xpath="/items/item[@name='GunMGP90']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='GunMGAR-57']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="6">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<!-- Bladed -->
+			<append xpath="/items/item[@name='meleeWpnBladeT0BoneDagger']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="8">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="24"/>
+				</effect_group>
+			</append>
+			<!-- Bladed -->
+			<append xpath="/items/item[@name='meleeWpnBladeT1RustyKatana']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="30"/>
+				</effect_group>
+			</append>
+			<!-- Bladed -->
+			<append xpath="/items/item[@name='meleeWpnBladeT2Wakizashi']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="36"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='meleeWpnBladeT3Katana']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="36"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='meleeWpnBladeT4Chevalier']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="36"/>
+				</effect_group>
+			</append>
+			<!-- Electric -->
+			<append xpath="/items/item[@name='meleeWpnBatonT1JunkBaton']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="36"/>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='meleeWpnBatonT3LazerBaton']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="36"/>
+				</effect_group>
+			</append>
+			<!-- Blunt -->
+			<append xpath="/items/item[@name='meleeWpnSledgeT2HardenSledgehammer']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="12">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="45"/>
+				</effect_group>
+			</append>
+			<!-- Brawler -->
+			<append xpath="/items/item[@name='meleeWpnKnucklesT4SteelKnuckles']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="10">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="30"/>
+				</effect_group>
+			</append>
+			<!-- Explosives. These launchers score direct hits, so they need this on top of the blast and kill XP in progression.xml -->
+			<append xpath="/items/item[@name='gunT0GrenadeLauncher']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="15">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunT1GrenadeLauncher']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="15">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+				</effect_group>
+			</append>
+			<append xpath="/items/item[@name='gunT3GrenadeLauncher']">
+				<effect_group name="Action Skills">
+					<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="15">
+						<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+					</triggered_effect>
+				</effect_group>
+			</append>
+
+	<!-- Healthy Eating. Works on any item that gives food, water or food healing, from any mod loaded before this one.
+	     Measures what the item just added and boosts only that, so eating several things in a row never stacks up -->
+	<insertBefore xpath="/items/item[effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$foodAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$waterAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='foodHealthAmount']]/effect_group[1]">
+		<effect_group name="AS Eating Before" tiered="false">
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodWas" operation="set" value="@$foodAmountAdd"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_WaterWas" operation="set" value="@$waterAmountAdd"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodHealthWas" operation="set" value="@foodHealthAmount"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodStaminaWas" operation="set" value="@.foodStaminaBonusAdd"/>
+		</effect_group>
+	</insertBefore>
+	<append xpath="/items/item[effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$foodAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$waterAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='foodHealthAmount']]">
+		<effect_group name="AS Eating After" tiered="false">
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="AS_Eating_XP" operation="add" value="10"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_EatingBonus" operation="set" value="@AS_Eating_LvlKnown"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_EatingBonus" operation="multiply" value="0.0025"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodGot" operation="set" value="@$foodAmountAdd"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodGot" operation="subtract" value="@.AS_FoodWas"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="AS_Eating_XP" operation="add" value="@.AS_FoodGot"><requirement name="CVarCompare" cvar=".AS_FoodGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodGot" operation="multiply" value="@.AS_EatingBonus"><requirement name="CVarCompare" cvar=".AS_FoodGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="@.AS_FoodGot"><requirement name="CVarCompare" cvar=".AS_FoodGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_WaterGot" operation="set" value="@$waterAmountAdd"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_WaterGot" operation="subtract" value="@.AS_WaterWas"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="AS_Eating_XP" operation="add" value="@.AS_WaterGot"><requirement name="CVarCompare" cvar=".AS_WaterGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_WaterGot" operation="multiply" value="@.AS_EatingBonus"><requirement name="CVarCompare" cvar=".AS_WaterGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="@.AS_WaterGot"><requirement name="CVarCompare" cvar=".AS_WaterGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodHealthGot" operation="set" value="@foodHealthAmount"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodHealthGot" operation="subtract" value="@.AS_FoodHealthWas"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodHealthGot" operation="multiply" value="@.AS_EatingBonus"><requirement name="CVarCompare" cvar=".AS_FoodHealthGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="@.AS_FoodHealthGot"><requirement name="CVarCompare" cvar=".AS_FoodHealthGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodStaminaGot" operation="set" value="@.foodStaminaBonusAdd"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodStaminaGot" operation="subtract" value="@.AS_FoodStaminaWas"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_FoodStaminaGot" operation="multiply" value="@.AS_EatingBonus"><requirement name="CVarCompare" cvar=".AS_FoodStaminaGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="@.AS_FoodStaminaGot"><requirement name="CVarCompare" cvar=".AS_FoodStaminaGot" operation="GT" value="0"/></triggered_effect>
+		</effect_group>
+	</append>
+
+	<!-- Medical. Bandages, kits, splints, casts and medicines. Healing someone else gives XP too -->
+	<insertBefore xpath="/items/item[effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='medicalRegHealthAmount'] or ((starts-with(@name,'medical') or starts-with(@name,'drug')) and effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd'] and not(effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$foodAmountAdd']) and not(contains(@name,'Magazine')))]/effect_group[1]">
+		<effect_group name="AS Medical Before" tiered="false">
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_HealWas" operation="set" value="@medicalRegHealthAmount"/>
+		</effect_group>
+	</insertBefore>
+	<append xpath="/items/item[effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='medicalRegHealthAmount'] or ((starts-with(@name,'medical') or starts-with(@name,'drug')) and effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd'] and not(effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$foodAmountAdd']) and not(contains(@name,'Magazine')))]">
+		<effect_group name="AS Medical After" tiered="false">
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="AS_Medical_XP" operation="add" value="75"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_MedicalBonus" operation="set" value="@AS_Medical_LvlKnown"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_MedicalBonus" operation="multiply" value="0.0025"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_HealGot" operation="set" value="@medicalRegHealthAmount"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_HealGot" operation="subtract" value="@.AS_HealWas"/>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="AS_Medical_XP" operation="add" value="@.AS_HealGot"><requirement name="CVarCompare" cvar=".AS_HealGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".AS_HealGot" operation="multiply" value="@.AS_MedicalBonus"><requirement name="CVarCompare" cvar=".AS_HealGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="medicalRegHealthAmount" operation="add" value="@.AS_HealGot"><requirement name="CVarCompare" cvar=".AS_HealGot" operation="GT" value="0"/></triggered_effect>
+			<triggered_effect trigger="onSelfSecondaryActionEnd" action="ModifyCVar" cvar="AS_Medical_XP" operation="add" value="100"/>
+		</effect_group>
+	</append>
+
+	<!-- Marks everything that feeds you, so the Cooking skill can recognise it -->
+	<append xpath="/items/item[effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$foodAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='$waterAmountAdd'] or effect_group/triggered_effect[@trigger='onSelfPrimaryActionEnd' and @operation='add' and @cvar='foodHealthAmount']]"><property name="ASFood" value="true"/></append>
+	<!-- ===== end of Action Skills ===== -->
+
+
+	<!-- ===== merged from 40mm Fix ===== -->
+			<!-- V3 only reads blast settings from inside an Explosion block. Values are Purgatory's own.
+			     Direct hit damage is lowered to match rockets, so a target doesn't take full damage twice -->
+			<append xpath="/items/item[@name='40mmGAmmo']/property[@class='Action1']">
+				<property class="Explosion">
+					<property name="BlockDamage" value="10"/>
+					<property name="EntityDamage" value="730"/>
+					<property name="ParticleIndex" value="5"/>
+					<property name="RadiusBlocks" value="5"/>
+					<property name="RadiusEntities" value="5"/>
+					<property class="DamageBonus">
+						<property name="wood" value="2"/>
+						<property name="water" value="0"/>
+					</property>
+				</property>
+			</append>
+			<set xpath="/items/item[@name='40mmGAmmo']/effect_group/passive_effect[@name='EntityDamage']/@value">30</set>
+			<set xpath="/items/item[@name='40mmGAmmo']/effect_group/passive_effect[@name='BlockDamage']/@value">10</set>
+			<append xpath="/items/item[@name='40mmGAmmo']/effect_group">
+				<display_value name="dExBlockDamage" value="10"/>
+				<display_value name="dExEntityDamage" value="730"/>
+			</append>
+			<append xpath="/items/item[@name='40mmGHEAmmo']/property[@class='Action1']">
+				<property class="Explosion">
+					<property name="BlockDamage" value="2500"/>
+					<property name="EntityDamage" value="420"/>
+					<property name="ParticleIndex" value="5"/>
+					<property name="RadiusBlocks" value="5"/>
+					<property name="RadiusEntities" value="5"/>
+					<property class="DamageBonus">
+						<property name="wood" value="2"/>
+						<property name="water" value="0"/>
+					</property>
+				</property>
+			</append>
+			<set xpath="/items/item[@name='40mmGHEAmmo']/effect_group/passive_effect[@name='EntityDamage']/@value">20</set>
+			<set xpath="/items/item[@name='40mmGHEAmmo']/effect_group/passive_effect[@name='BlockDamage']/@value">100</set>
+			<append xpath="/items/item[@name='40mmGHEAmmo']/effect_group">
+				<display_value name="dExBlockDamage" value="2500"/>
+				<display_value name="dExEntityDamage" value="420"/>
+			</append>
+
+			<!-- Launcher quality now raises blast damage by the same amounts it raises direct damage -->
+			<append xpath="/items/item[@name='gunT0GrenadeLauncher']/effect_group[@name='gunT0GrenadeLauncher']">
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+			</append>
+			<append xpath="/items/item[@name='gunT1GrenadeLauncher']/effect_group[@name='gunT1GrenadeLauncher']">
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+			</append>
+			<append xpath="/items/item[@name='gunT3GrenadeLauncher']/effect_group[@name='gunT3GrenadeLauncher']">
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value="-.08,.08" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value=".15,1.65" tier="2,12" tags="perkDemolitionsExpert"/>
+			</append>
+
+			<!-- The blast itself gives Explosives XP now, so drop the direct hit XP that stood in for it -->
+			<remove xpath="/items/item[@name='gunT0GrenadeLauncher']/effect_group[@name='Action Skills']"/>
+			<remove xpath="/items/item[@name='gunT1GrenadeLauncher']/effect_group[@name='Action Skills']"/>
+			<remove xpath="/items/item[@name='gunT3GrenadeLauncher']/effect_group[@name='Action Skills']"/>
+	<!-- ===== end of 40mm Fix ===== -->
 </configs>

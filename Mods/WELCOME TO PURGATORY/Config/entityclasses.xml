@@ -8836,4 +8836,38 @@
 
 
 
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<append xpath="/entity_classes/entity_class[@name='playerMale']">
+		<effect_group name="Action Skills">
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_MiningTools_Lvl" tags="perkASMiningTools"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Blunt_Lvl" tags="perkASBlunt"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Bladed_Lvl" tags="perkASBladed"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Electric_Lvl" tags="perkASElectric"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Turret_Lvl" tags="perkASTurret"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Javelin_Lvl" tags="perkASJavelin"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Brawler_Lvl" tags="perkASBrawler"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Archery_Lvl" tags="perkASArchery"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Pistols_Lvl" tags="perkASPistols"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Shotguns_Lvl" tags="perkASShotguns"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Rifles_Lvl" tags="perkASRifles"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Automatics_Lvl" tags="perkASAutomatics"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Explosives_Lvl" tags="perkASExplosives"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Swimming_Lvl" tags="perkASSwimming"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Movement_Lvl" tags="perkASMovement"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Construction_Lvl" tags="perkASConstruction"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Medical_Lvl" tags="perkASMedical"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Eating_Lvl" tags="perkASEating"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Farming_Lvl" tags="perkASFarming"/>
+				<passive_effect name="HarvestCount" operation="perc_add" value="@.AS_FarmCrop" tags="cropHarvest,wildCropsHarvest"/>
+				<passive_effect name="HarvestCount" operation="base_add" value="@.AS_FarmSeed" tags="farmerBonusSeed"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Butchering_Lvl" tags="perkASButchering"/>
+				<passive_effect name="HarvestCount" operation="perc_add" value="@.AS_ButcherCut" tags="butcherHarvest"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Cooking_Lvl" tags="perkASCooking"/>
+				<passive_effect name="PerkLevel" operation="base_add" value="@AS_Salvage_Lvl" tags="perkASSalvage"/>
+				<passive_effect name="HarvestCount" operation="perc_add" value="@.AS_SalvageCut" tags="salvageHarvest,perkJunkMiner"/>
+		</effect_group>
+	</append>
+	<!-- ===== end of Action Skills ===== -->
 </configs>

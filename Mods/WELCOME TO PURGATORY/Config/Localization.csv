@@ -1631,3 +1631,44 @@ lblCategoryGemSynthesizing,Gem Synthesizing
 resourcePlatinumNugget,Platinum Nugget
 statFireResistance,Fire Resistance
 statLightningResistance,Lightning Resistance
+perkASMiningToolsDesc,+1% Block Damage and Resource Gain\n+0.2% Stamina Reduction\nper level
+perkASArcheryDesc,+0.2% Damage\n+0.3% Accuracy and Reload Speed\nper level
+perkASBluntDesc,+0.2% Damage and Stamina Reduction\nper level
+perkASBladedDesc,+0.2% Damage and Stamina Reduction\nper level
+perkASElectricDesc,+0.2% Damage and Stamina Reduction\nper level
+perkASJavelinDesc,+0.2% Damage and Stamina Reduction\nper level
+perkASBrawlerDesc,+0.2% Damage and Stamina Reduction\nper level
+perkASTurretDesc,"+0.2% Damage\n+0.3% Accuracy, Reload Speed, and Recoil Reduction\nper level"
+perkASPistolsDesc,"+0.2% Damage\n+0.3% Accuracy, Reload Speed, and Recoil Reduction\nper level"
+perkASShotgunsDesc,"+0.2% Damage\n+0.3% Accuracy, Reload Speed, and Recoil Reduction\nper level"
+perkASRiflesDesc,"+0.2% Damage\n+0.3% Accuracy, Reload Speed, and Recoil Reduction\nper level"
+perkASAutomaticsDesc,"+0.2% Damage\n+0.3% Accuracy, Reload Speed, and Recoil Reduction\nper level"
+attactionskills,Action Skills
+attActionSkillsDesc,Action Skills level as you use them.
+attActionSkillsName,Attribute: Action Skills
+perkASExplosivesDesc,+0.2% Explosion Damage to Enemies and Blocks\n+0.3% Reload Speed and Weapon Handling\nper level
+perkASSwimmingDesc,Levels as you swim.\n+0.25% Swim Speed\n-0.33% Swim Stamina Use\n+0.3 Seconds of Breath\nper level
+perkStrongSwimmerName,Strong Swimmer
+perkStrongSwimmerDesc,"Swim faster, tire less and hold your breath longer.\nStacks with the Swimming action skill."
+perkStrongSwimmerRank1Desc,Paddler
+perkStrongSwimmerRank1LongDesc,"Swim 8% faster, use 7% less stamina while swimming and hold your breath 10 seconds longer."
+perkStrongSwimmerRank2Desc,Swimmer
+perkStrongSwimmerRank2LongDesc,"Swim 16% faster, use 13% less stamina while swimming and hold your breath 20 seconds longer."
+perkStrongSwimmerRank3Desc,Lifeguard
+perkStrongSwimmerRank3LongDesc,"Swim 24% faster, use 20% less stamina while swimming and hold your breath 30 seconds longer."
+perkStrongSwimmerRank4Desc,Free Diver
+perkStrongSwimmerRank4LongDesc,"Swim 32% faster, use 27% less stamina while swimming and hold your breath 40 seconds longer."
+perkStrongSwimmerRank5Desc,Sea Legend
+perkStrongSwimmerRank5LongDesc,"Swim 40% faster, use 33% less stamina while swimming and hold your breath 50 seconds longer."
+perkASMovementDesc,"Levels as you walk, run and jump.\n+0.1% Walk and Run Speed, and Jump Strength\n-0.25% Stamina Used Running and Jumping\n-0.1% Fall Impact\n+0.25 Max Stamina\nper level\n+1 Unencumbered Slot every 20 levels"
+perkASConstructionDesc,"Levels as you place, upgrade and repair blocks.\n-0.25% Block Upgrade and Repair Materials\n-0.25% Building Tool Stamina Use and Wear\nper level"
+perkASMedicalDesc,"Levels as you use bandages, first aid kits, splints and medicine.\n+0.25% Healing from Medical Items\n+0.25% Infection Resistance\nper level"
+perkASEatingDesc,"Levels as you eat and drink. Bigger meals give more.\n+0.25% Food, Water, Health and Stamina from Meals\n+0.25% Food Poisoning Resistance\nper level"
+perkASFarmingDesc,Levels as you harvest crops and wild plants and plant seeds.\n+0.5% Chance of an Extra Helping from each Plant\n+0.25% Chance of a Bonus Seed from your own Crops\nper level
+perkASButcheringDesc,"Levels as you butcher animals and zombies.\nAnimals give more.\n+0.5% Chance of Double Meat, Hide, Bone and Fat from each Cut\nper level"
+perkASCookingDesc,Levels as you cook food and drinks. Dishes with more ingredients give more.\nCampfire and stove dishes count when you open it to collect them.\n+0.25% Cooking Speed (less time)\n+0.25% Chance of a Double Batch\nper level
+perkASSalvageDesc,"Levels as you take apart cars, appliances and machines with a wrench, ratchet or impact driver.\n+0.5% Salvage Tool Block Damage\n+0.5% Chance of Double Parts from each Hit\n+0.25% Less Wear on Salvage Tools\nper level"
+WorkingStoveDesc,"An electric stove for cooking. It burns no wood.\n\nUse a Wire Tool to connect it to a generator bank, battery bank or solar bank. It only cooks while it has power.\n\nUses 20 watts."
+poweredStoveNoPower,No power. Connect it with a Wire Tool.
+stovePowerOutlet,Stove Power Outlet (old)
+stovePowerOutletDesc,"No longer needed, the stove is wired directly now. Works as a plain wire relay."

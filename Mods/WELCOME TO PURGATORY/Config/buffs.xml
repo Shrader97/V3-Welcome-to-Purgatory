@@ -3387,4 +3387,86 @@
 		
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<!-- buffStatusCheck01 is always on the player and updates every 2 seconds -->
+	<append xpath="/buffs/buff[@name='buffStatusCheck01']">
+		<effect_group name="AS Swimming XP">
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_XP" operation="add" value="20">
+				<requirement name="EntityHasMovementTag" tags="swimming"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_XP" operation="add" value="30">
+				<requirement name="EntityHasMovementTag" tags="swimmingRun"/>
+			</triggered_effect>
+		</effect_group>
+		<effect_group name="AS Swimming Lvl Increase">
+			<requirement name="CVarCompare" cvar="AS_Swimming_Lvl" operation="LT" value="200"/>
+			<requirement name="CVarCompare" cvar="AS_Swimming_LvlNextTotal" operation="GT" value="0"/>
+			<requirement name="CVarCompare" cvar="AS_Swimming_XP" operation="GTE" value="@AS_Swimming_LvlNextTotal"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_LvlNextTotal" operation="add" value="@AS_Swimming_LvlNextAdd"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_Lvl" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Swimming_LvlKnown" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ShowToolbeltMessage" message="Swimming level increased"/>
+		</effect_group>
+		<effect_group name="AS Movement XP">
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_XP" operation="add" value="4">
+				<requirement name="EntityHasMovementTag" tags="walking"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_XP" operation="add" value="10">
+				<requirement name="EntityHasMovementTag" tags="running"/>
+			</triggered_effect>
+		</effect_group>
+		<effect_group name="AS Movement Lvl Increase">
+			<requirement name="CVarCompare" cvar="AS_Movement_Lvl" operation="LT" value="200"/>
+			<requirement name="CVarCompare" cvar="AS_Movement_LvlNextTotal" operation="GT" value="0"/>
+			<requirement name="CVarCompare" cvar="AS_Movement_XP" operation="GTE" value="@AS_Movement_LvlNextTotal"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_LvlNextTotal" operation="add" value="@AS_Movement_LvlNextAdd"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_Lvl" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Movement_LvlKnown" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ShowToolbeltMessage" message="Movement level increased"/>
+		</effect_group>
+		<effect_group name="AS Medical Lvl Increase">
+			<requirement name="CVarCompare" cvar="AS_Medical_Lvl" operation="LT" value="200"/>
+			<requirement name="CVarCompare" cvar="AS_Medical_LvlNextTotal" operation="GT" value="0"/>
+			<requirement name="CVarCompare" cvar="AS_Medical_XP" operation="GTE" value="@AS_Medical_LvlNextTotal"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Medical_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Medical_LvlNextTotal" operation="add" value="@AS_Medical_LvlNextAdd"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Medical_Lvl" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Medical_LvlKnown" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ShowToolbeltMessage" message="Medical level increased"/>
+		</effect_group>
+		<effect_group name="AS Eating Lvl Increase">
+			<requirement name="CVarCompare" cvar="AS_Eating_Lvl" operation="LT" value="200"/>
+			<requirement name="CVarCompare" cvar="AS_Eating_LvlNextTotal" operation="GT" value="0"/>
+			<requirement name="CVarCompare" cvar="AS_Eating_XP" operation="GTE" value="@AS_Eating_LvlNextTotal"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Eating_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Eating_LvlNextTotal" operation="add" value="@AS_Eating_LvlNextAdd"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Eating_Lvl" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Eating_LvlKnown" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ShowToolbeltMessage" message="Healthy Eating level increased"/>
+		</effect_group>
+		<effect_group name="AS Cooking Lvl Increase">
+			<requirement name="CVarCompare" cvar="AS_Cooking_Lvl" operation="LT" value="200"/>
+			<requirement name="CVarCompare" cvar="AS_Cooking_LvlNextTotal" operation="GT" value="0"/>
+			<requirement name="CVarCompare" cvar="AS_Cooking_XP" operation="GTE" value="@AS_Cooking_LvlNextTotal"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Cooking_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Cooking_LvlNextTotal" operation="add" value="@AS_Cooking_LvlNextAdd"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Cooking_Lvl" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="AS_Cooking_LvlKnown" operation="add" value="1"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ShowToolbeltMessage" message="Cooking level increased"/>
+		</effect_group>
+	</append>
+
+	<!-- Breath. The game counts this timer down twice before you drown, so 0.15 here is 0.3 seconds per level.
+	     Goes right after the game works out its own value and before it starts the drowning countdown -->
+	<insertAfter xpath="/buffs/buff[@name='buffStatusCheck01']/effect_group/triggered_effect[@cvar='$DrowningTimerMax' and @operation='add']">
+		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".AS_SwimBreath" operation="set" value="@AS_Swimming_LvlKnown"/>
+		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".AS_SwimBreath" operation="multiply" value="0.15"/>
+		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$DrowningTimerMax" operation="add" value="@.AS_SwimBreath"/>
+		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$DrowningTimerMax" operation="add" value="@$strongSwimmerBreath"/>
+	</insertAfter>
+	<!-- ===== end of Action Skills ===== -->
 </configs>

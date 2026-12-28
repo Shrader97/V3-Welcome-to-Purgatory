@@ -458,4 +458,24 @@
 
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<!-- The game's own tabs fill all 8 slots in the skills window. Action Skills needs a 9th -->
+	<set xpath="/windows/window[@name='windowSkillList']//grid[@name='categories']/@cols">9</set>
+
+	<set xpath="/windows/window[@name='windowSkillPerkInfo']/@hidden_entries_with_paging">0</set>
+	<set xpath="/windows/window[@name='windowSkillPerkInfo']/rect/rect[@name='pagerBox']/@pos">3,-678</set>
+
+	<!-- Bigger progress bar in the panel on the right when an action skill is selected -->
+	<append xpath="/windows/window[@name='windowSkillPerkInfo']//rect[@name='detailsBox']">
+		<rect name="asProgress" depth="2" pos="10,-116" width="626" height="56" visible="{as_show}">
+			<label depth="3" name="asNext" pos="0,-2" width="300" height="26" font_size="22" text="{as_next}"/>
+			<label depth="3" name="asXP" pos="626,-2" width="320" height="26" font_size="22" pivot="topright" justify="right" text="{as_xp}"/>
+			<sprite depth="3" name="asBarBack" pos="0,-30" width="626" height="20" sprite="menu_empty" color="0,0,0,255" type="sliced"/>
+			<sprite depth="4" name="asBar" pos="2,-32" width="622" height="16" sprite="menu_empty" color="0,180,0,255" type="filled" fill="{as_fill}" filldirection="horizontal"/>
+			<label depth="5" name="asLeft" pos="313,-40" width="300" height="20" font_size="16" pivot="center" justify="center" effect="outline" text="{as_left}"/>
+		</rect>
+	</append>
+	<!-- ===== end of Action Skills ===== -->
 </configs>

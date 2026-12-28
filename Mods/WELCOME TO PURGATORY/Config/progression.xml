@@ -1180,4 +1180,846 @@
 
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<append xpath="/progression/attributes">
+		<attribute name="attActionSkills" name_key="attActionSkillsName" desc_key="attActionSkillsDesc" max_level="1" icon="ui_game_symbol_resource">
+			
+			<effect_group name="Action Skills Lvl 0 Set">
+				<requirement name="CVarCompare" cvar="AS_MiningTools_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Blunt_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Bladed_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Electric_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Turret_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Javelin_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Brawler_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Archery_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Pistols_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Shotguns_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Rifles_XP" operation="Equals" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Automatics_XP" operation="Equals" value="0"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_MiningTools_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_MiningTools_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Blunt_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Blunt_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Bladed_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Bladed_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Electric_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Electric_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Turret_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Turret_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Javelin_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Javelin_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Brawler_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Brawler_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Archery_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Archery_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Pistols_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Pistols_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Shotguns_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Shotguns_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Rifles_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Rifles_LvlNextTotal" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Automatics_LvlNextAdd" operation="set" value="500"/>
+					<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Automatics_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>		
+			
+			<effect_group name="Action Skills Explosives Set">
+				<!-- Separate from the group above so characters that already have XP in other skills get it too -->
+				<requirement name="CVarCompare" cvar="AS_Explosives_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Swimming Set">
+				<requirement name="CVarCompare" cvar="AS_Swimming_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Swimming_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Swimming_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Movement Set">
+				<requirement name="CVarCompare" cvar="AS_Movement_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Movement_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Movement_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Construction Set">
+				<requirement name="CVarCompare" cvar="AS_Construction_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Construction_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Construction_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Medical Set">
+				<requirement name="CVarCompare" cvar="AS_Medical_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Medical_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Medical_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Eating Set">
+				<requirement name="CVarCompare" cvar="AS_Eating_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Eating_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Eating_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Farming Set">
+				<requirement name="CVarCompare" cvar="AS_Farming_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Farming_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Farming_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Butchering Set">
+				<requirement name="CVarCompare" cvar="AS_Butchering_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Butchering_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Butchering_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Cooking Set">
+				<requirement name="CVarCompare" cvar="AS_Cooking_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Cooking_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Cooking_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+			<effect_group name="Action Skills Salvage Set">
+				<requirement name="CVarCompare" cvar="AS_Salvage_LvlNextTotal" operation="Equals" value="0"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_XP_Mult" operation="set" value="1.03"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Salvage_LvlNextAdd" operation="set" value="500"/>
+				<triggered_effect trigger="onSelfEnteredGame" action="ModifyCVar" cvar="AS_Salvage_LvlNextTotal" operation="set" value="500"/>
+			</effect_group>
+		</attribute>
+	</append>
+	
+	<append xpath="/progression/skills">
+		<skill name="skillASTools" parent="attActionSkills" name_key="Tools" desc_key="Tools" icon="ui_game_symbol_resource"><effect_group/></skill>
+		<skill name="skillASWeapons" parent="attActionSkills" name_key="Weapons" desc_key="Weapons" icon="ui_game_symbol_marksmanship"><effect_group/></skill>
+		<skill name="skillASMovement" parent="attActionSkills" name_key="Fitness" desc_key="Fitness" icon="ui_game_symbol_run"><effect_group/></skill>
+		<skill name="skillASSurvival" parent="attActionSkills" name_key="Survival" desc_key="Survival" icon="ui_game_symbol_healing_factor"><effect_group/></skill>
+	</append>
+	
+	<append xpath="/progression/perks">
+		<!-- Tools -->
+		<perk name="perkASMiningTools" parent="skillASTools" max_level="200" base_skill_point_cost="1" name_key="Mining Tools" desc_key="perkASMiningToolsDesc" icon="ui_game_symbol_mining">
+			<effect_group>
+				<passive_effect name="BlockDamage" operation="perc_add" value="0.02,2" level="1,200"/>
+				<passive_effect name="HarvestCount" operation="perc_add" value="0.02,2" level="1,200" tags="oreWoodHarvest"/>
+				<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Mining Tools Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_MiningTools_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_MiningTools_XP" operation="GTE" value="@AS_MiningTools_LvlNextTotal"/>
+					<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_LvlNextTotal" operation="add" value="@AS_MiningTools_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_MiningTools_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfHarvestBlock" action="ShowToolbeltMessage" message="Mining Tools level increased"/>
+			</effect_group>
+			<effect_group name="AS MiningTools Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASMiningTools" operation="GT" value="@AS_MiningTools_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_MiningTools_XP" operation="add" value="@AS_MiningTools_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_MiningTools_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_MiningTools_LvlNextTotal" operation="add" value="@AS_MiningTools_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_MiningTools_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_MiningTools_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Mining Tools level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASSalvage" parent="skillASTools" max_level="200" base_skill_point_cost="1" name_key="Salvage Operations" desc_key="perkASSalvageDesc" icon="ui_game_symbol_wrench">
+			<effect_group>
+				<passive_effect name="BlockDamage" operation="perc_add" value="0.005,1" level="1,200" tags="perkSalvageOperations"/>
+				<passive_effect name="DegradationPerUse" operation="perc_add" value="-0.0025,-0.5" level="1,200" tags="perkSalvageOperations"/>
+			</effect_group>
+			<!-- .AS_SalvageHit is 1 when the hit is on something with salvage in it (ActionSkillsConstruction.dll, Source/SalvageSkill.cs).
+			     The roll for a double haul is used by the HarvestCount line in entityclasses.xml -->
+			<effect_group name="AS Salvage Harvest">
+				<requirement name="HoldingItemHasTags" tags="salvageTool"/>
+				<requirement name="CVarCompare" cvar=".AS_SalvageHit" operation="Equals" value="1"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Salvage_XP" operation="add" value="12"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_SalvageChance" operation="set" value="@AS_Salvage_LvlKnown"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_SalvageChance" operation="multiply" value="0.5"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_SalvageRoll" operation="set" value="randomint(1,100)"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_SalvageCut" operation="set" value="1"><requirement name="CVarCompare" cvar=".AS_SalvageRoll" operation="LTE" value="@.AS_SalvageChance"/></triggered_effect>
+			</effect_group>
+			<effect_group name="AS Salvage Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Salvage_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Salvage_LvlNextTotal" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Salvage_XP" operation="GTE" value="@AS_Salvage_LvlNextTotal"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Salvage_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Salvage_LvlNextTotal" operation="add" value="@AS_Salvage_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Salvage_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Salvage_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ShowToolbeltMessage" message="Salvage Operations level increased"/>
+			</effect_group>
+			<effect_group name="AS Salvage Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASSalvage" operation="GT" value="@AS_Salvage_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Salvage_XP" operation="add" value="@AS_Salvage_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Salvage_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Salvage_LvlNextTotal" operation="add" value="@AS_Salvage_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Salvage_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Salvage_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Salvage Operations level increased"/>
+			</effect_group>
+		</perk>
+		
+		<!-- Weapons -->
+		<perk name="perkASBlunt" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Blunt Weapons" desc_key="perkASBluntDesc" icon="ui_game_symbol_sledge">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="blunt"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Blunt Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Blunt_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Blunt_XP" operation="GTE" value="@AS_Blunt_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="blunt"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Blunt_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Blunt_LvlNextTotal" operation="add" value="@AS_Blunt_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Blunt_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Blunt_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Blunt Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Blunt Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASBlunt" operation="GT" value="@AS_Blunt_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Blunt_XP" operation="add" value="@AS_Blunt_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Blunt_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Blunt_LvlNextTotal" operation="add" value="@AS_Blunt_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Blunt_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Blunt_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Blunt Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASBladed" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Bladed Weapons" desc_key="perkASBladedDesc" icon="ui_game_symbol_deep_cuts">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkDeepCuts"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Bladed Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Bladed_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Bladed_XP" operation="GTE" value="@AS_Bladed_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkDeepCuts"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Bladed_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Bladed_LvlNextTotal" operation="add" value="@AS_Bladed_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Bladed_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Bladed_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Bladed Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Bladed Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASBladed" operation="GT" value="@AS_Bladed_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Bladed_XP" operation="add" value="@AS_Bladed_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Bladed_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Bladed_LvlNextTotal" operation="add" value="@AS_Bladed_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Bladed_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Bladed_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Bladed Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASElectric" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Electric Weapons" desc_key="perkASElectricDesc" icon="ui_game_symbol_electric_power">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkElectrocutioner"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Electric Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Electric_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Electric_XP" operation="GTE" value="@AS_Electric_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkElectrocutioner"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Electric_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Electric_LvlNextTotal" operation="add" value="@AS_Electric_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Electric_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Electric_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Electric Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Electric Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASElectric" operation="GT" value="@AS_Electric_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Electric_XP" operation="add" value="@AS_Electric_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Electric_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Electric_LvlNextTotal" operation="add" value="@AS_Electric_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Electric_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Electric_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Electric Weapons level increased"/>
+			</effect_group>
+		</perk>
+		
+		<perk name="perkASTurret" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Turret Weapons" desc_key="perkASTurretDesc" icon="ui_game_symbol_electric_turret">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkTurrets"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="IncrementalSpreadMultiplier" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Turret Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Turret_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Turret_XP" operation="GTE" value="@AS_Turret_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkTurrets"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Turret_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Turret_LvlNextTotal" operation="add" value="@AS_Turret_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Turret_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Turret_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Turret Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Turret Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASTurret" operation="GT" value="@AS_Turret_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Turret_XP" operation="add" value="@AS_Turret_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Turret_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Turret_LvlNextTotal" operation="add" value="@AS_Turret_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Turret_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Turret_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Turret Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASJavelin" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Javelin Weapons" desc_key="perkASJavelinDesc" icon="ui_game_symbol_spear">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkJavelinMaster"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Javelin Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Javelin_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Javelin_XP" operation="GTE" value="@AS_Javelin_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkJavelinMaster"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Javelin_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Javelin_LvlNextTotal" operation="add" value="@AS_Javelin_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Javelin_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Javelin_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Javelin Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Javelin Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASJavelin" operation="GT" value="@AS_Javelin_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Javelin_XP" operation="add" value="@AS_Javelin_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Javelin_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Javelin_LvlNextTotal" operation="add" value="@AS_Javelin_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Javelin_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Javelin_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Javelin Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASBrawler" parent="skillASWeapons" max_level="200" base_skill_point_cost="0" name_key="Fist Weapons" desc_key="perkASBrawlerDesc" icon="ui_game_symbol_boxer">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkBrawler"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="StaminaLoss" operation="perc_subtract" value="0.004,0.4" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Brawler Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Brawler_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Brawler_XP" operation="GTE" value="@AS_Brawler_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkBrawler"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Brawler_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Brawler_LvlNextTotal" operation="add" value="@AS_Brawler_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Brawler_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Brawler_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Fist Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Brawler Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASBrawler" operation="GT" value="@AS_Brawler_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Brawler_XP" operation="add" value="@AS_Brawler_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Brawler_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Brawler_LvlNextTotal" operation="add" value="@AS_Brawler_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Brawler_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Brawler_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Fist Weapons level increased"/>
+			</effect_group>
+		</perk>
+		
+		<perk name="perkASArchery" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Archery Weapons" desc_key="perkASArcheryDesc" icon="ui_game_symbol_archery">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkArchery"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Archery Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Archery_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Archery_XP" operation="GTE" value="@AS_Archery_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkArchery"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Archery_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Archery_LvlNextTotal" operation="add" value="@AS_Archery_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Archery_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Archery_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Archery Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Archery Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASArchery" operation="GT" value="@AS_Archery_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Archery_XP" operation="add" value="@AS_Archery_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Archery_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Archery_LvlNextTotal" operation="add" value="@AS_Archery_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Archery_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Archery_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Archery Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASPistols" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Pistol Weapons" desc_key="perkASPistolsDesc" icon="ui_game_symbol_gunslinger">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkGunslinger"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="IncrementalSpreadMultiplier" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Pistols Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Pistols_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Pistols_XP" operation="GTE" value="@AS_Pistols_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkGunslinger"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Pistols_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Pistols_LvlNextTotal" operation="add" value="@AS_Pistols_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Pistols_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Pistols_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Pistol Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Pistols Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASPistols" operation="GT" value="@AS_Pistols_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Pistols_XP" operation="add" value="@AS_Pistols_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Pistols_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Pistols_LvlNextTotal" operation="add" value="@AS_Pistols_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Pistols_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Pistols_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Pistol Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASShotguns" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Shotgun Weapons" desc_key="perkASShotgunsDesc" icon="ui_game_symbol_shotgun">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkBoomstick"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="IncrementalSpreadMultiplier" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Shotguns Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Shotguns_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Shotguns_XP" operation="GTE" value="@AS_Shotguns_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkBoomstick"/>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_LvlNextTotal" operation="add" value="@AS_Shotguns_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Shotguns_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfKilledOther" action="ShowToolbeltMessage" message="Shotgun Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Shotguns Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASShotguns" operation="GT" value="@AS_Shotguns_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Shotguns_XP" operation="add" value="@AS_Shotguns_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Shotguns_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Shotguns_LvlNextTotal" operation="add" value="@AS_Shotguns_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Shotguns_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Shotguns_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Shotgun Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASRifles" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Rifle Weapons" desc_key="perkASRiflesDesc" icon="ui_game_symbol_map_cursor">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkDeadEye"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.003,0.3" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="IncrementalSpreadMultiplier" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Rifles Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Rifles_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Rifles_XP" operation="GTE" value="@AS_Rifles_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkDeadEye"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Rifles_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Rifles_LvlNextTotal" operation="add" value="@AS_Rifles_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Rifles_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Rifles_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Rifle Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Rifles Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASRifles" operation="GT" value="@AS_Rifles_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Rifles_XP" operation="add" value="@AS_Rifles_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Rifles_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Rifles_LvlNextTotal" operation="add" value="@AS_Rifles_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Rifles_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Rifles_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Rifle Weapons level increased"/>
+			</effect_group>
+		</perk>
+		<perk name="perkASAutomatics" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Automatic Weapons" desc_key="perkASAutomaticsDesc" icon="ui_game_symbol_rifle">
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="perkMachineGunner"/>
+					<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200"/>
+					<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesVertical" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="SpreadDegreesHorizontal" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesVerticalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMin" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="KickDegreesHorizontalMax" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="IncrementalSpreadMultiplier" operation="perc_subtract" value="0.006,0.6" level="1,200"/>
+					<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Automatics Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Automatics_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Automatics_XP" operation="GTE" value="@AS_Automatics_LvlNextTotal"/>
+				<requirement name="HoldingItemHasTags" tags="perkMachineGunner"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Automatics_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Automatics_LvlNextTotal" operation="add" value="@AS_Automatics_LvlNextAdd"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Automatics_Lvl" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Automatics_LvlKnown" operation="add" value="1"/>
+					<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Automatic Weapons level increased"/>
+			</effect_group>
+			<effect_group name="AS Automatics Lvl Bought">
+				<!-- The game sends this event for every perk bought, so only react when this skill went up -->
+				<requirement name="ProgressionLevel" progression_name="perkASAutomatics" operation="GT" value="@AS_Automatics_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Automatics_XP" operation="add" value="@AS_Automatics_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Automatics_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Automatics_LvlNextTotal" operation="add" value="@AS_Automatics_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Automatics_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Automatics_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Automatic Weapons level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASExplosives" parent="skillASWeapons" max_level="200" base_skill_point_cost="1" name_key="Explosives" desc_key="perkASExplosivesDesc" icon="ui_game_symbol_explosion">
+			<effect_group>
+				<!-- Matched by item tag, not by held item: a grenade has already left your hand when it goes off -->
+				<passive_effect name="EntityDamage" operation="perc_add" value="0.004,0.4" level="1,200" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionEntityDamage" operation="perc_add" value="0.004,0.4" level="1,200" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ExplosionBlockDamage" operation="perc_add" value="0.004,0.4" level="1,200" tags="perkDemolitionsExpert"/>
+				<passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="0.006,0.6" level="1,200" tags="perkDemolitionsExpert"/>
+				<passive_effect name="WeaponHandling" operation="perc_add" value="0.006,0.6" level="1,200" tags="perkDemolitionsExpert"/>
+			</effect_group>
+			<effect_group name="AS Explosives XP">
+				<!-- Hit without blast damage (molotov, acid grenade), hit with blast damage, kill. Players never give XP, yourself included -->
+				<requirement name="ItemHasTags" tags="perkDemolitionsExpert"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="8">
+					<requirement name="!EntityTagCompare" target="other" tags="player"/>
+					<requirement name="StatCompareCurrent" target="other" stat="health" operation="GT" value="0"/>
+				</triggered_effect>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="15">
+					<requirement name="!EntityTagCompare" target="other" tags="player"/>
+				</triggered_effect>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="60">
+					<requirement name="!EntityTagCompare" target="other" tags="player"/>
+				</triggered_effect>
+			</effect_group>
+			<effect_group name="AS Explosives Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Explosives_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Explosives_LvlNextTotal" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Explosives_XP" operation="GTE" value="@AS_Explosives_LvlNextTotal"/>
+				<requirement name="ItemHasTags" tags="perkDemolitionsExpert"/>
+				<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Explosives_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfDamagedOther" action="ShowToolbeltMessage" message="Explosives level increased"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ModifyCVar" cvar="AS_Explosives_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ModifyCVar" cvar="AS_Explosives_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfExplosionAttackedOther" action="ShowToolbeltMessage" message="Explosives level increased"/>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ModifyCVar" cvar="AS_Explosives_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ModifyCVar" cvar="AS_Explosives_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfExplosionDamagedOther" action="ShowToolbeltMessage" message="Explosives level increased"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Explosives_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="AS_Explosives_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ShowToolbeltMessage" message="Explosives level increased"/>
+			</effect_group>
+			<effect_group name="AS Explosives Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASExplosives" operation="GT" value="@AS_Explosives_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Explosives_XP" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Explosives_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Explosives_LvlNextTotal" operation="add" value="@AS_Explosives_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Explosives_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Explosives_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Explosives level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASSwimming" parent="skillASMovement" max_level="200" base_skill_point_cost="1" name_key="Swimming" desc_key="perkASSwimmingDesc" icon="ui_game_symbol_water">
+			<!-- XP, level ups and breath are in buffs.xml, because the game has no repeating swim event to use here -->
+			<effect_group>
+				<!-- The game asks for swim speed without a movement tag, so these check the movement as a requirement -->
+				<requirement name="EntityHasMovementTag" tags="swimming,swimmingRun"/>
+				<passive_effect name="WalkSpeed" operation="perc_add" value="0.0025,0.5" level="1,200"/>
+				<passive_effect name="RunSpeed" operation="perc_add" value="0.0025,0.5" level="1,200"/>
+			</effect_group>
+			<effect_group>
+				<!-- Cancels up to two thirds of the drain set on playerMale: 15% of regen swimming, 90% sprint swimming -->
+				<passive_effect name="StaminaChangeOT" operation="perc_add" value="0.0005,0.1" level="1,200" tags="swimming"/>
+				<passive_effect name="StaminaChangeOT" operation="perc_add" value="0.003,0.6" level="1,200" tags="swimmingRun"/>
+			</effect_group>
+			<effect_group name="AS Swimming Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASSwimming" operation="GT" value="@AS_Swimming_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Swimming_XP" operation="add" value="@AS_Swimming_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Swimming_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Swimming_LvlNextTotal" operation="add" value="@AS_Swimming_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Swimming_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Swimming_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Swimming level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASMovement" parent="skillASMovement" max_level="200" base_skill_point_cost="1" name_key="Movement" desc_key="perkASMovementDesc" icon="ui_game_symbol_run">
+			<!-- Walking and running XP and the level ups are in buffs.xml, on the player's 2 second update -->
+			<effect_group>
+				<requirement name="!EntityHasMovementTag" tags="swimming,swimmingRun,floating"/>
+				<passive_effect name="WalkSpeed" operation="perc_add" value="0.001,0.2" level="1,200"/>
+				<passive_effect name="RunSpeed" operation="perc_add" value="0.001,0.2" level="1,200"/>
+			</effect_group>
+			<effect_group>
+				<passive_effect name="JumpStrength" operation="perc_add" value="0.001,0.2" level="1,200"/>
+				<!-- Softer landings, so the higher jump never hurts more than a normal one -->
+				<passive_effect name="FallDamageReduction" operation="perc_add" value="-0.001,-0.2" level="1,200"/>
+				<passive_effect name="StaminaLoss" operation="perc_add" value="-0.0025,-0.5" level="1,200" tags="jumping"/>
+				<!-- Running drain on playerMale is 45% of regen. This cancels up to half of it -->
+				<passive_effect name="StaminaChangeOT" operation="perc_add" value="0.001125,0.225" level="1,200" tags="running"/>
+				<passive_effect name="StaminaMax" operation="base_add" value="0.25,50" level="1,200"/>
+				<passive_effect name="CarryCapacity" operation="base_add" value="0.0501,10.02" level="1,200"/>
+			</effect_group>
+			<effect_group name="AS Movement XP">
+				<triggered_effect trigger="onSelfJump" action="ModifyCVar" cvar="AS_Movement_XP" operation="add" value="5"/>
+			</effect_group>
+			<effect_group name="AS Movement Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASMovement" operation="GT" value="@AS_Movement_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Movement_XP" operation="add" value="@AS_Movement_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Movement_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Movement_LvlNextTotal" operation="add" value="@AS_Movement_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Movement_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Movement_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Movement level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASConstruction" parent="skillASTools" max_level="200" base_skill_point_cost="1" name_key="Construction" desc_key="perkASConstructionDesc" icon="ui_game_symbol_hammer">
+			<!-- Upgrade and repair costs, and wear from repairing, are done by ActionSkillsConstruction.dll, because the game fixes them in code -->
+			<effect_group>
+				<requirement name="HoldingItemHasTags" tags="repairTool"/>
+				<passive_effect name="StaminaLoss" operation="perc_add" value="-0.0025,-0.5" level="1,200"/>
+				<passive_effect name="DegradationPerUse" operation="perc_add" value="-0.0025,-0.5" level="1,200" tags="repairTool"/>
+			</effect_group>
+			<effect_group name="AS Construction XP">
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Construction_XP" operation="add" value="5"><requirement name="!BlockHasTags" tags="seedSkill,seedMulti,asSeed"/></triggered_effect>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ModifyCVar" cvar="AS_Construction_XP" operation="add" value="20"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ModifyCVar" cvar="AS_Construction_XP" operation="add" value="8"/>
+			</effect_group>
+			<effect_group name="AS Construction Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Construction_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Construction_LvlNextTotal" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Construction_XP" operation="GTE" value="@AS_Construction_LvlNextTotal"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextTotal" operation="add" value="@AS_Construction_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Construction_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Construction_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ShowToolbeltMessage" message="Construction level increased"/>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextTotal" operation="add" value="@AS_Construction_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ModifyCVar" cvar="AS_Construction_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ModifyCVar" cvar="AS_Construction_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfUpgradedBlock" action="ShowToolbeltMessage" message="Construction level increased"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ModifyCVar" cvar="AS_Construction_LvlNextTotal" operation="add" value="@AS_Construction_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ModifyCVar" cvar="AS_Construction_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ModifyCVar" cvar="AS_Construction_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfRepairBlock" action="ShowToolbeltMessage" message="Construction level increased"/>
+			</effect_group>
+			<effect_group name="AS Construction Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASConstruction" operation="GT" value="@AS_Construction_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Construction_XP" operation="add" value="@AS_Construction_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Construction_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Construction_LvlNextTotal" operation="add" value="@AS_Construction_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Construction_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Construction_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Construction level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASMedical" parent="skillASSurvival" max_level="200" base_skill_point_cost="1" name_key="Medical" desc_key="perkASMedicalDesc" icon="ui_game_symbol_medical">
+			<!-- Healing items. XP and the bigger amounts are added to each item in items.xml, level ups are in buffs.xml -->
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value="0.0025,0.5" level="1,200" tags="buffInfectionCatch"/>
+			</effect_group>
+			<effect_group name="AS Medical Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASMedical" operation="GT" value="@AS_Medical_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Medical_XP" operation="add" value="@AS_Medical_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Medical_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Medical_LvlNextTotal" operation="add" value="@AS_Medical_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Medical_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Medical_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Medical level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASEating" parent="skillASSurvival" max_level="200" base_skill_point_cost="1" name_key="Healthy Eating" desc_key="perkASEatingDesc" icon="ui_game_symbol_fork">
+			<!-- Food and drink. XP and the bigger amounts are added to each item in items.xml, level ups are in buffs.xml -->
+			<effect_group>
+				<passive_effect name="BuffResistance" operation="base_add" value="0.0025,0.5" level="1,200" tags="buffDysenteryCatchFood,buffDysenteryCatchDrink"/>
+			</effect_group>
+			<effect_group name="AS Eating Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASEating" operation="GT" value="@AS_Eating_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Eating_XP" operation="add" value="@AS_Eating_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Eating_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Eating_LvlNextTotal" operation="add" value="@AS_Eating_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Eating_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Eating_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Healthy Eating level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASCooking" parent="skillASSurvival" max_level="200" base_skill_point_cost="1" name_key="Cooking" desc_key="perkASCookingDesc" icon="ui_game_symbol_campfire">
+			<!-- XP, faster cooking and double batches are in ActionSkillsConstruction.dll (Source/CookingSkill.cs), level ups are in buffs.xml -->
+			<effect_group name="AS Cooking Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASCooking" operation="GT" value="@AS_Cooking_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Cooking_XP" operation="add" value="@AS_Cooking_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Cooking_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Cooking_LvlNextTotal" operation="add" value="@AS_Cooking_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Cooking_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Cooking_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Cooking level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASFarming" parent="skillASSurvival" max_level="200" base_skill_point_cost="1" name_key="Farming" desc_key="perkASFarmingDesc" icon="ui_game_symbol_crops">
+			<!-- The game rounds harvests down to whole items, so the bonus is a chance of a whole extra helping, rolled just before each plant drops its items.
+			     The two results are used by the HarvestCount lines in entityclasses.xml -->
+			<effect_group name="AS Farming Harvest">
+				<requirement name="BlockHasTags" tags="crops,cropHarvest,asCrop"/>
+				<requirement name="!BlockHasTags" tags="asDeadPlant"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Farming_XP" operation="add" value="40"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmCrop" operation="set" value="0"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmChance" operation="set" value="@AS_Farming_LvlKnown"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmChance" operation="multiply" value="0.5"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmRoll" operation="set" value="randomint(1,100)"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmCrop" operation="set" value="1"><requirement name="CVarCompare" cvar=".AS_FarmRoll" operation="LTE" value="@.AS_FarmChance"/></triggered_effect>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmSeed" operation="set" value="0"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmChance" operation="set" value="@AS_Farming_LvlKnown"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmChance" operation="multiply" value="0.25"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmRoll" operation="set" value="randomint(1,100)"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar=".AS_FarmSeed" operation="set" value="1"><requirement name="CVarCompare" cvar=".AS_FarmRoll" operation="LTE" value="@.AS_FarmChance"/></triggered_effect>
+			</effect_group>
+			<effect_group name="AS Farming Planting">
+				<requirement name="BlockHasTags" tags="seedSkill,seedMulti,asSeed"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Farming_XP" operation="add" value="20"/>
+			</effect_group>
+			<effect_group name="AS Farming Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Farming_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Farming_LvlNextTotal" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Farming_XP" operation="GTE" value="@AS_Farming_LvlNextTotal"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Farming_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Farming_LvlNextTotal" operation="add" value="@AS_Farming_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Farming_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ModifyCVar" cvar="AS_Farming_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestBlock" action="ShowToolbeltMessage" message="Farming level increased"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Farming_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Farming_LvlNextTotal" operation="add" value="@AS_Farming_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Farming_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ModifyCVar" cvar="AS_Farming_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfPlaceBlock" action="ShowToolbeltMessage" message="Farming level increased"/>
+			</effect_group>
+			<effect_group name="AS Farming Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASFarming" operation="GT" value="@AS_Farming_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Farming_XP" operation="add" value="@AS_Farming_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Farming_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Farming_LvlNextTotal" operation="add" value="@AS_Farming_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Farming_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Farming_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Farming level increased"/>
+			</effect_group>
+		</perk>
+
+		<perk name="perkASButchering" parent="skillASSurvival" max_level="200" base_skill_point_cost="1" name_key="Butchering" desc_key="perkASButcheringDesc" icon="ui_game_symbol_knife">
+			<!-- This runs once for every cut into a dead body, just before the items for that cut are handed out.
+			     The roll is used by the HarvestCount line in entityclasses.xml -->
+			<effect_group name="AS Butchering Harvest">
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_XP" operation="add" value="15"><requirement name="EntityTagCompare" target="other" tags="animal"/></triggered_effect>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_XP" operation="add" value="5"><requirement name="!EntityTagCompare" target="other" tags="animal"/></triggered_effect>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar=".AS_ButcherCut" operation="set" value="0"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar=".AS_ButcherChance" operation="set" value="@AS_Butchering_LvlKnown"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar=".AS_ButcherChance" operation="multiply" value="0.5"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar=".AS_ButcherRoll" operation="set" value="randomint(1,100)"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar=".AS_ButcherCut" operation="set" value="1"><requirement name="CVarCompare" cvar=".AS_ButcherRoll" operation="LTE" value="@.AS_ButcherChance"/></triggered_effect>
+			</effect_group>
+			<effect_group name="AS Butchering Lvl Increase">
+				<requirement name="CVarCompare" cvar="AS_Butchering_Lvl" operation="LT" value="200"/>
+				<requirement name="CVarCompare" cvar="AS_Butchering_LvlNextTotal" operation="GT" value="0"/>
+				<requirement name="CVarCompare" cvar="AS_Butchering_XP" operation="GTE" value="@AS_Butchering_LvlNextTotal"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_LvlNextTotal" operation="add" value="@AS_Butchering_LvlNextAdd"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_Lvl" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ModifyCVar" cvar="AS_Butchering_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfHarvestOther" action="ShowToolbeltMessage" message="Butchering level increased"/>
+			</effect_group>
+			<effect_group name="AS Butchering Lvl Bought">
+				<requirement name="ProgressionLevel" progression_name="perkASButchering" operation="GT" value="@AS_Butchering_LvlKnown"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Butchering_XP" operation="add" value="@AS_Butchering_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Butchering_LvlNextAdd" operation="multiply" value="@AS_XP_Mult"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Butchering_LvlNextTotal" operation="add" value="@AS_Butchering_LvlNextAdd"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Butchering_Lvl_Perm" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ModifyCVar" cvar="AS_Butchering_LvlKnown" operation="add" value="1"/>
+				<triggered_effect trigger="onPerkLevelChanged" action="ShowToolbeltMessage" message="Butchering level increased"/>
+			</effect_group>
+		</perk>
+	</append>
+
+	<!-- A normal 5 rank perk in the Agility tree. Stacks with the Swimming action skill -->
+	<insertAfter xpath="/progression/perks/perk[@name='perkParkour']">
+		<perk name="perkStrongSwimmer" parent="skillAgilityAthletics" name_key="perkStrongSwimmerName" desc_key="perkStrongSwimmerDesc" icon="ui_game_symbol_water">
+			<level_requirements level="1"><requirement name="ProgressionLevel" progression_name="attAgility" operation="GTE" value="2" desc_key="reqAgilityLevel02"/></level_requirements>
+			<level_requirements level="2"><requirement name="ProgressionLevel" progression_name="attAgility" operation="GTE" value="4" desc_key="reqAgilityLevel04"/></level_requirements>
+			<level_requirements level="3"><requirement name="ProgressionLevel" progression_name="attAgility" operation="GTE" value="6" desc_key="reqAgilityLevel06"/></level_requirements>
+			<level_requirements level="4"><requirement name="ProgressionLevel" progression_name="attAgility" operation="GTE" value="8" desc_key="reqAgilityLevel08"/></level_requirements>
+			<level_requirements level="5"><requirement name="ProgressionLevel" progression_name="attAgility" operation="GTE" value="10" desc_key="reqAgilityLevel10"/></level_requirements>
+			<effect_group>
+				<requirement name="EntityHasMovementTag" tags="swimming,swimmingRun"/>
+				<passive_effect name="WalkSpeed" operation="perc_add" level="1,2,3,4,5" value=".08,.16,.24,.32,.4"/>
+				<passive_effect name="RunSpeed" operation="perc_add" level="1,2,3,4,5" value=".08,.16,.24,.32,.4"/>
+			</effect_group>
+			<effect_group>
+				<!-- With the Swimming skill at 200 as well, swimming costs no stamina at all -->
+				<passive_effect name="StaminaChangeOT" operation="perc_add" level="1,2,3,4,5" value=".01,.02,.03,.04,.05" tags="swimming"/>
+				<passive_effect name="StaminaChangeOT" operation="perc_add" level="1,2,3,4,5" value=".06,.12,.18,.24,.3" tags="swimmingRun"/>
+
+				<!-- Extra breath by rank, starting at rank 0. Used in buffs.xml, where it counts twice -->
+				<triggered_effect trigger="onSelfProgressionUpdate" action="ModifyCVar" cvar="$strongSwimmerBreath" operation="set" value="0,5,10,15,20,25"/>
+
+				<effect_description level="1" desc_key="perkStrongSwimmerRank1Desc" long_desc_key="perkStrongSwimmerRank1LongDesc"/>
+				<effect_description level="2" desc_key="perkStrongSwimmerRank2Desc" long_desc_key="perkStrongSwimmerRank2LongDesc"/>
+				<effect_description level="3" desc_key="perkStrongSwimmerRank3Desc" long_desc_key="perkStrongSwimmerRank3LongDesc"/>
+				<effect_description level="4" desc_key="perkStrongSwimmerRank4Desc" long_desc_key="perkStrongSwimmerRank4LongDesc"/>
+				<effect_description level="5" desc_key="perkStrongSwimmerRank5Desc" long_desc_key="perkStrongSwimmerRank5LongDesc"/>
+			</effect_group>
+		</perk>
+	</insertAfter>
+	<!-- ===== end of Action Skills ===== -->
 </configs>

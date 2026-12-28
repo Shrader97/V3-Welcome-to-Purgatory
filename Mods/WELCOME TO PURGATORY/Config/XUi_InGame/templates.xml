@@ -11,4 +11,14 @@
 			</rect>
 		</item_part_slot>
 	</append>
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<!-- Progress bar on each action skill's row. The {as_...} values come from ActionSkillsConstruction.dll (Source/ProgressBars.cs) -->
+	<append xpath="/templates/skill_entry/rect">
+		<label depth="3" name="asXP" pos="434,-20" width="200" height="20" pivot="right" justify="right" font_size="16" text="{as_short}" color="[iconColor]" visible="{as_show}"/>
+		<sprite depth="3" name="asBarBack" pos="4,-38" width="430" height="5" sprite="menu_empty" color="0,0,0,255" type="sliced" foregroundlayer="true" visible="{as_show}"/>
+		<sprite depth="4" name="asBar" pos="4,-38" width="430" height="5" sprite="menu_empty" color="0,180,0,255" type="filled" fill="{as_fill}" filldirection="horizontal" foregroundlayer="true" visible="{as_show}"/>
+	</append>
+	<!-- ===== end of Action Skills ===== -->
 </configs>

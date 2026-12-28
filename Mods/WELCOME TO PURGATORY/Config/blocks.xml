@@ -1929,9 +1929,9 @@
             <property name="Extends" value="cropsHarvestableMaster"/>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="#@modfolder:Resources/plants001.unity3d?Cabbage3.prefab"/>
-            <drop event="Harvest" name="foodCropCabbage1" count="1" tag="wildCropsHarvest"/>
-            <drop event="Harvest" name="foodCropCabbage1" prob="0.5" count="1" tag="bonusCropHarvest"/>
-            <drop event="Harvest" name="foodCropCabbage1" count="1" tag="farmerBonusHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" count="1" tag="wildCropsHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" prob="0.5" count="1" tag="bonusCropHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" count="1" tag="farmerBonusHarvest"/>
             <property name="SortOrder1" value="B958"/>
             <property name="SortOrder2" value="0002"/>
         </block>
@@ -1942,9 +1942,9 @@
             <property name="CustomIcon" value="Cabbage3"/>
             <property name="CustomIconTint" value="808080"/>
             <property name="DescriptionKey" value="plantedCabbage3HarvestDesc"/>
-            <drop event="Harvest" name="foodCropCabbage1" count="2" tag="cropHarvest"/>
-            <drop event="Harvest" name="foodCropCabbage1" prob="0.5" count="1" tag="bonusCropHarvest"/>
-            <drop event="Harvest" name="foodCropCabbage1" count="1" tag="farmerBonusHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" count="2" tag="cropHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" prob="0.5" count="1" tag="bonusCropHarvest"/>
+            <drop event="Harvest" name="foodCropCabbage" count="1" tag="farmerBonusHarvest"/>
             <drop event="Harvest" name="plantedCabbage1" count="1" tag="farmerBonusSeed"/>
             <drop event="Destroy" name="plantedCabbage1" count="1" prob="0.5"/>
             <property name="DowngradeBlock" value="plantedCabbage1"/>
@@ -1977,7 +1977,7 @@
             <property name="CustomIcon" value="plantedPotato1"/>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="#@modfolder:Resources/plants001.unity3d?Cantaloupe2.prefab"/>
-            <drop event="Destroy" name="plantedCantaloupe" count="1"/>
+            <drop event="Destroy" name="plantedCantaloupe1" count="1"/>
             <property name="SortOrder1" value="B958"/>
             <property name="SortOrder2" value="0001"/>
         </block>
@@ -2183,7 +2183,9 @@
         <block name="plantedGrapes1">
             <property name="Extends" value="cropsGrowingMaster" param1="CustomIcon"/>
             <property name="CreativeMode" value="Player"/>
-            <property name="Next" value="plantedGrapes2"/>
+            <property class="PlantGrowing">
+                <property name="Next" value="plantedGrapes2"/>
+            </property>
             <property name="UnlockedBy" value="craftingSeeds"/>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="#@modfolder:Resources/plants001.unity3d?Grapes1.prefab"/>
@@ -3448,4 +3450,41 @@
 		</block>
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+
+	<!-- ===== merged from Action Skills ===== -->
+	<!-- Only labels, so the Farming action skill can recognise plants that have no label of their own -->
+	<!-- Seeds without a seed label -->
+	<append xpath="/blocks/block[(@name='plantedSnowberry1' or @name='plantedtreeGrassSeed1') and not(property[@name='Tags'])]"><property name="Tags" value="asSeed"/></append>
+	<!-- Ripe plants without a crop label -->
+	<append xpath="/blocks/block[(@name='mushroom01') and not(property[@name='Tags'])]"><property name="Tags" value="asCrop"/></append>
+	<!-- Dead plants give no Farming XP -->
+	<append xpath="/blocks/block[(starts-with(@name,'planted') and property[@name='Extends' and @value='cropsHarvestableMaster'] and substring(@name,string-length(@name)-3)='Dead') and not(property[@name='Tags'])]"><property name="Tags" value="challenge_farming,crops,asDeadPlant"/></append>
+	<!-- ===== end of Action Skills ===== -->
+
+
+	<!-- ===== merged from Powered Stove ===== -->
+	<!-- The stove is wired directly. NeedsPower is read by PoweredStove.dll, RequiredPower is how many watts it uses,
+	     WireOffset is where the wire joins it. No wood any more -->
+	<set xpath="/blocks/block[@name='WorkingStove']/property[@class='Workstation']/property[@name='Modules']/@value">tools,output</set>
+	<set xpath="/blocks/block[@name='WorkingStove']/property[@name='DescriptionKey']/@value">WorkingStoveDesc</set>
+	<append xpath="/blocks/block[@name='WorkingStove']">
+		<property name="NeedsPower" value="true"/>
+		<property name="RequiredPower" value="20"/>
+		<property name="WireOffset" value="0,0.4,0"/>
+	</append>
+
+	<!-- From version 1, no longer needed or craftable. Kept so outlets already placed or carried don't break. Works as a plain wire relay -->
+	<append xpath="/blocks">
+		<block name="stovePowerOutlet">
+			<property name="Extends" value="electricwirerelay" param1="UnlockedBy,TraderStageTemplate"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="CustomIcon" value="electricwirerelay"/>
+			<property name="CustomIconTint" value="FFB347"/>
+			<property name="DescriptionKey" value="stovePowerOutletDesc"/>
+		</block>
+	</append>
+	<!-- ===== end of Powered Stove ===== -->
+
+
 </configs>
