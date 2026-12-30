@@ -2889,7 +2889,7 @@
 
 		<recipe name="Honey Glazed Pork Belly" count="1" craft_time="20" craft_area="campfire" tags="learnable,perkMasterChef" craft_tool="toolCookingPot">
 			<ingredient name="resourceAnimalFat" count="1"/>
-			<ingredient name="foodRawPorkBelly" count="10"/>
+			<ingredient name="foodRawPorkBelly" count="2"/>
 			<ingredient name="foodHoney" count="1"/>
 		</recipe>
 
@@ -3149,9 +3149,6 @@
             <ingredient name="dough" count="2"/>
         </recipe>
 
-        <recipe name="Taco Shell" count="10" craft_area="WorkingStove" craft_tool="toolCookingPot">
-            <ingredient name="dough" count="2"/>
-        </recipe>
 
         <recipe name="Egg And Cheese Taco" count="2" craft_area="WorkingStove" craft_tool="toolCookingPot">
             <ingredient name="Scrambled Eggs" count="3"/>
@@ -3297,7 +3294,7 @@
             <ingredient name="Fried Mushrooms" count="1"/>
         </recipe>
 
-        <recipe name="foodRawBacon" craft_time="50" count="1" craft_area="workbench" tags="perkMasterChef,learnable">
+        <recipe name="foodRawBacon" craft_time="50" count="1" craft_area="workbench" tags="perkMasterChef">
             <ingredient name="foodRawPorkBelly" count="1"/>
         </recipe>
 
@@ -3390,8 +3387,8 @@
             <ingredient name="Mashed Potato" count="1"/>
         </recipe>
 
-        <recipe name="foodGroundDeer" craft_time="60" count="25" craft_area="workbench" tags="perkMasterChef,learnable">
-            <ingredient name="Raw Venison" count="1"/>
+        <recipe name="foodGroundDeer" craft_time="60" count="10" craft_area="workbench" tags="perkMasterChef">
+            <ingredient name="Raw Venison" count="10"/>
             <ingredient name="Cooking Oil" count="1"/>
         </recipe>
 
@@ -4033,9 +4030,6 @@
             <ingredient name="drinkJarBoiledWater" count="1"/>
         </recipe>
 
-        <recipe name="foodCornMeal" count="1" tags="packMuleCrafting">
-            <ingredient name="foodCropCorn" count="1"/>
-        </recipe>
 
         <!-- Grilled Corn -->
         <recipe name="foodCornOnTheCob" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef,learnable">
@@ -4059,13 +4053,6 @@
             </effect_group>
         </recipe>
 
-        <recipe name="drinkJarBeer" count="1" craft_area="chemistryStation" tags="perkMasterChef,learnable,chemStationCrafting">
-            <ingredient name="resourceCropHopsFlower" count="4"/>
-            <ingredient name="drinkJarBoiledWater" count="1"/>
-            <effect_group>
-                <passive_effect name="CraftingIngredientCount" level="1,3" operation="base_add" value="-1,-2" tags="resourceCropHopsFlower"/>
-            </effect_group>
-        </recipe>
 
         <recipe name="drinkJarBoiledWater" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,perkChefBoiledWater,boiledWater">
             <ingredient name="drinkJarRiverWater" count="1"/>
@@ -4293,20 +4280,8 @@
 			<ingredient name="drinkJarBoiledWater" count="1"/>
 		</recipe>
 		
-		<recipe name="Kvass Soda" count="1" craft_time="25" craft_area="chemistryStation" tags="learnable,perkMasterChef,chemStationCrafting">
-			<ingredient name="foodCornBread" count="1"/>
-			<ingredient name="drinkJarRiverWater" count="1"/>
-		</recipe>
 		
-		<recipe name="Carbonated Water" count="1" craft_time="25" craft_area="chemistryStation" tags="learnable,perkMasterChef,chemStationCrafting">
-			<ingredient name="Sugar Extract" count="1"/>
-			<ingredient name="drinkJarBoiledWater" count="1"/>
-		</recipe>
 		
-		<recipe name="Distilled Vodka" count="1" craft_time="90" craft_area="chemistryStation" tags="learnable,perkMasterChef,chemStationCrafting">
-			<ingredient name="foodCropPotato" count="4"/>
-			<ingredient name="drinkJarRiverWater" count="1"/>
-		</recipe>
 
 		<recipe name="Rock Candy" count="2" craft_time="25" craft_area="WorkingStove" tags="learnable,perkMasterChef" craft_tool="toolCookingPot">
 			<ingredient name="Sugar Extract" count="1"/>
@@ -4324,11 +4299,6 @@
 			<ingredient name="resourceAnimalFat" count="1"/>
 		</recipe>
 
-		<recipe name="Energy Tablet" count="1" craft_time="25" craft_area="chemistryStation" tags="learnable,perkMasterChef,chemStationCrafting">
-			<ingredient name="Sugar Extract" count="1"/>
-			<ingredient name="resourceCropCoffeeBeans" count="1"/>
-			<ingredient name="drinkCanMegaCrush" count="1"/>
-		</recipe>
 		
 		<recipe name="Sponge Cake" count="1" craft_time="50" craft_area="WorkingStove" tags="learnable,perkMasterChef" craft_tool="toolCookingPot">
 			<ingredient name="foodCornMeal" count="2"/>
@@ -4918,4 +4888,363 @@
 
     </append>
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+    <!-- *** MUTATED CRAWFISH. No "learnable" tag: everybody knows how to boil crawfish -->
+    <append xpath="/recipes">
+        <recipe name="Boiled Crawfish" count="2" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Crawfish Meat" count="2"/>
+            <ingredient name="foodCropCorn" count="1"/>
+            <ingredient name="foodCropPotato" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="Boiled Crawfish" count="2" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Crawfish Meat" count="2"/>
+            <ingredient name="foodCropCorn" count="1"/>
+            <ingredient name="foodCropPotato" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+    </append>
+
+    <!-- *** THE SWAMPS: alligator. No "learnable" tag either -->
+    <append xpath="/recipes">
+        <recipe name="Fried Gator" count="2" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Gator Meat" count="2"/>
+            <ingredient name="foodCornMeal" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Fried Gator" count="2" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Gator Meat" count="2"/>
+            <ingredient name="foodCornMeal" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+    </append>
+
+    <!-- *** THE PLAINS: bison. No "learnable" tag either -->
+    <append xpath="/recipes">
+        <recipe name="Grilled Bison Steak" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Bison Meat" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Grilled Bison Steak" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Bison Meat" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Bison Burger" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Bison Meat" count="1"/>
+            <ingredient name="Burger Bun" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Bison Burger" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Bison Meat" count="1"/>
+            <ingredient name="Burger Bun" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+    </append>
+
+    <!-- *** Meals of the other custom animals -->
+    <append xpath="/recipes">
+        <recipe name="Elk Stew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Elk Meat" count="1"/>
+            <ingredient name="foodCropPotato" count="1"/>
+            <ingredient name="foodCropMushrooms" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="Elk Stew" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Elk Meat" count="1"/>
+            <ingredient name="foodCropPotato" count="1"/>
+            <ingredient name="foodCropMushrooms" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="Pronghorn Taco" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Pronghorn Meat" count="1"/>
+            <ingredient name="Taco Shell" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Pronghorn Taco" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Pronghorn Meat" count="1"/>
+            <ingredient name="Taco Shell" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Honey Glazed Badger" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Honey Badger Meat" count="1"/>
+            <ingredient name="foodHoney" count="1"/>
+        </recipe>
+        <recipe name="Honey Glazed Badger" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Honey Badger Meat" count="1"/>
+            <ingredient name="foodHoney" count="1"/>
+        </recipe>
+        <recipe name="Horse Skewers" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Horse Meat" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Horse Skewers" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Horse Meat" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Panda Stir Fry" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Panda Meat" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="Panda Stir Fry" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="Raw Panda Meat" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="Fennec Fajitas" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Fennec Fox Meat" count="1"/>
+            <ingredient name="Taco Shell" count="1"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Fennec Fajitas" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Fennec Fox Meat" count="1"/>
+            <ingredient name="Taco Shell" count="1"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Hellhound Hot Dog" count="1" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Infernal Dog Meat" count="1"/>
+            <ingredient name="Hotdog Bun" count="1"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+        </recipe>
+        <recipe name="Hellhound Hot Dog" count="1" craft_area="WorkingStove" craft_tool="toolCookingGrill" tags="perkMasterChef">
+            <ingredient name="Raw Infernal Dog Meat" count="1"/>
+            <ingredient name="Hotdog Bun" count="1"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+        </recipe>
+    </append>
+
+    <!-- *** Foods that had no recipe -->
+    <append xpath="/recipes">
+        <recipe name="HotdogLink" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="rawHotdogLink" count="1"/>
+        </recipe>
+        <recipe name="HotdogLink" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="rawHotdogLink" count="1"/>
+        </recipe>
+        <recipe name="rawSausage" count="2" tags="perkMasterChef">
+            <ingredient name="foodRawIntestine" count="1"/>
+            <ingredient name="foodGroundPork" count="1"/>
+        </recipe>
+        <recipe name="Sausage" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="rawSausage" count="1"/>
+        </recipe>
+        <recipe name="Sausage" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="rawSausage" count="1"/>
+        </recipe>
+        <recipe name="Vinegar" count="2" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="foodCropGrapes" count="4"/>
+            <ingredient name="drinkJarBoiledWater" count="2"/>
+        </recipe>
+        <recipe name="Vinegar" count="2" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef">
+            <ingredient name="foodCropGrapes" count="4"/>
+            <ingredient name="drinkJarBoiledWater" count="2"/>
+        </recipe>
+        <recipe name="foodFrenchFryes" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodCropPotato" count="3"/>
+            <ingredient name="Cooking Oil" count="1"/>
+        </recipe>
+        <recipe name="foodFrenchFryes" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodCropPotato" count="3"/>
+            <ingredient name="Cooking Oil" count="1"/>
+        </recipe>
+        <recipe name="foodHamburger" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="foodCookedHamburger" count="1"/>
+            <ingredient name="Burger Bun" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+        </recipe>
+        <recipe name="foodBurgerFrenchFryes" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="foodHamburger" count="1"/>
+            <ingredient name="foodFrenchFryes" count="1"/>
+        </recipe>
+        <recipe name="Smoked Brisket" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawMeat" count="5"/>
+            <ingredient name="resourceCoal" count="2"/>
+        </recipe>
+        <recipe name="Smoked Brisket" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawMeat" count="5"/>
+            <ingredient name="resourceCoal" count="2"/>
+        </recipe>
+        <recipe name="Pulled Pork" count="3" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawPorkShank" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Pulled Pork" count="3" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawPorkShank" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Meatball" count="2" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodGroundBeef" count="2"/>
+            <ingredient name="foodChoppedGarlic" count="1"/>
+        </recipe>
+        <recipe name="Meatball" count="2" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodGroundBeef" count="2"/>
+            <ingredient name="foodChoppedGarlic" count="1"/>
+        </recipe>
+        <recipe name="Meatloaf" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodGroundBeef" count="4"/>
+            <ingredient name="foodEgg" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="Meatloaf" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodGroundBeef" count="4"/>
+            <ingredient name="foodEgg" count="1"/>
+            <ingredient name="foodChoppedOnion" count="1"/>
+        </recipe>
+        <recipe name="BBQ Ribs" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawRibHalves" count="1"/>
+            <ingredient name="foodHoney" count="1"/>
+            <ingredient name="foodChoppedTomato" count="2"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+        </recipe>
+        <recipe name="BBQ Ribs" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawRibHalves" count="1"/>
+            <ingredient name="foodHoney" count="1"/>
+            <ingredient name="foodChoppedTomato" count="2"/>
+            <ingredient name="foodChoppedChiliPepper" count="1"/>
+        </recipe>
+        <recipe name="Roast Chicken Breast" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawChickenBreast" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Roast Chicken Breast" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawChickenBreast" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Roast Rabbit Leg" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="Raw Rabbit Leg" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Roast Rabbit Leg" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="Raw Rabbit Leg" count="1"/>
+            <ingredient name="resourceAnimalFat" count="1"/>
+        </recipe>
+        <recipe name="Omelet" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodEgg" count="2"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+        </recipe>
+        <recipe name="Omelet" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodEgg" count="2"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedBellPepper" count="1"/>
+        </recipe>
+        <recipe name="Lasagna" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodNoodles" count="1"/>
+            <ingredient name="foodGroundBeef" count="2"/>
+            <ingredient name="Animal Cheese" count="2"/>
+            <ingredient name="foodChoppedTomato" count="2"/>
+        </recipe>
+        <recipe name="Plain Pizza" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="Flat Bread" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Pepperoni Pizza" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="Flat Bread" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+            <ingredient name="Sliced Pepperoni" count="2"/>
+        </recipe>
+        <recipe name="Bacon Pizza" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="Flat Bread" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+            <ingredient name="Grilled Bacon" count="1"/>
+        </recipe>
+        <recipe name="Calzone" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="dough" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="Sliced Pepperoni" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Sliced Chicken Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Sliced Chicken" count="2"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Sliced Angus Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Sliced Angus" count="2"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Sliced Ham Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Sliced Ham" count="2"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="Fried Chicken Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Chicken Tenders" count="2"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+        </recipe>
+        <recipe name="BLT Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Grilled Bacon" count="2"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+            <ingredient name="foodChoppedTomato" count="1"/>
+        </recipe>
+        <recipe name="All In One Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="SliceOfBread" count="2"/>
+            <ingredient name="Sliced Ham" count="1"/>
+            <ingredient name="Sliced Chicken" count="1"/>
+            <ingredient name="Sliced Angus" count="1"/>
+            <ingredient name="Animal Cheese" count="1"/>
+            <ingredient name="foodChoppedCabbage" count="1"/>
+        </recipe>
+        <recipe name="Pulled Pork Sandwich" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="Burger Bun" count="1"/>
+            <ingredient name="Pulled Pork" count="2"/>
+        </recipe>
+        <recipe name="Meatball Sub" count="1" tags="perkMasterChef,learnable">
+            <ingredient name="Baguette" count="1"/>
+            <ingredient name="Meatball" count="2"/>
+            <ingredient name="Animal Cheese" count="1"/>
+        </recipe>
+        <recipe name="Honey Glazed Pork Belly" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="resourceAnimalFat" count="1"/>
+            <ingredient name="foodRawPorkBelly" count="2"/>
+            <ingredient name="foodHoney" count="1"/>
+        </recipe>
+    </append>
+
+    <!-- *** Antivenom: venom comes from venomous snakes. A beaker needs less -->
+    <append xpath="/recipes">
+        <recipe name="antivenom" count="1" craft_area="campfire" craft_tool="toolCookingPot">
+            <ingredient name="venom" count="3"/>
+            <ingredient name="resourceCropAloeLeaf" count="2"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="antivenom" count="1" craft_area="campfire" craft_tool="toolBeaker">
+            <ingredient name="venom" count="2"/>
+            <ingredient name="resourceCropAloeLeaf" count="1"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+        <recipe name="antivenom" count="1" craft_area="WorkingStove" craft_tool="toolCookingPot">
+            <ingredient name="venom" count="3"/>
+            <ingredient name="resourceCropAloeLeaf" count="2"/>
+            <ingredient name="drinkJarBoiledWater" count="1"/>
+        </recipe>
+    </append>
+
 </configs>

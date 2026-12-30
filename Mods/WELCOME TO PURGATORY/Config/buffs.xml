@@ -3467,6 +3467,52 @@
 		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar=".AS_SwimBreath" operation="multiply" value="0.15"/>
 		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$DrowningTimerMax" operation="add" value="@.AS_SwimBreath"/>
 		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$DrowningTimerMax" operation="add" value="@$strongSwimmerBreath"/>
+		<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$DrowningTimerMax" operation="add" value="@$waterBreathing"/>
 	</insertAfter>
+	<!-- The last rank of Water Breathing: the drowning countdown never starts -->
+	<append xpath="/buffs/buff[@name='buffStatusCheck01']/effect_group/triggered_effect[@action='AddBuff' and @buff='buffDrowning01']">
+		<requirement name="ProgressionLevel" progression_name="perkWaterBreathing" operation="LT" value="5"/>
+	</append>
 	<!-- ===== end of Action Skills ===== -->
+
+	<!-- *** Snake venom. Every bite is one dose, up to 3. Hurts 0.25 health a second for each dose and lasts 60 seconds after the last bite.
+	     Cured by the antivenom item -->
+	<append xpath="/buffs">
+		<buff name="buffPoisoned" name_key="buffPoisonedName" description_key="buffPoisonedDesc" tooltip_key="buffPoisonedTooltip" icon="ui_game_symbol_tracking_snake" icon_color="80,220,60" icon_blink="true">
+			<damage_type value="Toxic"/>
+			<damage_source value="Internal"/>
+			<stack_type value="replace"/>
+			<duration value="0"/>
+			<display_value value="$venomDuration"/>
+			<display_value_format value="time"/>
+			<effect_group>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$venomDuration" operation="set" value="60"/>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$venomDose" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$venomDose" operation="set" value="3">
+					<requirement name="CVarCompare" cvar="$venomDose" operation="GT" value="3"/></triggered_effect>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$venomDamage" operation="set" value="@$venomDose"/>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$venomDamage" operation="multiply" value="0.25"/>
+
+				<triggered_effect trigger="onSelfBuffStack" action="ModifyCVar" cvar="$venomDuration" operation="set" value="60"/>
+				<triggered_effect trigger="onSelfBuffStack" action="ModifyCVar" cvar="$venomDose" operation="add" value="1"/>
+				<triggered_effect trigger="onSelfBuffStack" action="ModifyCVar" cvar="$venomDose" operation="set" value="3">
+					<requirement name="CVarCompare" cvar="$venomDose" operation="GT" value="3"/></triggered_effect>
+				<triggered_effect trigger="onSelfBuffStack" action="ModifyCVar" cvar="$venomDamage" operation="set" value="@$venomDose"/>
+				<triggered_effect trigger="onSelfBuffStack" action="ModifyCVar" cvar="$venomDamage" operation="multiply" value="0.25"/>
+
+				<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$venomDuration" operation="add" value="-1"/>
+				<triggered_effect trigger="onSelfBuffUpdate" action="RemoveBuff" buff="buffPoisoned">
+					<requirement name="CVarCompare" cvar="$venomDuration" operation="LTE" value="0"/>
+				</triggered_effect>
+
+				<passive_effect name="HealthChangeOT" operation="base_subtract" value="@$venomDamage"/>
+				<passive_effect name="AttributeLevel" operation="base_subtract" value="1"/>
+				<triggered_effect trigger="onSelfBuffStart" action="RefreshPerks"/>
+				<triggered_effect trigger="onSelfBuffRemove" action="RefreshPerks"/>
+
+				<triggered_effect trigger="onSelfBuffRemove" action="RemoveCVar" cvar="$venomDuration,$venomDose,$venomDamage"/>
+				<triggered_effect trigger="onSelfDied" action="RemoveBuff" buff="buffPoisoned"/>
+			</effect_group>
+		</buff>
+	</append>
 </configs>

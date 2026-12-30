@@ -23,6 +23,7 @@
 	<challenge_category name="MrCaveman's Challenge's" title_key="xuiChallenge" icon="ui_game_symbol_star"/>
 	<challenge_category name="MrCaveman's Challenge's Stage 2" title_key="xuiChallengeStage2" icon="ui_game_symbol_rank2"/>
 	<challenge_category name="MrCaveman's Raw Foods" title_key="xuiRawFoods" icon="ui_game_symbol_animal_tracker"/>
+	<challenge_category name="MrCaveman's Swamps" title_key="xuiChallengeSwamps" icon="ui_game_symbol_swamp"/>
 </insertAfter>
 
 <insertAfter xpath="/challenges/challenge_group[@category='Twitch'][@name='Silly']">
@@ -54,6 +55,24 @@
 
 	<challenge_group category="MrCaveman's Raw Foods" name="More Raw Foods" title_key="challengeGroupMoreRawFoods" active_challenge_count="6"
 	reward_text_key="challengeRewardRawFoodsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="The Swamps" title_key="challengeGroupSwamps" active_challenge_count="5"
+	reward_text_key="challengeRewardSwampsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="The Plains" title_key="challengeGroupPlains" active_challenge_count="7"
+	reward_text_key="challengeRewardPlainsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="Plains Wild Bunch" title_key="challengeGroupPlainsWild" active_challenge_count="10"
+	reward_text_key="challengeRewardPlainsReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="Wild Kitchen" title_key="challengeGroupWildKitchen" active_challenge_count="10"
+	reward_text_key="challengeRewardWildKitchenReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="Swamp Snakes Venom" title_key="challengeGroupSnakesVenom" active_challenge_count="7"
+	reward_text_key="challengeRewardSnakesReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
+
+	<challenge_group category="MrCaveman's Swamps" name="Swamp Snakes" title_key="challengeGroupSnakes" active_challenge_count="5"
+	reward_text_key="challengeRewardSnakesReward" reward_event="challenge_group_reward_raw_foods" link_challenges="true"/>
 
 	<!-- *** CHALLENGE_REWARDS_PAGE_05 -->
 	<challenge_group category="MrCaveman's Challenge's Stage 2" name="More Advanced Hunter" title_key="challengeGroupZombieHunter"
@@ -299,6 +318,280 @@
 		short_description_key="challengeHarvestRawPorkSteakShort" description_key="challengeHarvestRawPorkSteakDesc"
 		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
 		<objective type="Harvest" item="foodRawPorkSteak" count="25" is_block="false"/>
+	</challenge>
+
+	<!-- The Swamps: go there, and bring back the meat -->
+
+	<challenge name="enterSwamps" title_key="challengeEnterSwamps" icon="ui_game_symbol_swamp" group="The Swamps"
+		short_description_key="challengeEnterSwampsShort" description_key="challengeEnterSwampsDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="EnterBiome" biome="swamps"/>
+	</challenge>
+
+	<challenge name="harvestRawGatorMeat" title_key="challengeHarvestRawGatorMeat" icon="ui_game_symbol_gator" group="The Swamps"
+		short_description_key="challengeHarvestRawGatorMeatShort" description_key="challengeHarvestRawGatorMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Gator Meat" count="60" is_block="false"/>
+	</challenge>
+
+	<challenge name="harvestRawCrawfishMeat" title_key="challengeHarvestRawCrawfishMeat" icon="ui_game_symbol_crawfish" group="The Swamps"
+		short_description_key="challengeHarvestRawCrawfishMeatShort" description_key="challengeHarvestRawCrawfishMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Crawfish Meat" count="40" is_block="false"/>
+	</challenge>
+
+	<challenge name="killInfernalDog" title_key="challengeKillInfernalDog" icon="ui_game_symbol_infernaldog" group="The Swamps"
+		short_description_key="challengeKillInfernalDogShort" description_key="challengeKillInfernalDogDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalInfernalDog" count="10"/>
+	</challenge>
+
+	<challenge name="harvestRawInfernalDogMeat" title_key="challengeHarvestRawInfernalDogMeat" icon="ui_game_symbol_infernaldog" group="The Swamps"
+		short_description_key="challengeHarvestRawInfernalDogMeatShort" description_key="challengeHarvestRawInfernalDogMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Infernal Dog Meat" count="30" is_block="false"/>
+	</challenge>
+
+	<!-- The Plains: go there, and hunt bison -->
+
+	<challenge name="enterPlains" title_key="challengeEnterPlains" icon="ui_game_symbol_plains" group="The Plains"
+		short_description_key="challengeEnterPlainsShort" description_key="challengeEnterPlainsDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="EnterBiome" biome="plains"/>
+	</challenge>
+
+	<challenge name="killPlainsBison" title_key="challengeKillPlainsBison" icon="ui_game_symbol_bison" group="The Plains"
+		short_description_key="challengeKillPlainsBisonShort" description_key="challengeKillPlainsBisonDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalPlainsBison" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawBisonMeat" title_key="challengeHarvestRawBisonMeat" icon="ui_game_symbol_bison" group="The Plains"
+		short_description_key="challengeHarvestRawBisonMeatShort" description_key="challengeHarvestRawBisonMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Bison Meat" count="90" is_block="false"/>
+	</challenge>
+
+	<challenge name="killPlainsElk" title_key="challengeKillPlainsElk" icon="ui_game_symbol_elk" group="The Plains"
+		short_description_key="challengeKillPlainsElkShort" description_key="challengeKillPlainsElkDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalPlainsElk" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawElkMeat" title_key="challengeHarvestRawElkMeat" icon="ui_game_symbol_elk" group="The Plains"
+		short_description_key="challengeHarvestRawElkMeatShort" description_key="challengeHarvestRawElkMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Elk Meat" count="60" is_block="false"/>
+	</challenge>
+
+	<challenge name="killPlainsPronghorn" title_key="challengeKillPlainsPronghorn" icon="ui_game_symbol_pronghorn" group="The Plains"
+		short_description_key="challengeKillPlainsPronghornShort" description_key="challengeKillPlainsPronghornDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalPlainsPronghorn" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawPronghornMeat" title_key="challengeHarvestRawPronghornMeat" icon="ui_game_symbol_pronghorn" group="The Plains"
+		short_description_key="challengeHarvestRawPronghornMeatShort" description_key="challengeHarvestRawPronghornMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Pronghorn Meat" count="40" is_block="false"/>
+	</challenge>
+
+	<!-- Honey badgers and horses (all 9 colors count) -->
+
+	<challenge name="killPlainsHoneyBadger" title_key="challengeKillPlainsHoneyBadger" icon="ui_game_symbol_honeybadger" group="Plains Wild Bunch"
+		short_description_key="challengeKillPlainsHoneyBadgerShort" description_key="challengeKillPlainsHoneyBadgerDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalPlainsHoneyBadger" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawHoneyBadgerMeat" title_key="challengeHarvestRawHoneyBadgerMeat" icon="ui_game_symbol_honeybadger" group="Plains Wild Bunch"
+		short_description_key="challengeHarvestRawHoneyBadgerMeatShort" description_key="challengeHarvestRawHoneyBadgerMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Honey Badger Meat" count="25" is_block="false"/>
+	</challenge>
+
+	<challenge name="killPlainsHorse" title_key="challengeKillPlainsHorse" icon="ui_game_symbol_horse" group="Plains Wild Bunch"
+		short_description_key="challengeKillPlainsHorseShort" description_key="challengeKillPlainsHorseDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalPlainsHorseChestnut,animalPlainsHorseBay,animalPlainsHorseBlack,animalPlainsHorseWhite,animalPlainsHorseDappleGrey,animalPlainsHorsePalomino,animalPlainsHorseBuckskin,animalPlainsHorsePinto,animalPlainsHorseAppaloosa" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawHorseMeat" title_key="challengeHarvestRawHorseMeat" icon="ui_game_symbol_horse" group="Plains Wild Bunch"
+		short_description_key="challengeHarvestRawHorseMeatShort" description_key="challengeHarvestRawHorseMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Horse Meat" count="60" is_block="false"/>
+	</challenge>
+
+	<challenge name="killWildPanda" title_key="challengeKillWildPanda" icon="ui_game_symbol_panda" group="Plains Wild Bunch"
+		short_description_key="challengeKillWildPandaShort" description_key="challengeKillWildPandaDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalWildPanda,animalWildPandaKind,animalWildPandaKiller" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawPandaMeat" title_key="challengeHarvestRawPandaMeat" icon="ui_game_symbol_panda" group="Plains Wild Bunch"
+		short_description_key="challengeHarvestRawPandaMeatShort" description_key="challengeHarvestRawPandaMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Panda Meat" count="50" is_block="false"/>
+	</challenge>
+
+	<challenge name="killWildFennecFox" title_key="challengeKillWildFennecFox" icon="ui_game_symbol_fennecfox" group="Plains Wild Bunch"
+		short_description_key="challengeKillWildFennecFoxShort" description_key="challengeKillWildFennecFoxDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalWildFennecFox" count="5"/>
+	</challenge>
+
+	<challenge name="harvestRawFennecFoxMeat" title_key="challengeHarvestRawFennecFoxMeat" icon="ui_game_symbol_fennecfox" group="Plains Wild Bunch"
+		short_description_key="challengeHarvestRawFennecFoxMeatShort" description_key="challengeHarvestRawFennecFoxMeatDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Harvest" item="Raw Fennec Fox Meat" count="15" is_block="false"/>
+	</challenge>
+
+	<challenge name="killWildBlackMamba" title_key="challengeKillWildBlackMamba" icon="ui_game_symbol_blackmamba" group="Plains Wild Bunch"
+		short_description_key="challengeKillWildBlackMambaShort" description_key="challengeKillWildBlackMambaDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalWildBlackMamba" count="3"/>
+	</challenge>
+
+	<challenge name="cookFennecFajitas" title_key="challengeCookFennecFajitas" icon="ui_game_symbol_fennecfox" group="Plains Wild Bunch"
+		short_description_key="challengeCookFennecFajitasShort" description_key="challengeCookFennecFajitasDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Fennec Fajitas" count="5" show_requirements="false"/>
+	</challenge>
+
+	<!-- Cook every meal made from the custom animals -->
+
+	<challenge name="cookFriedGator" title_key="challengeCookFriedGator" icon="ui_game_symbol_gator" group="Wild Kitchen"
+		short_description_key="challengeCookFriedGatorShort" description_key="challengeCookFriedGatorDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Fried Gator" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookBoiledCrawfish" title_key="challengeCookBoiledCrawfish" icon="ui_game_symbol_crawfish" group="Wild Kitchen"
+		short_description_key="challengeCookBoiledCrawfishShort" description_key="challengeCookBoiledCrawfishDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Boiled Crawfish" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookGrilledBisonSteak" title_key="challengeCookGrilledBisonSteak" icon="ui_game_symbol_bison" group="Wild Kitchen"
+		short_description_key="challengeCookGrilledBisonSteakShort" description_key="challengeCookGrilledBisonSteakDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Grilled Bison Steak" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookBisonBurger" title_key="challengeCookBisonBurger" icon="ui_game_symbol_bison" group="Wild Kitchen"
+		short_description_key="challengeCookBisonBurgerShort" description_key="challengeCookBisonBurgerDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Bison Burger" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookElkStew" title_key="challengeCookElkStew" icon="ui_game_symbol_elk" group="Wild Kitchen"
+		short_description_key="challengeCookElkStewShort" description_key="challengeCookElkStewDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Elk Stew" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookPronghornTaco" title_key="challengeCookPronghornTaco" icon="ui_game_symbol_pronghorn" group="Wild Kitchen"
+		short_description_key="challengeCookPronghornTacoShort" description_key="challengeCookPronghornTacoDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Pronghorn Taco" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookHoneyGlazedBadger" title_key="challengeCookHoneyGlazedBadger" icon="ui_game_symbol_honeybadger" group="Wild Kitchen"
+		short_description_key="challengeCookHoneyGlazedBadgerShort" description_key="challengeCookHoneyGlazedBadgerDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Honey Glazed Badger" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookHorseSkewers" title_key="challengeCookHorseSkewers" icon="ui_game_symbol_horse" group="Wild Kitchen"
+		short_description_key="challengeCookHorseSkewersShort" description_key="challengeCookHorseSkewersDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Horse Skewers" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookHellhoundHotDog" title_key="challengeCookHellhoundHotDog" icon="ui_game_symbol_infernaldog" group="Wild Kitchen"
+		short_description_key="challengeCookHellhoundHotDogShort" description_key="challengeCookHellhoundHotDogDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Hellhound Hot Dog" count="5" show_requirements="false"/>
+	</challenge>
+
+	<challenge name="cookPandaStirFry" title_key="challengeCookPandaStirFry" icon="ui_game_symbol_panda" group="Wild Kitchen"
+		short_description_key="challengeCookPandaStirFryShort" description_key="challengeCookPandaStirFryDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Craft" item="Panda Stir Fry" count="5" show_requirements="false"/>
+	</challenge>
+
+	<!-- The 12 snakes of the Swamps: first the venomous ones, then the others -->
+
+	<challenge name="killSwampCoralSnake" title_key="challengeKillSwampCoralSnake" icon="ui_game_symbol_snake_CoralSnake" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampCoralSnakeShort" description_key="challengeKillSwampCoralSnakeDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampCoralSnake" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampEmberSnake" title_key="challengeKillSwampEmberSnake" icon="ui_game_symbol_snake_EmberSnake" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampEmberSnakeShort" description_key="challengeKillSwampEmberSnakeDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampEmberSnake" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampEmeraldViper" title_key="challengeKillSwampEmeraldViper" icon="ui_game_symbol_snake_EmeraldViper" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampEmeraldViperShort" description_key="challengeKillSwampEmeraldViperDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampEmeraldViper" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampAshViper" title_key="challengeKillSwampAshViper" icon="ui_game_symbol_snake_AshViper" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampAshViperShort" description_key="challengeKillSwampAshViperDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampAshViper" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampBogViper" title_key="challengeKillSwampBogViper" icon="ui_game_symbol_snake_BogViper" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampBogViperShort" description_key="challengeKillSwampBogViperDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampBogViper" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampGhostSnake" title_key="challengeKillSwampGhostSnake" icon="ui_game_symbol_snake_GhostSnake" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampGhostSnakeShort" description_key="challengeKillSwampGhostSnakeDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalSwampGhostSnake" count="2"/>
+	</challenge>
+
+	<challenge name="killSwampGoldenViper" title_key="challengeKillSwampGoldenViper" icon="ui_game_symbol_snake_GoldenViper" group="Swamp Snakes Venom"
+		short_description_key="challengeKillSwampGoldenViperShort" description_key="challengeKillSwampGoldenViperDesc"
+		reward_text_key="challenge_reward_5000xp" reward_event="challenge_reward_5000">
+		<objective type="Kill" entity_names="animalSwampGoldenViper" count="1"/>
+	</challenge>
+
+	<challenge name="killSwampSandRacer" title_key="challengeKillSwampSandRacer" icon="ui_game_symbol_snake_SandRacer" group="Swamp Snakes"
+		short_description_key="challengeKillSwampSandRacerShort" description_key="challengeKillSwampSandRacerDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampSandRacer" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampRibbonSnake" title_key="challengeKillSwampRibbonSnake" icon="ui_game_symbol_snake_RibbonSnake" group="Swamp Snakes"
+		short_description_key="challengeKillSwampRibbonSnakeShort" description_key="challengeKillSwampRibbonSnakeDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampRibbonSnake" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampRatSnake" title_key="challengeKillSwampRatSnake" icon="ui_game_symbol_snake_RatSnake" group="Swamp Snakes"
+		short_description_key="challengeKillSwampRatSnakeShort" description_key="challengeKillSwampRatSnakeDesc"
+		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000">
+		<objective type="Kill" entity_names="animalSwampRatSnake" count="3"/>
+	</challenge>
+
+	<challenge name="killSwampReticulatedPython" title_key="challengeKillSwampReticulatedPython" icon="ui_game_symbol_snake_ReticulatedPython" group="Swamp Snakes"
+		short_description_key="challengeKillSwampReticulatedPythonShort" description_key="challengeKillSwampReticulatedPythonDesc"
+		reward_text_key="challenge_reward_2500xp" reward_event="challenge_reward_2500">
+		<objective type="Kill" entity_names="animalSwampReticulatedPython" count="2"/>
+	</challenge>
+
+	<challenge name="killSwampBonePython" title_key="challengeKillSwampBonePython" icon="ui_game_symbol_snake_BonePython" group="Swamp Snakes"
+		short_description_key="challengeKillSwampBonePythonShort" description_key="challengeKillSwampBonePythonDesc"
+		reward_text_key="challenge_reward_5000xp" reward_event="challenge_reward_5000">
+		<objective type="Kill" entity_names="animalSwampBonePython" count="1"/>
 	</challenge>
 
 	<!-- Advanced Gatherer -->

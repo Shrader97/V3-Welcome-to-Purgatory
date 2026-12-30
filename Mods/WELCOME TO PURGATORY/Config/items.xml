@@ -8369,6 +8369,7 @@
         </item>
 
         <item name="foodRawHamburger">
+            <property name="CustomIcon" value="FoodRawHamburger"/>
             <property name="Tags" value="food,foodSkill,fitness"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodRawMeat"/>
@@ -8408,6 +8409,7 @@
         </item>
 
         <item name="foodHumanFlesh">
+            <property name="CustomIcon" value="foodRawMeat"/>
             <property name="Tags" value="food,foodSkill,fitness"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodRawMeat"/>
@@ -8942,7 +8944,7 @@
 
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="25"/><display_value name="dDysenteryRisk" value=".25"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
             </effect_group>
@@ -8980,7 +8982,7 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
             </effect_group>
@@ -9568,6 +9570,7 @@
         </item>
 
         <item name="foodBurgerFrenchFryes">
+            <property name="CustomIcon" value="FoodBurgerAndFries"/>
             <property name="Tags" value="food,foodSkill,fitness,farmerFoodBonus"/>
             <property name="HoldType" value="21"/>
             <property name="DisplayType" value="food"/>
@@ -9707,7 +9710,7 @@
 
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
                 <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
@@ -9740,11 +9743,6 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="5"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
                 
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
-                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
-                </triggered_effect>
             </effect_group>
         </item>
 
@@ -9774,7 +9772,7 @@
 
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
             </effect_group>
@@ -9805,11 +9803,6 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="5"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
 
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
-                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
-                </triggered_effect>
             </effect_group>
         </item>
 
@@ -9999,9 +9992,9 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="2"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
 
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="7"/><display_value name="dFoodPoisoningRisk" value=".07"/> <!-- raw2 -->
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="7"/><display_value name="dDysenteryRisk" value=".07"/> <!-- raw2 -->
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffIllFoodPoisoning01">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
             </effect_group>
@@ -10060,7 +10053,7 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
                 <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
@@ -10122,6 +10115,647 @@
             </effect_group>
         </item>
 
+        <!-- *** MUTATED CRAWFISH -->
+        <item name="Raw Crawfish Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawCrawfish"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Boiled Crawfish">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodBoiledCrawfish"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="60"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="22"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <!-- *** THE SWAMPS: alligator -->
+        <item name="Raw Gator Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawGator"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Fried Gator">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodFriedGator"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="60"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="12"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <!-- *** THE PLAINS: bison -->
+        <item name="Raw Bison Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawBison"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Grilled Bison Steak">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodGrilledBisonSteak"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="60"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="18"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Bison Burger">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodBisonBurger"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="120"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="65"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="25"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <!-- *** Meat and meals of the other custom animals -->
+        <item name="Raw Elk Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawElk"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Pronghorn Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawPronghorn"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Honey Badger Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawHoneyBadger"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Horse Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawHorse"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Panda Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawPanda"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Fennec Fox Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawFennecFox"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Raw Infernal Dog Meat">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodRawInfernalDog"/>
+            <property name="DisplayType" value="foodRawMeat"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="MfoodRawMeat"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="12"/>
+            <property name="CraftingIngredientTime" value="3"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Smell" value="1"/>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="2"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="1"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
+                    <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
+                </triggered_effect>
+                <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+		        <display_value name="dSmellUse" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
+            </effect_group>
+        </item>
+
+        <item name="Elk Stew">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodElkStew"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="95"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Pronghorn Taco">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodPronghornTaco"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="95"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="50"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="22"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Honey Glazed Badger">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodHoneyGlazedBadger"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="85"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="25"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Horse Skewers">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodHorseSkewers"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="80"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="18"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="30"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Panda Stir Fry">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodPandaStirFry"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="95"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="50"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="24"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="25"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Fennec Fajitas">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodFennecFajitas"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="85"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="42"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="18"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="30"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
+        <item name="Hellhound Hot Dog">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
+            <property name="CustomIcon" value="FoodHellhoundHotDog"/>
+            <property name="DisplayType" value="food"/>
+            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+            <property name="Material" value="Morganic"/>
+            <property name="Stacknumber" value="250"/> <!-- STK food -->
+            <property name="EconomicValue" value="95"/>
+            <property name="SmellUse" value="25"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="2.1"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
+            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+
+            <effect_group tiered="false">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="50"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".foodStaminaBonusAdd" operation="add" value="40"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+            </effect_group>
+        </item>
+
         <item name="Pickled Eggs">
             <property name="Tags" value="food"/>
             <property name="HoldType" value="31"/>
@@ -10143,8 +10777,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="10"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="5"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="35"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -10443,7 +11077,7 @@
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="set" value="3"/><display_value name="dDysenteryRisk" value=".03"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar=".DiseaseRoll" operation="add" value="@$MetabolismResist"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatch">
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffDysenteryCatchFood">
                     <requirement name="RandomRoll" seed_type="Random" min_max="1,100" operation="LTE" value="@.DiseaseRoll"/>
                 </triggered_effect>
                 <display_value name="dSmell" value="1"/> <!-- 1 = Sets the Display bool to Yes -->
@@ -10652,7 +11286,7 @@
             <property name="DropMeshfile" value="#@modfolder:Resources/food.unity3d?Burger"/>
             <property name="CustomIcon" value="FoodBurgerBacon"/>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-            <property name="EconomicValue" value="106"/>
+            <property name="EconomicValue" value="160"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="SmellUse" value="25"/>
             <property class="Action0">
@@ -10662,8 +11296,8 @@
                 <property name="Sound_start" value="player_eating"/>
             </property>
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="53"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="100"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="45"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -10677,7 +11311,7 @@
             <property name="DropMeshfile" value="#@modfolder:Resources/food.unity3d?Burger"/>
             <property name="CustomIcon" value="FoodBurgerCheese"/>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-            <property name="EconomicValue" value="106"/>
+            <property name="EconomicValue" value="140"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="SmellUse" value="25"/>
             <property class="Action0">
@@ -10687,8 +11321,8 @@
                 <property name="Sound_start" value="player_eating"/>
             </property>
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="53"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="85"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="40"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -10754,7 +11388,7 @@
             <property name="DropMeshfile" value="#@modfolder:Resources/food.unity3d?PizzaPepperoni"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="24"/>
+            <property name="EconomicValue" value="90"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="SmellUse" value="25"/>
             <property class="Action0">
@@ -10766,8 +11400,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="25"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -10781,7 +11415,7 @@
             <property name="DropMeshfile" value="#@modfolder:Resources/food.unity3d?PizzaPepperoni"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="24"/>
+            <property name="EconomicValue" value="90"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="SmellUse" value="25"/>
             <property class="Action0">
@@ -10793,8 +11427,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="25"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -11123,12 +11757,20 @@
         </item>
 
         <item name="Sliced Chicken Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwicSlicedChicken"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11140,12 +11782,20 @@
         </item>
 
         <item name="Sliced Angus Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwichSlicedAngus"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11157,12 +11807,20 @@
         </item>
 
         <item name="Sliced Ham Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwichSlicedHam"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11174,12 +11832,20 @@
         </item>
 
         <item name="Fried Chicken Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwichFriedChicken"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11191,12 +11857,20 @@
         </item>
 
         <item name="BLT Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwichBLT"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11208,12 +11882,20 @@
         </item>
 
         <item name="All In One Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodSandwichAllInOne"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11225,12 +11907,20 @@
         </item>
 
         <item name="Pulled Pork Sandwich">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
-            <property name="CustomIcon" value="FoodPulledPorkGrinder"/>
+            <property name="CustomIcon" value="FoodPulledPorkSandwich"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11242,12 +11932,20 @@
         </item>
 
         <item name="Meatball Sub">
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
             <property name="DisplayType" value="food"/>
             <property name="Stacknumber" value="250"/> 
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodMeatballGrinder"/>
+            <property class="Action0">
+                <property name="Class" value="Eat"/>
+                <property name="Delay" value="1.0"/>
+                <property name="Use_time" value="..."/>
+                <property name="Sound_start" value="player_eating"/>
+            </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
             <property name="UnlockedBy" value="craftingFood"/>
             <property name="EconomicValue" value="106"/>
@@ -11268,7 +11966,7 @@
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
             <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11294,7 +11992,7 @@
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
             <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11319,7 +12017,8 @@
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="40"/>
+            <property name="UnlockedBy" value="craftingFood"/>
+            <property name="EconomicValue" value="70"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.0"/>
@@ -11330,8 +12029,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="10"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="5"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -11346,7 +12045,7 @@
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
             <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11371,8 +12070,8 @@
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="EconomicValue" value="110"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11382,8 +12081,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="15"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="10"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="70"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -11398,7 +12097,7 @@
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
             <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11423,8 +12122,8 @@
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="24"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodGrilledMeatSchematic"/>
+            <property name="EconomicValue" value="70"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="2.1"/>
@@ -11434,54 +12133,21 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="15"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="10"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
 
         <item name="Calzone"> 
+            <property name="Tags" value="food"/>
+            <property name="HoldType" value="31"/>
             <property name="Material" value="Mplants"/>
+            <property name="Stacknumber" value="250"/>
             <property name="DisplayType" value="food"/>
             <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="FoodCalzone"/>
-            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-            <property name="EconomicValue" value="106"/>
-            <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="53"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-            </effect_group>
-        </item>
-
-        <item name="Pulled Pork Sandwich"> 
-            <property name="Material" value="Mplants"/>
-            <property name="DisplayType" value="food"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
-            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
-            <property name="CustomIcon" value="FoodPulledPorkSandwich"/>
-            <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-            <property name="EconomicValue" value="106"/>
-            <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="53"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-            </effect_group>
-        </item>
-
-        <item name="Egg Salad">
-            <property name="Tags" value="food"/>
-            <property name="HoldType" value="31"/>
-            <property name="CustomIcon" value="FoodEggSalad"/>
-            <property name="DisplayType" value="food"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
-            <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
-            <property name="Material" value="Morganic"/>
-            <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="16"/>
-            <property name="EconomicBundleSize" value="2"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodBakedPotatoSchematic"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="1.0"/>
@@ -11489,13 +12155,16 @@
                 <property name="Sound_start" value="player_eating"/>
             </property>
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-
+            <property name="UnlockedBy" value="craftingFood"/>
+            <property name="EconomicValue" value="106"/>
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="4"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="0"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="53"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
+
+
 
         <item name="Lasagna">
             <property name="Tags" value="food"/>
@@ -11506,9 +12175,9 @@
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="250"/> <!-- STK food -->
-            <property name="EconomicValue" value="16"/>
+            <property name="EconomicValue" value="140"/>
             <property name="EconomicBundleSize" value="2"/>
-            <property name="UnlockedBy" value="perkMasterChef,foodBakedPotatoSchematic"/>
+            <property name="UnlockedBy" value="craftingFood"/>
             <property class="Action0">
                 <property name="Class" value="Eat"/>
                 <property name="Delay" value="1.0"/>
@@ -11518,8 +12187,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="40"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="90"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="45"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -11815,6 +12484,7 @@
         </item>
 
         <item name="Can of Asparagus">
+            <property name="CustomIcon" value="Canned Asparagus"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/CannedGoods.unity3d?CannedAsparagus"/>
@@ -11829,6 +12499,7 @@
         </item>
 
         <item name="Can of Beans">
+            <property name="CustomIcon" value="Canned Beans"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/CannedGoods.unity3d?CannedBeans"/>
@@ -11843,6 +12514,7 @@
         </item>
 
         <item name="Can of Corn">
+            <property name="CustomIcon" value="Canned Corn"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/CannedGoods.unity3d?CannedCorn"/>
@@ -11857,6 +12529,7 @@
         </item>
 
         <item name="Can of Sardines">
+            <property name="CustomIcon" value="Canned Sardines"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/junk.unity3d?CannedSardines"/>
@@ -11871,6 +12544,7 @@
         </item>
 
         <item name="Can of Shark">
+            <property name="CustomIcon" value="Canned Shark"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/junk.unity3d?CannedShark"/>
@@ -11885,6 +12559,7 @@
         </item>
 
         <item name="Can of Tomato Paste">
+            <property name="CustomIcon" value="Canned Tomato Paste"/>
             <property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
             <property name="Meshfile" value="#@modfolder:Resources/CannedGoods.unity3d?CannedTomatoPaste"/>
@@ -12017,6 +12692,7 @@
         </item>
 
         <item name="Creamy Cone">
+            <property name="CustomIcon" value="FoodCreamyCone"/>
             <property name="Extends" value="drugAtomJunkies"/>
             <property name="DisplayType" value="waterMegaCrush"/>
             <property name="HoldType" value="16"/>
@@ -12219,6 +12895,7 @@
 		</item>
 
 		<item name="foodNoodles">
+			<property name="CustomIcon" value="FoodNoodles"/>
 			<property name="DescriptionKey" value="BreadDesc"/>
 			<property name="DisplayType" value="food"/>
 			<property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
@@ -12657,7 +13334,7 @@
 		<item name="Peanut Butter">
 			<property name="Extends" value="foodCanBeef"/>
             <property name="Stacknumber" value="50"/>
-			<property name="DisplayType" value="foodCanned"/>
+			<property name="DisplayType" value="food"/>
 			<property name="Meshfile" value="#@modfolder:Resources/junk.unity3d?PeanutButter"/>
             <property name="DropMeshfile" value="#@modfolder:Resources/junk.unity3d?PeanutButter"/>
 			<property class="Action0">
@@ -13300,8 +13977,8 @@
 			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
 			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="15"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="9"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="30"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
 			</effect_group>
 		</item>
@@ -13336,11 +14013,11 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="40"/>
 				<display_value name="dHyperthermalResist" value="30"/>
 				<display_value name="dDuration" value="903"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffColdDrinkDuration" operation="add" value="203"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffColdDrinkDuration" operation="set" value="903">
-					<requirement name="CVarCompare" cvar="$ATbuffColdDrinkDuration" operation="GT" value="903"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffColdDrinkDuration" operation="add" value="203"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffColdDrinkDuration" operation="set" value="903">
+					<requirement name="CVarCompare" cvar="$buffColdDrinkDuration" operation="GT" value="903"/></triggered_effect>
 				<display_value name="dStaminaRegen" value=".15" />
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables,ATbuffColdDrink"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables,buffColdDrink"/>
 			</effect_group>
 
 			<effect_group tiered="false">
@@ -13377,15 +14054,15 @@
 				<display_value name="dStaminaRegen" value=".25" />
 				<display_value name="dHyperthermalResist" value="30"/>
 				<display_value name="dDuration" value="903"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffColdDrinkDuration" operation="add" value="203"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffColdDrinkDuration" operation="set" value="903">
-					<requirement name="CVarCompare" cvar="$ATbuffColdDrinkDuration" operation="GT" value="903"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffColdDrinkDuration" operation="add" value="203"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffColdDrinkDuration" operation="set" value="903">
+					<requirement name="CVarCompare" cvar="$buffColdDrinkDuration" operation="GT" value="903"/></triggered_effect>
 
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffCoffeeDuration" operation="add" value="103"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffCoffeeDuration" operation="set" value="343">
 					<requirement name="CVarCompare" cvar="$buffCoffeeDuration" operation="GT" value="343"/></triggered_effect>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables, buffCoffee, ATbuffColdDrink"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables, buffCoffee, buffColdDrink"/>
 			</effect_group>
 
 			<effect_group tiered="false">
@@ -13530,10 +14207,10 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="subtract" value="5"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="15"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="33">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="33"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="15"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="33">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="33"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush"/>
 			</effect_group>
 		</item>
 
@@ -13563,10 +14240,10 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="subtract" value="5"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="15"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="33">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="33"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="15"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="33">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="33"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush"/>
 			</effect_group>
 		</item>
 
@@ -13887,8 +14564,8 @@
 			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
 			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="30"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables"/>
 			</effect_group>
 		</item>
@@ -13914,8 +14591,8 @@
 			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
 			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="30"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="15"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="45"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" target="self" buff="buffProcessConsumables"/>
 			</effect_group>
 		</item>
@@ -14028,9 +14705,9 @@
 				<display_value name="dBartering" value="0.15"/>
 				<display_value name="dStunResist" value="1"/>
 				<display_value name="dDuration" value="15"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffVodkaDuration" operation="add" value="15"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffVodkaDuration" operation="set" value="53">
-					<requirement name="CVarCompare" cvar="$ATbuffVodkaDuration" operation="GT" value="53"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffVodkaDuration" operation="add" value="15"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffVodkaDuration" operation="set" value="53">
+					<requirement name="CVarCompare" cvar="$buffVodkaDuration" operation="GT" value="53"/></triggered_effect>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffVodka"/>
 			</effect_group>
 		</item>
@@ -14065,10 +14742,10 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-10"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="10"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="23">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="23"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush,buffProcessConsumables"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="10"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="23">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="23"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush,buffProcessConsumables"/>
 			</effect_group>
 		</item>
 
@@ -14095,10 +14772,10 @@
 			<effect_group tiered="false">
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="5"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="30"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="63">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="63"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush,buffProcessConsumables"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="30"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="63">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="63"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush,buffProcessConsumables"/>
 			</effect_group>
 		</item>
 
@@ -14126,10 +14803,10 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="7"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="2"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="40"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="73">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="73"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush,buffProcessConsumables"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="40"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="73">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="73"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush,buffProcessConsumables"/>
 			</effect_group>
 		</item>
 
@@ -14157,10 +14834,10 @@
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="10"/>
 				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="2"/>
 
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="add" value="40"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$ATbuffSugarRushDuration" operation="set" value="73">
-					<requirement name="CVarCompare" cvar="$ATbuffSugarRushDuration" operation="GT" value="73"/></triggered_effect>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugarRush,buffProcessConsumables"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="add" value="40"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffSugerRushDuration" operation="set" value="73">
+					<requirement name="CVarCompare" cvar="$buffSugerRushDuration" operation="GT" value="73"/></triggered_effect>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffSugerRush,buffProcessConsumables"/>
 			</effect_group>
 		</item>
 
@@ -14615,8 +15292,8 @@
             <property name="Group" value="Food/Cooking,CFFood/Cooking"/>
 
             <effect_group tiered="false">
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="25"/>
-                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
+                <triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="35"/>
                 <triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
             </effect_group>
         </item>
@@ -15392,19 +16069,23 @@
 		<item name="antivenom">
 			<property name="CreativeMode" value="Player"/>
 			<property name="Tags" value="medical"/>
-			<property name="HoldType" value="16"/>
+			<property name="HoldType" value="64"/>
 			<property name="CustomIcon" value="drugPainkillers"/>
 			<property name="CustomIconTint" value="16,128,31"/>
-			<property name="Meshfile" value="@:Other/Items/Health/painkillersPrefab.prefab"/>
+			<property name="Meshfile" value="@:Other/Items/Health/pillBottlePrefab.prefab"/>
 			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
 			<property name="Material" value="Morganic"/>
 			<property name="DescriptionKey" value="antivenomDesc"/>
-			<property name="EconomicValue" value="0"/>
+			<property name="EconomicValue" value="60"/>
 			<property name="Stacknumber" value="500"/>
-			<property name="UnlockedBy" value="craftingMedical"/>
 			<property name="Group" value="Science,CFChemicals,Medical,TCMedical,Basics"/>
 			<property class="Action0">
 				<property name="Class" value="Eat"/>
+				<property name="Delay" value="1.0"/>
+				<property name="Sound_start" value="player_painkillers"/>
+			</property>
+			<property class="Action1">
+				<property name="Class" value="UseOther"/>
 				<property name="Delay" value="1.0"/>
 				<property name="Sound_start" value="player_painkillers"/>
 			</property>
@@ -15425,7 +16106,7 @@
 			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
 			<property name="Material" value="Morganic"/>
 			<property name="DescriptionKey" value="venomDesc"/>
-			<property name="EconomicValue" value="0"/>
+			<property name="EconomicValue" value="15"/>
 			<property name="Stacknumber" value="500"/>
 			<property name="Group" value="Science,CFChemicals,Medical,Basics"/>
 		</item>
@@ -15443,8 +16124,10 @@
 			<effect_group name="meleeHandVenomousSnake" tiered="false">
 				<passive_effect name="ModSlots" operation="base_set" value="0"/>
 				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true"
-				                  buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffPoisoned"
-				                  weights=".11,.07,.07,.05,.29,.36,.11,1"/>
+				                  buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo"
+				                  weights=".11,.07,.07,.05,.29,.36,.11"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="1">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
 			</effect_group>
 		</item>
 
@@ -21532,4 +22215,395 @@
 			<remove xpath="/items/item[@name='gunT1GrenadeLauncher']/effect_group[@name='Action Skills']"/>
 			<remove xpath="/items/item[@name='gunT3GrenadeLauncher']/effect_group[@name='Action Skills']"/>
 	<!-- ===== end of 40mm Fix ===== -->
+
+	<!-- *** THE SWAMPS: bite of the alligator. HoldType 46 hits after 0.38 s, when its jaws snap shut -->
+	<append xpath="/items">
+		<item name="meleeHandSwampAlligator">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.4"/>
+				<property name="Range" value="2.9"/>
+				<property name="Sphere" value=".3"/>
+				<property name="DamageEntity" value="34"/>
+				<property name="DamageBlock" value="35"/>
+			</property>
+			<effect_group name="meleeHandSwampAlligator" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".06,.05,.12,.17,.14,.16,.30"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** THE SWAMPS: bites of the 12 snakes. HoldType 55 hits after 0.5 s, when the head is all the way forward -->
+	<append xpath="/items">
+		<item name="meleeHandSwampReticulatedPython">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="2.2"/>
+				<property name="Range" value="1.83"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="26"/>
+				<property name="DamageBlock" value="10"/>
+			</property>
+			<effect_group name="meleeHandSwampReticulatedPython" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.15"/>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampCoralSnake">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.8"/>
+				<property name="Range" value="1.33"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="10"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampCoralSnake" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.05"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="1">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampSandRacer">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.3"/>
+				<property name="Range" value="1.45"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="9"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampSandRacer" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.1"/>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampRibbonSnake">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.2"/>
+				<property name="Range" value="1.37"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="7"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampRibbonSnake" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.05"/>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampRatSnake">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.8"/>
+				<property name="Range" value="1.51"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="13"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampRatSnake" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.12"/>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampEmberSnake">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.7"/>
+				<property name="Range" value="1.43"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="14"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampEmberSnake" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.1"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="0.8">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampEmeraldViper">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.9"/>
+				<property name="Range" value="1.49"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="17"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampEmeraldViper" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.15"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="0.9">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampAshViper">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="2"/>
+				<property name="Range" value="1.53"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="20"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampAshViper" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.3"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="0.7">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampGhostSnake">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.6"/>
+				<property name="Range" value="1.55"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="16"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampGhostSnake" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.2"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="0.5">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampGoldenViper">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.8"/>
+				<property name="Range" value="1.59"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="24"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampGoldenViper" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.25"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" target="other" cvar="$venomDose" operation="add" value="1">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect> <!-- double dose -->
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="1">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampBogViper">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="2"/>
+				<property name="Range" value="1.61"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="22"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandSwampBogViper" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.2"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="0.8">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+
+		<item name="meleeHandSwampBonePython">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="2.2"/>
+				<property name="Range" value="2.03"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="38"/>
+				<property name="DamageBlock" value="10"/>
+			</property>
+			<effect_group name="meleeHandSwampBonePython" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.04,.04,.12,.14,.1,0.5"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** INFERNAL DOG: bite. HoldType 46 hits after 0.38 s, when the jaws reach you. 3 out of 10 bites set you on fire -->
+	<append xpath="/items">
+		<item name="meleeHandInfernalDog">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.1"/>
+				<property name="Range" value="2"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="20"/>
+				<property name="DamageBlock" value="25"/>
+			</property>
+			<effect_group name="meleeHandInfernalDog" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<passive_effect name="DamageModifier" operation="perc_add" value="3" tags="earth"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".11,.07,.07,.05,.29,.2,.15"/>
+			</effect_group>
+			<effect_group name="meleeHandInfernalDog fire" tiered="false">
+				<requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="30"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffBurningElement"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** MUTATED CRAWFISH: claws. HoldType 46 hits after 0.38 s, when the claw snaps shut -->
+	<append xpath="/items">
+		<item name="meleeHandMutatedCrawfish">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.6"/>
+				<property name="Range" value="2.9"/>
+				<property name="Sphere" value=".3"/>
+				<property name="DamageEntity" value="38"/>
+				<property name="DamageBlock" value="60"/>
+			</property>
+			<effect_group name="meleeHandMutatedCrawfish" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo,buffInfectionCatch" weights=".05,.15,.10,.20,.12,.25,.13"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** BISON: horns. HoldType 46 hits after 0.38 s, when the head comes up -->
+	<append xpath="/items">
+		<item name="meleeHandPlainsBison">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.6"/>
+				<property name="Range" value="2.9"/>
+				<property name="Sphere" value=".3"/>
+				<property name="DamageEntity" value="36"/>
+				<property name="DamageBlock" value="50"/>
+			</property>
+			<effect_group name="meleeHandPlainsBison" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".08,.12,.14,.12,.14,.28,.12"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** HONEY BADGER: bite. HoldType 46 hits after 0.38 s, when its jaws snap shut -->
+	<append xpath="/items">
+		<item name="meleeHandPlainsHoneyBadger">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.0"/>
+				<property name="Range" value="1.7"/>
+				<property name="Sphere" value=".2"/>
+				<property name="DamageEntity" value="16"/>
+				<property name="DamageBlock" value="12"/>
+			</property>
+			<effect_group name="meleeHandPlainsHoneyBadger" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffLegSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryBleedingTwo" weights=".05,.12,.25,.18,.40"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** PANDA: bite and paw -->
+	<append xpath="/items">
+		<item name="meleeHandWildPanda">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.3"/>
+				<property name="Range" value="2.2"/>
+				<property name="Sphere" value="0.3"/>
+				<property name="DamageEntity" value="26"/>
+				<property name="DamageBlock" value="40"/>
+			</property>
+			<effect_group name="meleeHandWildPanda" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.08,.25,.17,.15,.30"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** KILLER PANDA: bite and paw -->
+	<append xpath="/items">
+		<item name="meleeHandKillerPanda">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="46"/>
+			<property class="Action0">
+				<property name="Delay" value="1.1"/>
+				<property name="Range" value="2.4"/>
+				<property name="Sphere" value="0.3"/>
+				<property name="DamageEntity" value="42"/>
+				<property name="DamageBlock" value="80"/>
+			</property>
+			<effect_group name="meleeHandKillerPanda" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffArmSprainedCHTrigger,buffLaceration,buffAbrasionCatch,buffInjuryStunned01CHTrigger,buffInjuryBleedingTwo" weights=".05,.08,.25,.17,.15,.30"/>
+			</effect_group>
+		</item>
+	</append>
+
+	<!-- *** BLACK MAMBA: the strike, always with venom -->
+	<append xpath="/items">
+		<item name="meleeHandWildBlackMamba">
+			<property name="Extends" value="meleeHandMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="HoldType" value="55"/>
+			<property class="Action0">
+				<property name="Delay" value="1.6"/>
+				<property name="Range" value="1.9"/>
+				<property name="Sphere" value="0.2"/>
+				<property name="DamageEntity" value="16"/>
+				<property name="DamageBlock" value="2"/>
+			</property>
+			<effect_group name="meleeHandWildBlackMamba" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="0"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" fireOneBuff="true" buff="buffFatiguedTrigger,buffLaceration,buffAbrasionCatch" weights=".05,.12,.14"/>
+				<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffPoisoned" weights="1">
+					<requirement name="EntityTagCompare" target="other" tags="player"/></triggered_effect>
+			</effect_group>
+		</item>
+	</append>
+
 </configs>

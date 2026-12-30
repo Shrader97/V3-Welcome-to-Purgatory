@@ -482,20 +482,26 @@
         </entity_class>
 
 				<!-- *** ZOMBIE_DOG -->
-		<entity_class name="animalInfernalDog" extends="animalWolf">
+		<entity_class name="animalInfernalDog" extends="animalTemplateHostile">
+			<!-- Model, hitboxes and animations come from SwampsBiome.dll and Resources/SwampDog.dat -->
+			<property name="SwampModel" value="Dog"/>
+			<property name="SwampSkin" value="InfernalDog/InfernalDog"/>
 			<property name="PreviousTier" value="animalCoyote"/>
 			<property name="Class" value="EntityZombieDog"/>
 			<property name="UserSpawnType" value="Menu"/>
 			<property name="EntityFlags" value="animal,zombie"/>
 			<property name="Tags" value="entity,animal,zombie,zombieAnimal,hostile,dog,perkAT03,perkAT04,perkAT05,special"/>
-			<property name="Prefab" value="#@modfolder:Resources/Devildog.unity3d?Infernal_Dog.prefab"/>
-			<property name="PrefabCombined" value="true"/>
+			<property name="Mass" value="95"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
 			<property name="AvatarController" value="AvatarAnimalController" />
             <property name="ModelType" value="Standard" />
             <property name="HasRagdoll" value="false" />
             <property name="HasDeathAnim" value="true" />
             <property name="RootMotion" value="false" />
-			<property name="PhysicsBody" value="devildog"/>
+			<property name="PhysicsBody" value="InfernalDog"/>
 			<property name="SoundRandomTime" value="20"/>
 			<property name="SoundRandom" value="zombiedogroam"/>
 			<property name="SoundAlertTime" value="10"/>
@@ -527,12 +533,19 @@
 			<property name="MoveSpeedAggro" value="1.2, 1.3"/>
 			<property name="MoveSpeedPanic" value="1.5"/>
 
-			<property name="HandItem" value="meleeHandAnimalZombieDog"/>
+			<property name="HandItem" value="meleeHandInfernalDog"/>
+			<property name="MaxTurnSpeed" value="300"/>
+			<property name="ExperienceGain" value="900"/>
+			<property name="MapIcon" value="ui_game_symbol_infernaldog"/>
+			<property name="TrackerIcon" value="ui_game_symbol_infernaldog"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_wolf,clear_sleeper"/>
 
 			<property name="Immunity" value="sickness;disease;wellness"/> <!-- bleeding; -->
 			<property name="PainResistPerHit" value=".9"/>
 
-			<drop event="Harvest" name="foodRawMeat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Infernal Dog Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Infernal Dog Meat" tag="butcherHarvest" count="6"/>
+			<drop event="Harvest" name="foodRawIntestine" tag="butcherHarvest" count="1,12"/>
 			<drop event="Harvest" name="foodRottingFlesh" tag="butcherHarvest" count="10"/> <!-- animalZombieDog -->
 			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="4"/>
 			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="1"/>
@@ -541,8 +554,9 @@
 
 			<!-- <drop event="Destroy" name="resourceAnimalFat" tag="butcherHarvest" count="2"/> -->
 			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="200"/>
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
 				<passive_effect name="BuffResistance" operation="base_set" value="5" tags="buffRadiationPool"/>
+				<passive_effect name="BuffResistance" operation="base_set" value="100" tags="buffIsOnFire,buffBurningEnvironment,buffBurningFlamingArrow,buffBurningMolotov,buffBurningElement"/>
 			</effect_group>
 		</entity_class>
 
@@ -8870,4 +8884,2060 @@
 		</effect_group>
 	</append>
 	<!-- ===== end of Action Skills ===== -->
+
+	<!-- *** THE SWAMPS: alligator. SwampsBiome.dll makes the model (SwampModel) and plays its animations -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalSwampAlligator" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Alligator"/>
+			<property name="PreviousTier" value="animalWolf"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,alligator,perkAT04,perkAT05,special"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampAlligator"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="350"/>
+			<property name="Weight" value="300"/>
+
+			<property name="AISeeOffset" value=".3"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,18,EntityBandit,18,EntityAnimalStag,20"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,14,9,EntityBandit,0,-6,EntityAnimalStag,0,0"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="bearattack"/>
+			<property name="SoundHurt" value="bearpain"/>
+			<property name="SoundDeath" value="beardeath"/>
+			<property name="SoundGiveUp" value="beargiveup"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampAlligator"/>
+			<property name="MoveSpeed" value=".25"/>
+			<property name="MoveSpeedAggro" value=".9, 1.1"/>
+			<property name="SwimSpeed" value="2"/>
+			<property name="MaxTurnSpeed" value="180"/>
+			<property name="PainResistPerHit" value=".5"/>
+			<property name="ExperienceGain" value="1200"/>
+			<property name="DeadBodyHitPoints" value="400"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="900"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Gator Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Gator Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="25"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="6"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="15"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="5"/>
+
+			<property name="MapIcon" value="ui_game_symbol_gator"/>
+			<property name="TrackerIcon" value="ui_game_symbol_gator"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_boar,clear_sleeper"/>
+		</entity_class>
+	</append>
+
+	<!-- *** THE SWAMPS: 12 snakes. Model, animations and colours come from SwampsBiome.dll and Resources/Snakes -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalSwampReticulatedPython" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_1,Eyes_4"/>
+			<property name="SwampGirth" value="1.7"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="2.2"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="120"/>
+			<property name="Weight" value="80"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampReticulatedPython"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.16"/>
+			<property name="MoveSpeedAggro" value=".65, .75"/>
+			<property name="MoveSpeedPanic" value=".75"/>
+			<property name="MaxTurnSpeed" value="110"/>
+			<property name="PainResistPerHit" value="0.5"/>
+			<property name="ExperienceGain" value="400"/>
+			<property name="DeadBodyHitPoints" value="300"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="350"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="9,20"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="4"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="6"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_ReticulatedPython"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_ReticulatedPython"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampCoralSnake" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_2,Eyes_1"/>
+			<property name="SwampGirth" value="1.0"/>
+			<property name="SwampCoils" value="true"/>
+			<property name="SizeScale" value="0.95"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampCoralSnake"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.14"/>
+			<property name="MoveSpeedAggro" value=".7, .8"/>
+			<property name="MoveSpeedPanic" value=".8"/>
+			<property name="MaxTurnSpeed" value="200"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="220"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="55"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="4,9"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="1"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="1"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_CoralSnake"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_CoralSnake"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampSandRacer" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_3,Eyes_3"/>
+			<property name="SwampGirth" value="0.9"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.25"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampSandRacer"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.3"/>
+			<property name="MoveSpeedAggro" value="1.35, 1.5"/>
+			<property name="MoveSpeedPanic" value="1.5"/>
+			<property name="MaxTurnSpeed" value="260"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="180"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="70"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="5,11"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="1"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="2"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_SandRacer"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_SandRacer"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampRibbonSnake" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_4,Eyes_4"/>
+			<property name="SwampGirth" value="0.85"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.05"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampRibbonSnake"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.22"/>
+			<property name="MoveSpeedAggro" value="1.1, 1.2"/>
+			<property name="MoveSpeedPanic" value="1.2"/>
+			<property name="MaxTurnSpeed" value="240"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="120"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="45"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="4,9"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="1"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="1"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_RibbonSnake"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_RibbonSnake"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampRatSnake" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_5,Eyes_4"/>
+			<property name="SwampGirth" value="1.15"/>
+			<property name="SwampCoils" value="true"/>
+			<property name="SizeScale" value="1.4"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampRatSnake"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.18"/>
+			<property name="MoveSpeedAggro" value=".85, .95"/>
+			<property name="MoveSpeedPanic" value=".95"/>
+			<property name="MaxTurnSpeed" value="170"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="180"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="120"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="6,13"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="2"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="2"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_RatSnake"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_RatSnake"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampEmberSnake" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_6,Eyes_4"/>
+			<property name="SwampGirth" value="1.0"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.2"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampEmberSnake"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.2"/>
+			<property name="MoveSpeedAggro" value="1, 1.1"/>
+			<property name="MoveSpeedPanic" value="1.1"/>
+			<property name="MaxTurnSpeed" value="200"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="260"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="95"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="5,11"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="1"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="2"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="3"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_EmberSnake"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_EmberSnake"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampEmeraldViper" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_7,Eyes_4"/>
+			<property name="SwampGirth" value="1.25"/>
+			<property name="SwampCoils" value="true"/>
+			<property name="SizeScale" value="1.35"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampEmeraldViper"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.16"/>
+			<property name="MoveSpeedAggro" value=".8, .95"/>
+			<property name="MoveSpeedPanic" value=".95"/>
+			<property name="MaxTurnSpeed" value="170"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="300"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="130"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="5,12"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="2"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="2"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="3"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_EmeraldViper"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_EmeraldViper"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampAshViper" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_8,Eyes_4"/>
+			<property name="SwampGirth" value="1.45"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.45"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampAshViper"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.14"/>
+			<property name="MoveSpeedAggro" value=".75, .85"/>
+			<property name="MoveSpeedPanic" value=".85"/>
+			<property name="MaxTurnSpeed" value="150"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="320"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="170"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="6,13"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="2"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="3"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="3"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_AshViper"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_AshViper"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampGhostSnake" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_9,Eyes_4"/>
+			<property name="SwampGirth" value="1.15"/>
+			<property name="SwampCoils" value="true"/>
+			<property name="SizeScale" value="1.5"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampGhostSnake"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.24"/>
+			<property name="MoveSpeedAggro" value="1.15, 1.3"/>
+			<property name="MoveSpeedPanic" value="1.3"/>
+			<property name="MaxTurnSpeed" value="210"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="320"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="140"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="6,14"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="2"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="3"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="2"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_GhostSnake"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_GhostSnake"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampGoldenViper" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_10,Eyes_2"/>
+			<property name="SwampGirth" value="1.4"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.6"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampGoldenViper"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.18"/>
+			<property name="MoveSpeedAggro" value=".95, 1.1"/>
+			<property name="MoveSpeedPanic" value="1.1"/>
+			<property name="MaxTurnSpeed" value="170"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="220"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="6,14"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="2"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="4"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="6"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_GoldenViper"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_GoldenViper"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampBogViper" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_11,Eyes_4"/>
+			<property name="SwampGirth" value="1.5"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.65"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="40"/>
+			<property name="Weight" value="20"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampBogViper"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.15"/>
+			<property name="MoveSpeedAggro" value=".8, .9"/>
+			<property name="MoveSpeedPanic" value=".9"/>
+			<property name="MaxTurnSpeed" value="150"/>
+			<property name="PainResistPerHit" value="-1"/>
+			<property name="ExperienceGain" value="380"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="200"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="7,15"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="3"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="4"/>
+			<drop event="Harvest" name="venom" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_BogViper"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_BogViper"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+
+		<entity_class name="animalSwampBonePython" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="Snake"/>
+			<property name="SwampSkin" value="Snake_12,Eyes_4"/>
+			<property name="SwampGirth" value="1.7"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="2.7"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="SwampSnake"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="120"/>
+			<property name="Weight" value="80"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,12,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandSwampBonePython"/>
+			<property name="AttackTimeoutDay" value="1.5"/>
+			<property name="AttackTimeoutNight" value="1.1"/>
+			<property name="MoveSpeed" value="0.18"/>
+			<property name="MoveSpeedAggro" value=".75, .9"/>
+			<property name="MoveSpeedPanic" value=".9"/>
+			<property name="MaxTurnSpeed" value="110"/>
+			<property name="PainResistPerHit" value="0.5"/>
+			<property name="ExperienceGain" value="1000"/>
+			<property name="DeadBodyHitPoints" value="300"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="650"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="11,24"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="7"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="10"/>
+
+			<property name="MapIcon" value="ui_game_symbol_tracking_BonePython"/>
+			<property name="TrackerIcon" value="ui_game_symbol_tracking_BonePython"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+	</append>
+
+	<!-- *** MUTATED CRAWFISH: model, animations and pictures come from SwampsBiome.dll, Resources/SwampCrawfish.dat and Resources/Crawfish -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalMutatedCrawfish" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Crawfish"/>
+			<property name="SwampSkin" value="Crawfish/Body,Crawfish/Horn,Crawfish/Glow"/>
+			<property name="PreviousTier" value="animalWolf"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,crawfish,perkAT04,perkAT05,special"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="MutatedCrawfish"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="350"/>
+			<property name="Weight" value="300"/>
+
+			<property name="AISeeOffset" value=".3"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,18,EntityBandit,18,EntityAnimalStag,20"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,14,9,EntityBandit,0,-6,EntityAnimalStag,0,0"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="spiderroam"/>
+			<property name="SoundSense" value="spidersense"/>
+			<property name="SoundAlert" value="spideralert"/>
+			<property name="SoundAttack" value="spiderattack"/>
+			<property name="SoundHurt" value="spiderpain"/>
+			<property name="SoundDeath" value="spiderdeath"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandMutatedCrawfish"/>
+			<property name="MoveSpeed" value=".2"/>
+			<property name="MoveSpeedAggro" value=".75, .9"/>
+			<property name="SwimSpeed" value="2.2"/>
+			<property name="MaxTurnSpeed" value="150"/>
+			<property name="PainResistPerHit" value=".5"/>
+			<property name="ExperienceGain" value="1800"/>
+			<property name="DeadBodyHitPoints" value="400"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="1400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Crawfish Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Crawfish Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="4"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="25"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="8"/>
+
+			<property name="MapIcon" value="ui_game_symbol_crawfish"/>
+			<property name="TrackerIcon" value="ui_game_symbol_crawfish"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_boar,clear_sleeper"/>
+		</entity_class>
+	</append>
+
+	<!-- *** THE PLAINS: bison. Model, hitboxes and animations come from SwampsBiome.dll and Resources/SwampBison.dat -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalPlainsBison" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Bison"/>
+			<property name="SwampSkin" value="Bison/Bison"/>
+			<property name="PreviousTier" value="animalWolf"/>
+			<property name="IsEnemyEntity" value="false"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,bison,perkAT04,perkAT05,special"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsBison"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="600"/>
+			<property name="Weight" value="300"/>
+
+			<!-- Grazes in peace, until somebody hurts it or comes too close: 7 m in sight, 4 m when it hears something -->
+			<property name="AISeeOffset" value=".6"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,20,EntityBandit,20"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,4,7"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="bearroam"/>
+			<property name="SoundSense" value="bearsense"/>
+			<property name="SoundAlert" value="bearalert"/>
+			<property name="SoundAttack" value="bearattack"/>
+			<property name="SoundHurt" value="bearpain"/>
+			<property name="SoundDeath" value="beardeath"/>
+			<property name="SoundGiveUp" value="beargiveup"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandPlainsBison"/>
+			<property name="MoveSpeed" value=".27"/>
+			<property name="MoveSpeedAggro" value="1.35, 1.5"/>
+			<property name="SwimSpeed" value="1.5"/>
+			<property name="MaxTurnSpeed" value="240"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="1800"/>
+			<property name="DeadBodyHitPoints" value="600"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="2000"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Bison Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Bison Meat" tag="butcherHarvest" count="30"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="30"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="15"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="6"/>
+
+			<property name="MapIcon" value="ui_game_symbol_bison"/>
+			<property name="TrackerIcon" value="ui_game_symbol_bison"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_bear,clear_sleeper"/>
+		</entity_class>
+	</append>
+
+	<!-- *** THE PLAINS: elk, pronghorn and honey badger. Models, hitboxes and animations come from SwampsBiome.dll and Resources -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalPlainsElk" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Elk"/>
+			<property name="SwampSkin" value="Elk/Elk"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,deer,elk,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsElk"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="330"/>
+			<property name="Weight" value="300"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="37"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundRandom" value="stagroam"/>
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".32"/>
+			<property name="MoveSpeedPanic" value="1.7"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="700"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="350"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Elk Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Elk Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="14"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_elk"/>
+			<property name="TrackerIcon" value="ui_game_symbol_elk"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsPronghorn" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Pronghorn"/>
+			<property name="SwampSkin" value="Pronghorn/Pronghorn"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,deer,pronghorn,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsPronghorn"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="55"/>
+			<property name="Weight" value="60"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="42"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundRandom" value="stagroam"/>
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".26"/>
+			<property name="MoveSpeedPanic" value="2.3"/>
+			<property name="MaxTurnSpeed" value="420"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="450"/>
+			<property name="DeadBodyHitPoints" value="350"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="130"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Pronghorn Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Pronghorn Meat" tag="butcherHarvest" count="12"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="5"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="4"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="5"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="2"/>
+
+			<property name="MapIcon" value="ui_game_symbol_pronghorn"/>
+			<property name="TrackerIcon" value="ui_game_symbol_pronghorn"/>
+			<property name="NavObject" value="animaltracking_doe"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHoneyBadger" extends="animalTemplateHostile">
+			<property name="SwampModel" value="HoneyBadger"/>
+			<property name="SwampSkin" value="HoneyBadger/HoneyBadger"/>
+			<property name="PreviousTier" value="animalCoyote"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="IsEnemyEntity" value="false"/>
+			<property name="Tags" value="entity,animal,hostile,badger,perkAT03,perkAT04,perkAT05,strong"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHoneyBadger"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="45"/>
+			<property name="Weight" value="40"/>
+
+			<!-- Afraid of nothing: it goes for people and for zombies that come close, and never runs away -->
+			<property name="AISeeOffset" value=".25"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,20,EntityBandit,20,EntityZombie,14"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,14,10,EntityBandit,0,-6,EntityZombie,0,-6"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="boarroam"/>
+			<property name="SoundSense" value="boarsense"/>
+			<property name="SoundAlert" value="boaralert"/>
+			<property name="SoundAttack" value="boarattack"/>
+			<property name="SoundHurt" value="boarpain"/>
+			<property name="SoundDeath" value="boardeath"/>
+			<property name="SoundGiveUp" value="boargiveup"/>
+			<property name="SoundStepType" value="dogstep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandPlainsHoneyBadger"/>
+			<property name="MoveSpeed" value=".15"/>
+			<property name="MoveSpeedAggro" value="1.15, 1.35"/>
+			<property name="SwimSpeed" value="1.2"/>
+			<property name="MaxTurnSpeed" value="400"/>
+			<property name="PainResistPerHit" value="1"/>
+			<property name="ExperienceGain" value="800"/>
+			<property name="DeadBodyHitPoints" value="250"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Honey Badger Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Honey Badger Meat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="foodRawIntestine" tag="butcherHarvest" count="2"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="5"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="3"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="1"/>
+
+			<property name="MapIcon" value="ui_game_symbol_honeybadger"/>
+			<property name="TrackerIcon" value="ui_game_symbol_honeybadger"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_coyote,clear_sleeper"/>
+		</entity_class>
+	</append>
+
+	<!-- *** THE PLAINS: wild horses in nine colours. Model, hitboxes and animations come from SwampsBiome.dll and Resources/SwampHorse.dat, the colours from Resources/Horse -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalPlainsHorseChestnut" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Chestnut"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseBay" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Bay"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseBlack" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Black"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseWhite" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/White"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseDappleGrey" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/DappleGrey"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorsePalomino" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Palomino"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseBuckskin" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Buckskin"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorsePinto" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Pinto"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+
+		<entity_class name="animalPlainsHorseAppaloosa" extends="animalTemplateTimid">
+			<property name="SwampModel" value="Horse"/>
+			<property name="SwampSkin" value="Horse/Appaloosa"/>
+			<property name="PreviousTier" value="animalStag"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,horse,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="PlainsHorse"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="500"/>
+			<property name="Weight" value="450"/>
+
+			<!-- Runs away from people and zombies, but not from the bison that it grazes with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="SightRange" value="40"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=bandit,player,zombie;safeFlags=timid"/>
+
+			<property name="SoundAlert" value="stagalert"/>
+			<property name="SoundHurt" value="stagpain"/>
+			<property name="SoundDeath" value="stagdeath"/>
+			<property name="SoundStepType" value="animalhoofstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".36"/>
+			<property name="MoveSpeedPanic" value="2"/>
+			<property name="MaxTurnSpeed" value="360"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="500"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Horse Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Horse Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="8"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_horse"/>
+			<property name="TrackerIcon" value="ui_game_symbol_horse"/>
+			<property name="NavObject" value="animaltracking_stag"/>
+		</entity_class>
+	</append>
+
+	<!-- *** Panda (forest), fennec fox (desert) and black mamba (desert and plains). Models, hitboxes and animations come from SwampsBiome.dll and Resources -->
+	<append xpath="/entity_classes">
+		<entity_class name="animalWildPanda" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Panda"/>
+			<property name="SwampSkin" value="Panda/Panda,Panda/PandaFur"/>
+			<property name="PreviousTier" value="animalBear"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="IsEnemyEntity" value="false"/>
+			<property name="Tags" value="entity,animal,bear,panda,perkAT03,perkAT04,perkAT05,strong"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="WildPanda"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="140"/>
+			<property name="Weight" value="160"/>
+
+			<!-- Peaceful. It eats, sleeps and strolls around, but whoever hurts it has a bear to deal with -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="ApproachAndAttackTarget" data="class=EntityPlayer,25,EntityBandit,25,EntityZombie,20"/>
+			<property name="AITask-3" value="Look"/>
+			<property name="AITask-4" value="Wander"/>
+			<property name="AITask-5" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value=""/>
+
+			<property name="SoundRandom" value="bearroam"/>
+			<property name="SoundSense" value="bearsense"/>
+			<property name="SoundAlert" value="bearalert"/>
+			<property name="SoundAttack" value="bearattack"/>
+			<property name="SoundHurt" value="bearpain"/>
+			<property name="SoundDeath" value="beardeath"/>
+			<property name="SoundGiveUp" value="beargiveup"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandWildPanda"/>
+			<property name="MoveSpeed" value=".24"/>
+			<property name="MoveSpeedAggro" value="1.1, 1.3"/>
+			<property name="SwimSpeed" value="1.2"/>
+			<property name="MaxTurnSpeed" value="280"/>
+			<property name="PainResistPerHit" value="1"/>
+			<property name="ExperienceGain" value="900"/>
+			<property name="DeadBodyHitPoints" value="600"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="700"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Panda Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Panda Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_panda"/>
+			<property name="TrackerIcon" value="ui_game_symbol_panda"/>
+			<property name="NavObject" value="animaltracking_bear"/>
+		</entity_class>
+
+		<entity_class name="animalWildPandaKind" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Panda"/>
+			<property name="SwampSkin" value="Panda/PandaKind,Panda/PandaKindFur"/>
+			<property name="PreviousTier" value="animalBear"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="IsEnemyEntity" value="false"/>
+			<property name="Tags" value="entity,animal,bear,panda,perkAT03,perkAT04,perkAT05,strong"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="WildPanda"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="140"/>
+			<property name="Weight" value="160"/>
+
+			<!-- Kind. It never harms a player, not even one who hurts it, and goes for the zombies that come near. When it is badly hurt it runs.
+			     SwampFriendly: the player's own turrets leave it alone -->
+			<property name="SwampFriendly" value="true"/>
+			<property name="AISeeOffset" value=".5"/>
+			<property name="AITask-1" value="RunawayWhenHurt" data="runChance=1;healthPer=.3"/>
+			<property name="AITask-2" value="BreakBlock"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityZombie,20,EntityBandit,20,EntityEnemyAnimal,20"/>
+			<property name="AITask-4" value="Look"/>
+			<property name="AITask-5" value="Wander"/>
+			<property name="AITask-6" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityZombie,EntityBandit,EntityEnemyAnimal"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityZombie,0,14"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="bearroam"/>
+			<property name="SoundSense" value="bearsense"/>
+			<property name="SoundAlert" value="bearalert"/>
+			<property name="SoundAttack" value="bearattack"/>
+			<property name="SoundHurt" value="bearpain"/>
+			<property name="SoundDeath" value="beardeath"/>
+			<property name="SoundGiveUp" value="beargiveup"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandWildPanda"/>
+			<property name="MoveSpeed" value=".24"/>
+			<property name="MoveSpeedAggro" value="1.1, 1.3"/>
+			<property name="MoveSpeedPanic" value="1.3"/>
+			<property name="SwimSpeed" value="1.2"/>
+			<property name="MaxTurnSpeed" value="280"/>
+			<property name="PainResistPerHit" value="1"/>
+			<property name="ExperienceGain" value="300"/>
+			<property name="DeadBodyHitPoints" value="600"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="1000"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Panda Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Panda Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_panda"/>
+			<property name="TrackerIcon" value="ui_game_symbol_panda"/>
+			<property name="NavObject" value="animaltracking_bear"/>
+		</entity_class>
+
+		<entity_class name="animalWildPandaKiller" extends="animalTemplateHostile">
+			<property name="SwampModel" value="Panda"/>
+			<property name="SwampSkin" value="Panda/PandaKiller,Panda/PandaKillerFur"/>
+			<property name="SizeScale" value="1.15"/>
+			<property name="PreviousTier" value="animalBear"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="IsEnemyEntity" value="true"/>
+			<property name="Tags" value="entity,animal,hostile,bear,panda,perkAT03,perkAT04,perkAT05,strong"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="WildPanda"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="220"/>
+			<property name="Weight" value="250"/>
+
+			<!-- Killer. Goes for everybody on sight and does not give up easily -->
+			<property name="AISeeOffset" value=".5"/>
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="DestroyArea"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,40,EntityBandit,30,EntityZombie,20,EntityAnimalStag,30,EntityEnemyAnimal,20"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,20,18,EntityBandit,0,10,EntityZombie,0,6"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundRandom" value="bearroam"/>
+			<property name="SoundSense" value="bearsense"/>
+			<property name="SoundAlert" value="bearalert"/>
+			<property name="SoundAttack" value="bearattack"/>
+			<property name="SoundHurt" value="bearpain"/>
+			<property name="SoundDeath" value="beardeath"/>
+			<property name="SoundGiveUp" value="beargiveup"/>
+			<property name="SoundStepType" value="animalhvystep"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandKillerPanda"/>
+			<property name="MoveSpeed" value=".3"/>
+			<property name="MoveSpeedAggro" value="1.45, 1.65"/>
+			<property name="SwimSpeed" value="1.2"/>
+			<property name="MaxTurnSpeed" value="320"/>
+			<property name="PainResistPerHit" value="1"/>
+			<property name="ExperienceGain" value="2000"/>
+			<property name="DeadBodyHitPoints" value="600"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="1400"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Panda Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Panda Meat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="16"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="20"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="10"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="4"/>
+			<drop event="Harvest" name="resourceTestosteroneExtract" tag="butcherHarvest" count="1"/>
+
+			<property name="MapIcon" value="ui_game_symbol_panda"/>
+			<property name="TrackerIcon" value="ui_game_symbol_panda"/>
+			<property name="NavObject" value="animaltracking_bear"/>
+		</entity_class>
+
+		<entity_class name="animalWildFennecFox" extends="animalTemplateTimid">
+			<property name="SwampModel" value="FennecFox"/>
+			<property name="SwampSkin" value="FennecFox/FennecFox,FennecFox/FennecFoxFur"/>
+			<property name="PreviousTier" value="animalRabbit"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,fox,fennec,perkAT01,perkAT02,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="WildFennecFox"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="RotateToGround" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="8"/>
+			<property name="Weight" value="10"/>
+
+			<!-- Shy and quick: runs away from people, zombies and bigger animals -->
+			<property name="AISeeOffset" value=".3"/>
+			<property name="SightRange" value="22"/>
+			<property name="AITask-2" value="RunawayFromEntity" data="flags=animal,bandit,player,zombie;safeFlags=timid;safeDistance=20"/>
+
+			<property name="SoundHurt" value="rabbitpain"/>
+			<property name="SoundDeath" value="rabbitdeath"/>
+			<property name="SoundStepType" value="animallightstep"/>
+
+			<!-- Gameplay -->
+			<property name="MoveSpeed" value=".13"/>
+			<property name="MoveSpeedPanic" value="1.35"/>
+			<property name="MaxTurnSpeed" value="500"/>
+			<property name="PainResistPerHit" value=".75"/>
+			<property name="ExperienceGain" value="250"/>
+			<property name="DeadBodyHitPoints" value="100"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="40"/>
+			</effect_group>
+
+			<drop event="Harvest" name="Raw Fennec Fox Meat" count="0" tool_category="Butcher"/>
+			<drop event="Harvest" name="Raw Fennec Fox Meat" tag="butcherHarvest" count="5"/>
+			<drop event="Harvest" name="resourceLeather" tag="butcherHarvest" count="3"/>
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="1"/>
+			<drop event="Harvest" name="resourceBone" tag="butcherHarvest" count="2"/>
+			<drop event="Harvest" name="resourceBone" tag="allToolsHarvest" count="1"/>
+
+			<property name="MapIcon" value="ui_game_symbol_fennecfox"/>
+			<property name="TrackerIcon" value="ui_game_symbol_fennecfox"/>
+			<property name="NavObject" value="animaltracking_rabbit"/>
+		</entity_class>
+
+		<entity_class name="animalWildBlackMamba" extends="animalTemplateHostile">
+			<property name="Class" value="EntityAnimalSnake"/>
+			<property name="SwampModel" value="BlackMamba"/>
+			<property name="SwampSkin" value="BlackMamba/BlackMamba"/>
+			<property name="SwampCoils" value="false"/>
+			<property name="SizeScale" value="1.15"/>
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,animal,hostile,snake,perkAT03,perkAT04,perkAT05"/>
+			<property name="AvatarController" value="AvatarAnimalController"/>
+			<property name="ModelType" value="Standard"/>
+			<property name="PhysicsBody" value="WildBlackMamba"/>
+			<property name="HasRagdoll" value="false"/>
+			<property name="RagdollOnDeathChance" value="0"/>
+			<property name="HasDeathAnim" value="true"/>
+			<property name="RootMotion" value="false"/>
+			<property name="LookAtAngle" value="0"/>
+			<property name="CanBigHead" value="false"/>
+			<property name="CanClimbLadders" value="false"/>
+			<property name="Mass" value="15"/>
+			<property name="Weight" value="15"/>
+			<property name="Faction" value="undead"/>
+
+			<property name="AITask-1" value="BreakBlock"/>
+			<property name="AITask-2" value="Territorial"/>
+			<property name="AITask-3" value="ApproachAndAttackTarget" data="class=EntityPlayer,15,EntityNPC,15"/>
+			<property name="AITask-4" value="ApproachSpot"/>
+			<property name="AITask-5" value="Look"/>
+			<property name="AITask-6" value="Wander"/>
+			<property name="AITask-7" value=""/>
+			<property name="AITarget-1" value="SetAsTargetIfHurt" data="class=EntityPlayer"/>
+			<property name="AITarget-2" value="BlockingTargetTask"/>
+			<property name="AITarget-3" value="SetNearestEntityAsTarget" data="class=EntityPlayer,14,15"/>
+			<property name="AITarget-4" value=""/>
+
+			<property name="SoundHurt" value="snakepain"/>
+			<property name="SoundDeath" value="snakepain"/>
+			<property name="SoundRandom" value="snakeroam"/>
+			<property name="SoundSense" value="snakesense"/>
+			<property name="SoundAlert" value="snakealert"/>
+			<property name="SoundAttack" value="snakeattack"/>
+			<property name="SoundStepType" value="snakeslither"/>
+
+			<!-- Gameplay -->
+			<property name="HandItem" value="meleeHandWildBlackMamba"/>
+			<property name="AttackTimeoutDay" value="1.2"/>
+			<property name="AttackTimeoutNight" value=".9"/>
+			<property name="MoveSpeed" value=".12"/>
+			<property name="MoveSpeedAggro" value=".95, 1.1"/>
+			<property name="MoveSpeedPanic" value="1.1"/>
+			<property name="MaxTurnSpeed" value="220"/>
+			<property name="PainResistPerHit" value="0.5"/>
+			<property name="ExperienceGain" value="600"/>
+			<property name="DeadBodyHitPoints" value="150"/>
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="160"/>
+			</effect_group>
+
+			<drop event="Harvest" name="resourceAnimalFat" tag="butcherHarvest" count="3,6"/>
+			<drop event="Destroy" name="Raw Snake Eggs" tag="butcherHarvest" count="2,4"/>
+			<drop event="Destroy" name="Raw Snake Meat" tag="butcherHarvest" count="3"/>
+			<drop event="Destroy" name="resourceLeather" tag="butcherHarvest" count="4"/>
+
+			<property name="MapIcon" value="ui_game_symbol_blackmamba"/>
+			<property name="TrackerIcon" value="ui_game_symbol_blackmamba"/>
+			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_snake,clear_sleeper"/>
+		</entity_class>
+	</append>
+
 </configs>

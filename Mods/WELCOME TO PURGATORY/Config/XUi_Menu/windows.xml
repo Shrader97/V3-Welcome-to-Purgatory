@@ -10,4 +10,11 @@
             anchor_right="#cam,1,5"
             anchor_top="#cam,1,5"	/>
     </append>
+
+	<!-- The Swamps and the Plains: a sixth and seventh biome setting in the advanced world generation. SwampsBiome.dll fills them in -->
+	<set xpath="/windows/window[@name='worldGeneration']//grid[@name='biomes']/@rows">7</set>
+
+	<!-- Bigger random worlds: 12k, 14k, 16k, 20k and 22k. SwampsBiome.dll makes the last two possible -->
+	<append xpath="//combobox[@name='WorldSize']/@values">,12288,14336,16384,20480,22528</append>
+	<append xpath="//browsergameoptioncombined[@name='WorldSize']/@values">,12288,14336,16384,20480,22528</append>
 </configs>

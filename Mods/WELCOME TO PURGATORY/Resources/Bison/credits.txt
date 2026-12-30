@@ -1,0 +1,2 @@
+This work is based on "Bison buffalo" (https://sketchfab.com/3d-models/bison-buffalo-317d538305cc4b3e993489edd9d52277) by iRahulRajput (https://sketchfab.com/rt699448) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+Changed for this mod: fewer triangles, new textures made from the original ones, skeleton and animations added.

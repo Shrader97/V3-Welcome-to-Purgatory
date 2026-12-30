@@ -1,0 +1,13 @@
+Model Information:
+* title:	Fennec Fox - 97-Bone Rig, Fur, Teeth & Anims
+* source:	https://sketchfab.com/3d-models/fennec-fox-97-bone-rig-fur-teeth-anims-99e7abf896d04077ae504ab232925f54
+* author:	Animal Animator (https://sketchfab.com/animalanimator)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fennec Fox - 97-Bone Rig, Fur, Teeth & Anims" (https://sketchfab.com/3d-models/fennec-fox-97-bone-rig-fur-teeth-anims-99e7abf896d04077ae504ab232925f54) by Animal Animator (https://sketchfab.com/animalanimator) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Changed for this mod: fewer triangles, new textures made from the original ones, fewer bones, some animations added.

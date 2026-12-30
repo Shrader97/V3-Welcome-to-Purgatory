@@ -1,0 +1,11 @@
+<configs>
+	<!-- *** INFERNAL DOG HORDE: works like the game's own dog horde (stages 20 and 34 of WanderingHorde).
+	     The game picks the stage from your game stage, and starts over every 50: 30 also means 80, 130, ...
+	     These three stages were ordinary zombie hordes before. -->
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='30']/spawn/@group">InfernalDogGroup</set>
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='30']/spawn/@num">5</set>
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='39']/spawn/@group">InfernalDogGroup</set>
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='39']/spawn/@num">6</set>
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='46']/spawn/@group">InfernalDogGroup</set>
+	<set xpath="/gamestages/spawner[@name='WanderingHorde']/gamestage[@stage='46']/spawn/@num">7</set>
+</configs>

@@ -154,8 +154,11 @@
             <item name="BBQ Chips"  count="1" loot_prob_template="high"/>
             <item name="BlueBerry Soda"  count="1" loot_prob_template="high"/>
             <item name="Butter"  count="1" loot_prob_template="medHigh"/>
+            <item name="Can of Asparagus"  count="1" loot_prob_template="medHigh"/>
+            <item name="Can of Beans"  count="1" loot_prob_template="high"/>
             <item name="Can of Sardines"  count="1" loot_prob_template="med"/>
             <item name="Can of Shark"  count="1" loot_prob_template="high"/>
+            <item name="Can of Tomato Paste"  count="1" loot_prob_template="medHigh"/>
             <item name="Cheese Steak Chips"  count="1" loot_prob_template="high"/>
             <item name="Chili Bomb Bacon"  count="1" loot_prob_template="medHigh"/>
             <item name="Classic Chips"  count="1" loot_prob_template="med"/>
@@ -2423,4 +2426,12 @@
         <item name="itemModsSkillMagazine"/>
     </append-->
 	<!-- ===== end zzMrCaveman's Accessory's ===== -->
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupMedicalAll']">
+        <item name="antivenom" loot_prob_template="med"/>
+    </append>
+    <append xpath="/lootcontainers/lootgroup[@name='groupMedicalUncommon']">
+        <item name="antivenom" loot_prob_template="med"/>
+    </append>
+
 </configs>

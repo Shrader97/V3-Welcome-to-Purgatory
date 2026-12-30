@@ -1,0 +1,2 @@
+This work is based on "Elk Free" (https://sketchfab.com/3d-models/elk-free-eab6a0eadeef48038900a372fab77645) by Freeusdz.com (https://sketchfab.com/Yitzy) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/).
+No commercial use. Changed for this mod: fewer triangles, new textures made from the original ones, skeleton and animations added.

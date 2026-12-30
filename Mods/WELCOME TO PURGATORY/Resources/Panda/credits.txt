@@ -1,0 +1,13 @@
+Model Information:
+* title:	Giant Panda: Rigged, Animated, Realistic Fur
+* source:	https://sketchfab.com/3d-models/giant-panda-rigged-animated-realistic-fur-6a13eaa35143434392693c7f56fd9c7f
+* author:	Animal Animator (https://sketchfab.com/animalanimator)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Giant Panda: Rigged, Animated, Realistic Fur" (https://sketchfab.com/3d-models/giant-panda-rigged-animated-realistic-fur-6a13eaa35143434392693c7f56fd9c7f) by Animal Animator (https://sketchfab.com/animalanimator) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Changed for this mod: fewer triangles, new textures made from the original ones, fewer bones, some animations added.

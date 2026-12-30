@@ -17,22 +17,26 @@
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsBurntForestAny']">
+		<e n="animalInfernalDog" p="3"/>
 		<e n="animalCottonMouth" p="5"/>
 		<e n="animalAnacondaSnake" p="5"/>
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsBurntForestNight']">
+		<e n="animalInfernalDog" p="5"/>
 		<e n="animalCottonMouth" p="5"/>
 		<e n="animalAnacondaSnake" p="5"/>
 		<e n="animalMiniBossGrace" p="5"/>
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsDesert']">
+		<e n="animalWildBlackMamba" p="8"/>
 		<e n="animalCottonMouth" p="5"/>
 		<e n="animalAnacondaSnake" p="5"/>
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsDesertNight']">
+		<e n="animalWildBlackMamba" p="5"/>
 		<e n="animalCottonMouth" p="5"/>
 		<e n="animalAnacondaSnake" p="5"/>
 		<e n="animalFeralHouseCat" p="5"/>
@@ -48,6 +52,7 @@
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsWasteland']">
+		<e n="animalInfernalDog" p="5"/>
 		<e n="animalExplodingZombieDog" p="5"/>
 		<e n="animalExplodingDireWolf" p="5"/>
 		<e n="animalFeralHouseCat" p="5"/>
@@ -56,6 +61,7 @@
 	</append>
 	
 	<append xpath="/entitygroups/entitygroup[@name='EnemyAnimalsWastelandNight']">
+		<e n="animalInfernalDog" p="5"/>
 		<e n="animalExplodingZombieDog" p="5"/>
 		<e n="animalExplodingDireWolf" p="5"/>
 		<e n="animalFeralHouseCat" p="5"/>
@@ -9111,5 +9117,161 @@
 
 
 
+
+
+	<!-- *** THE SWAMPS -->
+	<append xpath="/entitygroups">
+		<entitygroup name="ZombiesSwamps">
+			<e n="zombieParasite"/>
+			<e n="zombieParasiteCrawler" p="0.6"/>
+			<e n="zombieParasiteSpider" p="0.6"/>
+			<e n="zombieParasiteFeral" p="0.3"/>
+			<e n="zombiePlagueSpitter" p="0.6"/>
+			<e n="zombieWalker" p="0.6"/>
+			<e n="zombieLumberjack" p="0.4"/>
+			<e n="zombieFarmer" p="0.3"/>
+			<e n="zombieMutated" p="0.4"/>
+			<e n="animalSwampAlligator" p="0.4"/>
+			<e n="animalMutatedCrawfish" p="0.2"/>
+			<e n="animalCottonMouth" p="0.5"/>
+			<e n="animalHornet" p="0.4"/>
+			<e n="zombieJason" p="0.1"/>
+		</entitygroup>
+		<entitygroup name="ZombiesSwampsNight">
+			<e n="zombieParasiteFeral"/>
+			<e n="zombieParasiteFeralCrawler" p="0.6"/>
+			<e n="zombieParasiteFeralSpider" p="0.6"/>
+			<e n="zombieParasiteRadiated" p="0.25"/>
+			<e n="zombiePlagueSpitterFeral" p="0.6"/>
+			<e n="zombiePlagueSpitterRadiated" p="0.2"/>
+			<e n="zombieFeralWalker" p="0.6"/>
+			<e n="zombieFarmerFeral" p="0.3"/>
+			<e n="zombieMutatedFeral" p="0.4"/>
+			<e n="zombieWightFeral" p="0.3"/>
+			<e n="animalSwampAlligator" p="0.3"/>
+			<e n="animalMutatedCrawfish" p="0.3"/>
+			<e n="animalAnacondaSnake" p="0.3"/>
+			<e n="animalHornet" p="0.5"/>
+			<e n="zombieJasonFeral" p="0.15"/>
+		</entitygroup>
+		<entitygroup name="EnemyAnimalsSwamps">
+			<e n="animalSwampAlligator" p="35"/>
+			<e n="animalMutatedCrawfish" p="20"/>
+			<e n="animalCottonMouth" p="10"/>
+			<e n="animalAnacondaSnake" p="10"/>
+			<e n="animalSwampReticulatedPython" p="6"/>
+			<e n="animalSwampCoralSnake" p="5"/>
+			<e n="animalSwampSandRacer" p="6"/>
+			<e n="animalSwampRibbonSnake" p="7"/>
+			<e n="animalSwampRatSnake" p="7"/>
+			<e n="animalSwampEmberSnake" p="5"/>
+			<e n="animalSwampEmeraldViper" p="6"/>
+			<e n="animalSwampAshViper" p="5"/>
+			<e n="animalSwampGhostSnake" p="4"/>
+			<e n="animalSwampGoldenViper" p="2"/>
+			<e n="animalSwampBogViper" p="7"/>
+			<e n="animalSwampBonePython" p="2"/>
+			<e n="animalHornet" p="15"/>
+			<e n="animalZombieBoar" p="10"/>
+			<e n="none" p="20"/>
+		</entitygroup>
+	</append>
+
+	<!-- *** INFERNAL DOG: the pack for the wandering horde, see gamestages.xml -->
+	<append xpath="/entitygroups">
+		<entitygroup name="InfernalDogGroup">
+			<e n="animalInfernalDog"/>
+		</entitygroup>
+	</append>
+
+	<!-- The Plains -->
+	<append xpath="/entitygroups">
+		<entitygroup name="ZombiesPlains">
+			<e n="zombieFarmer" p="2"/>
+			<e n="zombieFarmerFeral" p=".1"/>
+			<e n="zombieCowboy" p="2"/>
+			<e n="zombieCowboyFeral" p=".1"/>
+			<e n="zombieLumberjack" p=".5"/>
+			<e n="zombieBoe"/>
+			<e n="zombieJoe"/>
+			<e n="zombieSteve"/>
+			<e n="zombieMoe"/>
+			<e n="zombieYo"/>
+			<e n="zombieTomClark"/>
+			<e n="zombieArlene"/>
+			<e n="zombieDarlene"/>
+			<e n="zombieMarlene"/>
+			<e n="zombieSteveCrawler"/>
+			<e n="zombieWalker"/>
+			<e n="zombieUtilityWorker" p=".3"/>
+			<e n="zombieBiker" p=".3"/>
+		</entitygroup>
+		<entitygroup name="BisonPlains">
+			<e n="animalPlainsBison" p="30"/>
+			<e n="none" p="90"/>
+		</entitygroup>
+		<entitygroup name="HerdsPlains">
+			<e n="animalPlainsPronghorn" p="20"/>
+			<e n="animalPlainsElk" p="12"/>
+			<e n="none" p="101"/>
+		</entitygroup>
+		<entitygroup name="HorsesPlains">
+			<e n="animalPlainsHorseChestnut" p="5"/>
+			<e n="animalPlainsHorseBay" p="5"/>
+			<e n="animalPlainsHorseBlack" p="4"/>
+			<e n="animalPlainsHorseWhite" p="2"/>
+			<e n="animalPlainsHorseDappleGrey" p="3"/>
+			<e n="animalPlainsHorsePalomino" p="3"/>
+			<e n="animalPlainsHorseBuckskin" p="4"/>
+			<e n="animalPlainsHorsePinto" p="3"/>
+			<e n="animalPlainsHorseAppaloosa" p="3"/>
+			<e n="none" p="113"/>
+		</entitygroup>
+		<entitygroup name="WildGamePlains">
+			<e n="animalDoe" p="10"/>
+			<e n="animalStag" p="8"/>
+			<e n="animalRabbit" p="10"/>
+			<e n="animalChicken" p="7"/>
+			<e n="none" p="65"/>
+		</entitygroup>
+		<entitygroup name="EnemyAnimalsPlains">
+			<e n="animalPlainsHoneyBadger" p="10"/>
+			<e n="animalCoyote" p="15"/>
+			<e n="animalSnake" p="7"/>
+			<e n="animalWildBlackMamba" p="5"/>
+			<e n="animalBoar" p="6"/>
+			<e n="animalCottonMouth" p="4"/>
+			<e n="none" p="68"/>
+		</entitygroup>
+		<entitygroup name="EnemyAnimalsPlainsNight">
+			<e n="animalPlainsHoneyBadger" p="10"/>
+			<e n="animalCoyote" p="15"/>
+			<e n="animalWolf" p="10"/>
+			<e n="animalBoar" p="6"/>
+			<e n="animalSnake" p="4"/>
+			<e n="none" p="65"/>
+		</entitygroup>
+	</append>
+
+	<!-- *** Pandas in the forest (killer pandas only at night, and in the burnt forest), fennec foxes in the desert -->
+	<append xpath="/entitygroups">
+		<entitygroup name="PandasForest">
+			<e n="animalWildPanda" p="16"/>
+			<e n="animalWildPandaKind" p="14"/>
+			<e n="none" p="70"/>
+		</entitygroup>
+		<entitygroup name="KillerPandasForestNight">
+			<e n="animalWildPandaKiller" p="15"/>
+			<e n="none" p="85"/>
+		</entitygroup>
+		<entitygroup name="KillerPandasBurntForest">
+			<e n="animalWildPandaKiller" p="22"/>
+			<e n="none" p="78"/>
+		</entitygroup>
+		<entitygroup name="FennecFoxesDesert">
+			<e n="animalWildFennecFox" p="35"/>
+			<e n="none" p="65"/>
+		</entitygroup>
+	</append>
 
 </configs>

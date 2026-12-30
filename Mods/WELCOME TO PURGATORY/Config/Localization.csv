@@ -783,7 +783,8 @@ BehemothDNADesc,"DNA of a Behemoth. it is for alchemy."
 
 antivenom,"Anti-venom"
 antivenomDesc,"Use this to instantly remove the effects of venom.\n\nCan be crafted at the campfire, in a cooking pot, or use a beaker to save on ingredients."
-buffPoisonedDesc,"You're envenomed. Your attributes are lowered by one, and you are slowly taking damage.\n\nYou'll want some antivenom, and fast."
+buffPoisonedDesc,"You're envenomed. Your attributes are lowered by one, and you are slowly taking damage. More bites make it worse.\n\nYou'll want some antivenom, and fast."
+buffPoisonedTooltip,"You have been poisoned by a snake! Use antivenom."
 buffPoisonedName,Envenomed!
 venomDesc,"Key ingredient for antivenom."
 
@@ -1672,3 +1673,323 @@ WorkingStoveDesc,"An electric stove for cooking. It burns no wood.\n\nUse a Wire
 poweredStoveNoPower,No power. Connect it with a Wire Tool.
 stovePowerOutlet,Stove Power Outlet (old)
 stovePowerOutletDesc,"No longer needed, the stove is wired directly now. Works as a plain wire relay."
+biome_swamps,The Swamps
+xuiSwamps,Swamps
+biome_plains,The Plains
+xuiPlainsBiome,Plains
+animalPlainsBison,Bison
+animalPlainsElk,Elk
+animalPlainsPronghorn,Pronghorn
+animalPlainsHoneyBadger,Honey Badger
+animalPlainsHorseChestnut,Chestnut Horse
+animalPlainsHorseBay,Bay Horse
+animalPlainsHorseBlack,Black Horse
+animalPlainsHorseWhite,White Horse
+animalPlainsHorseDappleGrey,Dapple Grey Horse
+animalPlainsHorsePalomino,Palomino Horse
+animalPlainsHorseBuckskin,Buckskin Horse
+animalPlainsHorsePinto,Pinto Horse
+animalPlainsHorseAppaloosa,Appaloosa Horse
+treeSwampCypress,Swamp Cypress
+treeSwampWeeping,Weeping Swamp Tree
+swampMossRock,Mossy Boulder
+treeSwampCypressLarge,Large Swamp Cypress
+treeSwampWeepingLarge,Large Weeping Swamp Tree
+animalSwampAlligator,Swamp Alligator
+animalSwampReticulatedPython,Reticulated Python
+animalSwampCoralSnake,Coral Snake
+animalSwampSandRacer,Sand Racer
+animalSwampRibbonSnake,Redstripe Ribbon Snake
+animalSwampRatSnake,Copperstripe Rat Snake
+animalSwampEmberSnake,Hooded Ember Snake
+animalSwampEmeraldViper,Emerald Tree Viper
+animalSwampAshViper,Ash Viper
+animalSwampGhostSnake,Ghost Snake
+animalSwampGoldenViper,Golden Viper
+animalSwampBogViper,Bog Viper
+animalSwampBonePython,Bone Python
+animalInfernalDog,Infernal Dog
+animalMutatedCrawfish,Mutated Crawfish
+Raw Crawfish Meat,Raw Crawfish Meat
+Raw Crawfish MeatDesc,"Tail meat of a Mutated Crawfish. It hardly glows. Boil it with corn and a potato, eating it raw can make you sick."
+Boiled Crawfish,Boiled Crawfish
+Boiled CrawfishDesc,"A proper crawfish boil with corn and potatoes. Suck the head, pinch the tail."
+Raw Gator Meat,Raw Gator Meat
+Raw Gator MeatDesc,"A thick cut of alligator tail. Fry it with corn meal and animal fat, eating it raw can make you sick."
+Fried Gator,Fried Gator
+Fried GatorDesc,"Crispy gator bites, straight from the Swamps. Tastes like chicken that fought back."
+challengeHarvestRawGatorMeat,See You Later
+challengeHarvestRawGatorMeatShort,Harvest 60 Raw Gator Meat.
+challengeHarvestRawGatorMeatDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 60 [DECEA3]Raw Gator Meat[-] from Swamp Alligators in the Swamps.
+challengeHarvestRawCrawfishMeat,In a Pinch
+challengeHarvestRawCrawfishMeatShort,Harvest 40 Raw Crawfish Meat.
+challengeHarvestRawCrawfishMeatDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 40 [DECEA3]Raw Crawfish Meat[-] from Mutated Crawfish in the Swamps.
+challengeGroupSwamps,The Swamps
+challengeRewardSwampsReward,Swamp Survivor Reward
+challengeEnterSwamps,Enter Swamps
+challengeEnterSwampsShort,Enter the Swamps.
+challengeEnterSwampsDesc,"The [DECEA3]Swamps[-] lie in the fog between mossy cypress trees and shallow ponds.\n\n[DECEA3]Swamp Alligators[-], [DECEA3]Mutated Crawfish[-] and a dozen kinds of [DECEA3]Snakes[-] live here, and they are all hungry.\n\nEnter the [DECEA3]Swamps[-]. Watch where you step."
+xuiChallengeSwamps,MrCaveman's Swamps
+challengeGroupSnakesVenom,Pick Your Poison
+challengeGroupSnakes,All Bite No Venom
+challengeRewardSnakesReward,Snake Charmer Reward
+challengeKillSwampCoralSnake,Red Touches Yellow
+challengeKillSwampCoralSnakeShort,Kill 3 Coral Snakes.
+challengeKillSwampCoralSnakeDesc,"Tiny, bright and full of venom. If it bites, you will know.\n\nKill 3 [DECEA3]Coral Snakes[-] in the Swamps."
+challengeKillSwampEmberSnake,Put Out the Ember
+challengeKillSwampEmberSnakeShort,Kill 3 Hooded Ember Snakes.
+challengeKillSwampEmberSnakeDesc,"Black head, white collar, and a body like glowing coals. Venomous too.\n\nKill 3 [DECEA3]Hooded Ember Snakes[-] in the Swamps."
+challengeKillSwampEmeraldViper,Green with Envy
+challengeKillSwampEmeraldViperShort,Kill 3 Emerald Tree Vipers.
+challengeKillSwampEmeraldViperDesc,"It looks just like the leaves, until the leaves bite you.\n\nKill 3 [DECEA3]Emerald Tree Vipers[-] in the Swamps."
+challengeKillSwampAshViper,Ashes to Ashes
+challengeKillSwampAshViperShort,Kill 3 Ash Vipers.
+challengeKillSwampAshViperDesc,"Grey, thick and mean. Its bite bleeds as badly as it burns.\n\nKill 3 [DECEA3]Ash Vipers[-] in the Swamps."
+challengeKillSwampBogViper,Bogged Down
+challengeKillSwampBogViperShort,Kill 3 Bog Vipers.
+challengeKillSwampBogViperDesc,"The muddy green one that you step on. Bring something for the venom.\n\nKill 3 [DECEA3]Bog Vipers[-] in the Swamps."
+challengeKillSwampGhostSnake,Ghosted
+challengeKillSwampGhostSnakeShort,Kill 2 Ghost Snakes.
+challengeKillSwampGhostSnakeDesc,"Pale as the fog and faster than it looks.\n\nKill 2 [DECEA3]Ghost Snakes[-] in the Swamps."
+challengeKillSwampGoldenViper,Golden Opportunity
+challengeKillSwampGoldenViperShort,Kill 1 Golden Viper.
+challengeKillSwampGoldenViperDesc,"The rarest snake of the Swamps. It carries more venom than any other.\n\nKill 1 [DECEA3]Golden Viper[-] in the Swamps."
+challengeKillSwampSandRacer,Off to the Races
+challengeKillSwampSandRacerShort,Kill 3 Sand Racers.
+challengeKillSwampSandRacerDesc,"The fastest snake of the Swamps. You will not outrun it, so stand and fight.\n\nKill 3 [DECEA3]Sand Racers[-] in the Swamps."
+challengeKillSwampRibbonSnake,Cut the Ribbon
+challengeKillSwampRibbonSnakeShort,Kill 3 Redstripe Ribbon Snakes.
+challengeKillSwampRibbonSnakeDesc,"Small and weak, but it never comes at a good time.\n\nKill 3 [DECEA3]Redstripe Ribbon Snakes[-] in the Swamps."
+challengeKillSwampRatSnake,Smell a Rat
+challengeKillSwampRatSnakeShort,Kill 3 Copperstripe Rat Snakes.
+challengeKillSwampRatSnakeDesc,"No venom, only teeth and a bad temper.\n\nKill 3 [DECEA3]Copperstripe Rat Snakes[-] in the Swamps."
+challengeKillSwampReticulatedPython,Give It a Squeeze
+challengeKillSwampReticulatedPythonShort,Kill 2 Reticulated Pythons.
+challengeKillSwampReticulatedPythonDesc,"Big, thick and slow. Do not let it get close.\n\nKill 2 [DECEA3]Reticulated Pythons[-] in the Swamps."
+challengeKillSwampBonePython,Bone to Pick
+challengeKillSwampBonePythonShort,Kill 1 Bone Python.
+challengeKillSwampBonePythonDesc,"A white giant with 650 health. The biggest snake you will ever meet, and maybe the last.\n\nKill 1 [DECEA3]Bone Python[-] in the Swamps."
+Raw Bison Meat,Raw Bison Meat
+Raw Bison MeatDesc,"A dark red rib cut from a Plains bison. Grill it or make a burger, eating it raw can make you sick."
+Grilled Bison Steak,Grilled Bison Steak
+Grilled Bison SteakDesc,"A thick rib steak, seared in its own fat. Lean, rich and well worth the bruises."
+Bison Burger,Bison Burger
+Bison BurgerDesc,"Bison patty, melted cheese, lettuce and tomato on a toasted bun. The taste of the open range."
+challengeGroupPlains,The Plains
+challengeRewardPlainsReward,Plains Hunter Reward
+challengeEnterPlains,Home on the Range
+challengeEnterPlainsShort,Enter the Plains.
+challengeEnterPlainsDesc,"The [DECEA3]Plains[-] are wide open, with dry grass as far as you can see.\n\nHerds of [DECEA3]Bison[-] graze here. Leave them alone and they leave you alone.\n\nEnter the [DECEA3]Plains[-]."
+challengeKillPlainsBison,Buffalo Bill
+challengeKillPlainsBisonShort,Kill 5 Bison.
+challengeKillPlainsBisonDesc,"Two thousand pounds of bad temper. Hurt one, and it comes straight at you with its horns down.\n\nKill 5 [DECEA3]Bison[-] in the Plains."
+challengeHarvestRawBisonMeat,Where's the Beef
+challengeHarvestRawBisonMeatShort,Harvest 90 Raw Bison Meat.
+challengeHarvestRawBisonMeatDesc,Grab your knife and get to work. Every good meal starts with a good harvest.\n\nHarvest 90 [DECEA3]Raw Bison Meat[-] from Bison in the Plains.
+Raw Elk Meat,Raw Elk Meat
+Raw Elk MeatDesc,"A deep red loin chop from a Plains elk. Cook it first, eating it raw can make you sick."
+Raw Pronghorn Meat,Raw Pronghorn Meat
+Raw Pronghorn MeatDesc,"Two lean little chops from the fastest animal on the Plains. Cook them first, eating them raw can make you sick."
+Raw Honey Badger Meat,Raw Honey Badger Meat
+Raw Honey Badger MeatDesc,"The leg of an animal that never backed down. Cook it first, eating it raw can make you sick."
+Raw Horse Meat,Raw Horse Meat
+Raw Horse MeatDesc,"A thick cut of horse. Cook it first, eating it raw can make you sick."
+Raw Infernal Dog Meat,Raw Infernal Dog Meat
+Raw Infernal Dog MeatDesc,"Black, burned and still glowing inside. Cook it properly, eating it raw can make you sick."
+Elk Stew,Elk Stew
+Elk StewDesc,"Chunks of elk with potato, mushrooms and onion in a thick gravy. Warms you right up."
+Pronghorn Taco,Pronghorn Taco
+Pronghorn TacoDesc,"Seared pronghorn with cheese, lettuce and tomato in a crunchy shell."
+Honey Glazed Badger,Honey Glazed Badger
+Honey Glazed BadgerDesc,"Slow roasted badger leg, covered in sticky honey."
+Horse Skewers,Horse Skewers
+Horse SkewersDesc,"Flame grilled horse meat with peppers and onion on a stick."
+Hellhound Hot Dog,Hellhound Hot Dog
+Hellhound Hot DogDesc,"A smoking hot sausage on a toasted bun with plenty of chili. It bites back."
+challengeGroupPlainsWild,The Wild Bunch
+challengeGroupWildKitchen,Wild Kitchen
+challengeRewardWildKitchenReward,Wild Kitchen Reward
+challengeKillInfernalDog,Bad Dog
+challengeKillInfernalDogShort,Kill 10 Infernal Dogs.
+challengeKillInfernalDogDesc,"They burn from the inside, and they hunt in packs. Look for them in the Burnt Forest and the Wasteland, or wait for the horde to find you.\n\nKill 10 [DECEA3]Infernal Dogs[-]."
+challengeHarvestRawInfernalDogMeat,Hot Off the Bone
+challengeHarvestRawInfernalDogMeatShort,Harvest 30 Raw Infernal Dog Meat.
+challengeHarvestRawInfernalDogMeatDesc,"Careful with that. It is still smoldering.\n\nHarvest 30 [DECEA3]Raw Infernal Dog Meat[-]."
+challengeKillPlainsElk,King of the Herd
+challengeKillPlainsElkShort,Kill 5 Elk.
+challengeKillPlainsElkDesc,"The biggest antlers on the Plains. One sound, and he is gone.\n\nKill 5 [DECEA3]Elk[-]."
+challengeHarvestRawElkMeat,Rack and Ruin
+challengeHarvestRawElkMeatShort,Harvest 60 Raw Elk Meat.
+challengeHarvestRawElkMeatDesc,"You will not find better game meat out here.\n\nHarvest 60 [DECEA3]Raw Elk Meat[-]."
+challengeKillPlainsPronghorn,Fastest Food
+challengeKillPlainsPronghornShort,Kill 5 Pronghorns.
+challengeKillPlainsPronghornDesc,"Nothing on the Plains runs faster. Do not try to chase one, shoot first.\n\nKill 5 [DECEA3]Pronghorns[-]."
+challengeHarvestRawPronghornMeat,Lean Cuisine
+challengeHarvestRawPronghornMeatShort,Harvest 40 Raw Pronghorn Meat.
+challengeHarvestRawPronghornMeatDesc,"All that running makes for very lean meat.\n\nHarvest 40 [DECEA3]Raw Pronghorn Meat[-]."
+challengeKillPlainsHoneyBadger,He Did Care
+challengeKillPlainsHoneyBadgerShort,Kill 5 Honey Badgers.
+challengeKillPlainsHoneyBadgerDesc,"Small, angry and scared of nothing. He will come to you.\n\nKill 5 [DECEA3]Honey Badgers[-]."
+challengeHarvestRawHoneyBadgerMeat,Sweet Revenge
+challengeHarvestRawHoneyBadgerMeatShort,Harvest 25 Raw Honey Badger Meat.
+challengeHarvestRawHoneyBadgerMeatDesc,"He had it coming.\n\nHarvest 25 [DECEA3]Raw Honey Badger Meat[-]."
+challengeKillPlainsHorse,Hold Your Horses
+challengeKillPlainsHorseShort,Kill 5 Wild Horses.
+challengeKillPlainsHorseDesc,"They run free on the Plains, in nine different colors. Any of them will do.\n\nKill 5 [DECEA3]Wild Horses[-]."
+challengeHarvestRawHorseMeat,Hungry as a Horse
+challengeHarvestRawHorseMeatShort,Harvest 60 Raw Horse Meat.
+challengeHarvestRawHorseMeatDesc,"It is the end of the world. Nobody is judging you.\n\nHarvest 60 [DECEA3]Raw Horse Meat[-]."
+challengeCookFriedGator,"Later, Gator"
+challengeCookFriedGatorShort,Cook 5 Fried Gator.
+challengeCookFriedGatorDesc,"Everything tastes better fried.\n\nCook 5 [DECEA3]Fried Gator[-] on a campfire or stove."
+challengeCookBoiledCrawfish,Crawfish Boil
+challengeCookBoiledCrawfishShort,Cook 5 Boiled Crawfish.
+challengeCookBoiledCrawfishDesc,"Throw them in the pot. Watch the claws.\n\nCook 5 [DECEA3]Boiled Crawfish[-] on a campfire or stove."
+challengeCookGrilledBisonSteak,Well Done
+challengeCookGrilledBisonSteakShort,Cook 5 Grilled Bison Steak.
+challengeCookGrilledBisonSteakDesc,"A big steak from a big animal.\n\nCook 5 [DECEA3]Grilled Bison Steak[-] on a campfire or stove."
+challengeCookBisonBurger,Where the Burgers Roam
+challengeCookBisonBurgerShort,Cook 5 Bison Burger.
+challengeCookBisonBurgerDesc,"You need a bun, cheese, lettuce and tomato to do it right.\n\nCook 5 [DECEA3]Bison Burger[-] on a campfire or stove."
+challengeCookElkStew,Stew Kids on the Block
+challengeCookElkStewShort,Cook 5 Elk Stew.
+challengeCookElkStewDesc,"Potato, mushrooms, onion and a slow fire.\n\nCook 5 [DECEA3]Elk Stew[-] on a campfire or stove."
+challengeCookPronghornTaco,Fast Food
+challengeCookPronghornTacoShort,Cook 5 Pronghorn Taco.
+challengeCookPronghornTacoDesc,"The fastest taco in the West.\n\nCook 5 [DECEA3]Pronghorn Taco[-] on a campfire or stove."
+challengeCookHoneyGlazedBadger,"Honey, I Cooked the Badger"
+challengeCookHoneyGlazedBadgerShort,Cook 5 Honey Glazed Badger.
+challengeCookHoneyGlazedBadgerDesc,"He loved honey. It is what he would have wanted.\n\nCook 5 [DECEA3]Honey Glazed Badger[-] on a campfire or stove."
+challengeCookHorseSkewers,Stick to It
+challengeCookHorseSkewersShort,Cook 5 Horse Skewers.
+challengeCookHorseSkewersDesc,"Horse meat, peppers and onion on a stick.\n\nCook 5 [DECEA3]Horse Skewers[-] on a campfire or stove."
+challengeCookHellhoundHotDog,Hot Diggity Dog
+challengeCookHellhoundHotDogShort,Cook 5 Hellhound Hot Dog.
+challengeCookHellhoundHotDogDesc,"A real hot dog. Very hot. Very dog.\n\nCook 5 [DECEA3]Hellhound Hot Dog[-] on a campfire or stove."
+foodCropBellPepper,Bell Pepper
+foodChoppedBellPepper,Chopped Bell Pepper
+foodCropCabbage,Cabbage
+foodChoppedCabbage,Chopped Cabbage
+foodCropCantaloupe,Cantaloupe
+foodChoppedCantaloupe,Chopped Cantaloupe
+foodCropChiliPepper,Chili Pepper
+foodChoppedChiliPepper,Chopped Chili Pepper
+foodCropEggplant,Eggplant
+foodChoppedEggplant,Chopped Eggplant
+foodCropGarlic,Garlic
+foodChoppedGarlic,Chopped Garlic
+foodCropGrapes,Grapes
+foodCropLeek,Leek
+foodCropOnion,Onion
+foodChoppedOnion,Chopped Onion
+foodCropStrawberry,Strawberry
+foodChoppedStrawberry,Chopped Strawberry
+foodCropTomato,Tomato
+foodChoppedTomato,Chopped Tomato
+foodCropWheat,Wheat
+foodHoneycomb,Honeycomb
+drugCocaine,Cocaine
+foodGroundBeef,Ground Beef
+foodGroundPork,Ground Pork
+foodGroundDeer,Ground Venison
+foodRawHamburger,Raw Hamburger Patty
+foodHumanFlesh,Human Flesh
+foodSnail,Snail
+drinkGrapeJuiceSmoothie,Grape Juice Smoothie
+drinkStrawberryJuiceSmoothie,Strawberry Juice Smoothie
+foodstuffedbellpepper,Stuffed Bell Pepper
+foodCookedHamburger,Cooked Hamburger Patty
+foodHamburger,Hamburger
+foodFrenchFryes,French Fries
+rawHotdogLink,Raw Hotdog Link
+HotdogLink,Hotdog Link
+rawSausage,Raw Sausage
+foodNoodles,Noodles
+foodCookedPorkSteak,Pork Steak
+foodCookedPorkSteakMeal,Pork Steak Dinner
+foodCookedHamShank,Ham Shank
+foodCookedChickenBreast,Chicken Breast
+foodCookedChickenBreastMeal,Chicken Breast Dinner
+foodCookedDeerChili,Deer Chili
+foodCookedDeerChiliwithMegaCrush,Deer Chili with Mega Crush
+foodPickledBoarsFeet,Pickled Boar's Feet
+foodCookedChitlins,Chitlins
+foodCookedChitlinsMeal,Chitlins Dinner
+dough,Dough
+SliceOfBread,Slice of Bread
+VinegarDesc,"Sour, but it keeps food from going bad. Needed for pickling."
+HotdogLinkDesc,"All it needs is a bun."
+rawSausageDesc,"Ground pork in a natural casing. Cook it first."
+foodFrenchFryesDesc,"Hot, salty and crispy."
+foodHamburgerDesc,"A proper burger with cheese, tomato and onion."
+foodBurgerFrenchFryesDesc,"A burger with a box of fries. Just like the old days."
+Smoked BrisketDesc,"Smoked low and slow over coal."
+Pulled PorkDesc,"So tender it falls apart. Great on a bun."
+MeatballDesc,"Goes great in a sub."
+MeatloafDesc,"Just like Mom used to make."
+BBQ RibsDesc,"Sticky, sweet and a little spicy."
+Roast Chicken BreastDesc,"Slow roasted until the skin is golden."
+Roast Rabbit LegDesc,"Small, but very tasty."
+OmeletDesc,"Eggs, cheese and bell pepper."
+LasagnaDesc,"Layers of noodles, meat, cheese and tomato."
+Plain PizzaDesc,"Cheese and tomato. A classic."
+Pepperoni PizzaDesc,"Covered in pepperoni."
+Bacon PizzaDesc,"Because everything is better with bacon."
+CalzoneDesc,"A pizza folded in half, so nothing falls out."
+Sliced Chicken SandwichDesc,"Sliced chicken, lettuce and tomato."
+Sliced Angus SandwichDesc,"Sliced angus beef, lettuce and tomato."
+Sliced Ham SandwichDesc,"Sliced ham, lettuce and tomato."
+Fried Chicken SandwichDesc,"Crispy chicken tenders on fresh bread."
+BLT SandwichDesc,"Bacon, lettuce and tomato."
+All In One SandwichDesc,"Ham, chicken, angus and cheese. Why choose?"
+Pulled Pork SandwichDesc,"A pile of pulled pork on a toasted bun."
+Meatball SubDesc,"Meatballs and melted cheese in a baguette."
+swampCattail1,Cattails
+swampCattail2,Broadleaf Cattails
+swampCattail3,Tall Cattails
+animalWildPanda,Panda
+animalWildPandaKind,Kind Panda
+animalWildPandaKiller,Killer Panda
+animalWildFennecFox,Fennec Fox
+animalWildBlackMamba,Black Mamba
+Raw Panda Meat,Raw Panda Meat
+Raw Panda MeatDesc,"A thick, fatty steak from a panda. Cook it first, eating it raw can make you sick."
+Raw Fennec Fox Meat,Raw Fennec Fox Meat
+Raw Fennec Fox MeatDesc,"Two tiny chops from a desert fox. Cook them first, eating them raw can make you sick."
+Panda Stir Fry,Panda Stir Fry
+Panda Stir FryDesc,"Tender panda with peppers and cabbage in a savory sauce."
+Fennec Fajitas,Fennec Fajitas
+Fennec FajitasDesc,"Seared desert fox with chili and onion in a warm shell."
+challengeKillWildPanda,Kung Food
+challengeKillWildPandaShort,Kill 5 Pandas.
+challengeKillWildPandaDesc,"They look cuddly, sitting there with their bamboo in the Pine Forest. They are still bears.\nLeave the brown ones alone, they fight zombies. The bloody ones with red eyes come at night.\n\nKill 5 [DECEA3]Pandas[-] of any kind."
+challengeHarvestRawPandaMeat,"Black, White and Red"
+challengeHarvestRawPandaMeatShort,Harvest 50 Raw Panda Meat.
+challengeHarvestRawPandaMeatDesc,"Not something to brag about.\n\nHarvest 50 [DECEA3]Raw Panda Meat[-]."
+challengeKillWildFennecFox,What Does the Fox Say?
+challengeKillWildFennecFoxShort,Kill 5 Fennec Foxes.
+challengeKillWildFennecFoxDesc,"All ears, and gone before you can blink. Look for them in the Desert.\n\nKill 5 [DECEA3]Fennec Foxes[-]."
+challengeHarvestRawFennecFoxMeat,Slim Pickings
+challengeHarvestRawFennecFoxMeatShort,Harvest 15 Raw Fennec Fox Meat.
+challengeHarvestRawFennecFoxMeatDesc,"There is more ear than meat on them.\n\nHarvest 15 [DECEA3]Raw Fennec Fox Meat[-]."
+challengeKillWildBlackMamba,Kiss of Death
+challengeKillWildBlackMambaShort,Kill 3 Black Mambas.
+challengeKillWildBlackMambaDesc,"The fastest snake there is, in the Desert and on the Plains. When it stands up and opens its mouth it is already too late.\n\nBring antivenom.\n\nKill 3 [DECEA3]Black Mambas[-]."
+challengeCookFennecFajitas,Outfoxed
+challengeCookFennecFajitasShort,Cook 5 Fennec Fajitas.
+challengeCookFennecFajitasDesc,"A little fox goes a long way with enough chili.\n\nCook 5 [DECEA3]Fennec Fajitas[-] on a campfire or stove."
+challengeCookPandaStirFry,Pandamonium
+challengeCookPandaStirFryShort,Cook 5 Panda Stir Fry.
+challengeCookPandaStirFryDesc,"Meat, peppers and cabbage in a hot pan. No bamboo, he ate it all.\n\nCook 5 [DECEA3]Panda Stir Fry[-] on a campfire or stove."
+perkWaterBreathingName,Water Breathing
+perkWaterBreathingDesc,"Stay underwater longer with every rank, until you do not need air at all.\nStacks with Strong Swimmer and the Swimming action skill."
+perkWaterBreathingRank1Desc,Deep Breath
+perkWaterBreathingRank1LongDesc,Hold your breath 30 seconds longer.
+perkWaterBreathingRank2Desc,Iron Lungs
+perkWaterBreathingRank2LongDesc,Hold your breath 1 minute longer.
+perkWaterBreathingRank3Desc,Pearl Diver
+perkWaterBreathingRank3LongDesc,Hold your breath 2 minutes longer.
+perkWaterBreathingRank4Desc,Half Fish
+perkWaterBreathingRank4LongDesc,Hold your breath 4 minutes longer.
+perkWaterBreathingRank5Desc,Gills
+perkWaterBreathingRank5LongDesc,You breathe underwater. You can no longer drown.

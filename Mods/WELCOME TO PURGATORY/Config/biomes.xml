@@ -25,4 +25,616 @@
 		<decoration type="block" blockname="plantedAleuriaAurantia3Harvest" prob="0.001" rotatemax="7"/>
 	</append>
 
+
+	<!-- *** THE SWAMPS -->
+	<!-- Skulls shown in game = (difficulty - 1) / 2, so 6 is two and a half skulls. The wasteland is 5, two skulls -->
+	<!-- The map colour is also set in SwampsBiome.dll, which puts the biome into random worlds. Don't change it here alone -->
+	<append xpath="/worldgeneration/biomes">
+		<biomemap id="04" name="swamps"/>
+		<biome name="swamps" biomemapcolor="#4FA82D"
+			lootstage_modifier="2.5" lootstage_bonus="25"
+			gamestage_modifier="6" gamestage_bonus="60"
+			difficulty="6">
+
+		<spectrum name="pine_forest"/>
+
+		<!-- Always foggy. The game cubes the Fog number, so below about 20 it can hardly be seen and 45 is very thick -->
+		<weather name="default" prob="45" duration="5">
+			<Temperature range="78,90"/>
+			<CloudThickness range="40,80"/>
+			<Precipitation range="0,0"/>
+			<Fog range="28,34"/>
+			<Wind range="1,8"/>
+		</weather>
+		<weather name="fog" prob="25" duration="3">
+			<Temperature range="70,78"/>
+			<CloudThickness range="50,80"/>
+			<Precipitation range="0,0"/>
+			<Fog range="38,44"/>
+			<Wind range="1,4"/>
+			<spectrum name="Foggy"/>
+		</weather>
+		<weather name="rainlight" prob="18">
+			<Temperature range="74,84"/>
+			<CloudThickness range="75,90"/>
+			<Precipitation range="40,50"/>
+			<Fog range="28,33"/>
+			<Wind range="5,15"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="rainheavy" prob="12">
+			<Temperature range="72,80"/>
+			<CloudThickness range="90,98"/>
+			<Precipitation range="75,85"/>
+			<Fog range="30,35"/>
+			<Wind range="15,30"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="stormbuild" prob="0" duration=".59">
+			<Temperature range="72,78"/>
+			<CloudThickness range="98,100"/>
+			<Precipitation range="40,40"/>
+			<Fog range="32,32"/>
+			<Wind range="30,30"/>
+			<spectrum name="Stormy"/>
+		</weather>
+		<weather name="storm" prob="0" duration="1.3" delay="26,34">
+			<Temperature range="70,76"/>
+			<CloudThickness range="98,100"/>
+			<Precipitation range="92,98"/>
+			<Fog range="35,35"/>
+			<Wind range="45,45"/>
+			<spectrum name="Stormy"/>
+		</weather>
+		<weather name="bloodMoon" prob="0">
+			<Temperature range="76,82"/>
+			<CloudThickness range="50,50"/>
+			<Precipitation range="0,0"/>
+			<Fog range="24,24"/>
+			<Wind range="15,20"/>
+		</weather>
+		<weather name="twitch_fog" buff="twitch_fog" prob="0">
+			<Temperature range="72,80"/>
+			<CloudThickness range="35,70"/>
+			<Precipitation range="0,0"/>
+			<Fog range="35,45"/>
+			<Wind range="2,5"/>
+		</weather>
+		<weather name="twitch_rain" buff="twitch_rain" prob="0">
+			<Temperature range="74,82"/>
+			<CloudThickness range="75,90"/>
+			<Precipitation range="30,80"/>
+			<Fog range="28,33"/>
+			<Wind range="10,25"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="twitch_snow" buff="twitch_snow" prob="0">
+			<Temperature range="26,32"/>
+			<CloudThickness range="55,75"/>
+			<Precipitation range="30,60"/>
+			<Fog range="1,5"/>
+			<Wind range="18,25"/>
+			<spectrum name="Snowy"/>
+		</weather>
+		<weather name="twitch_storm" buff="twitch_storm" prob="0">
+			<Temperature range="74,82"/>
+			<CloudThickness range="90,100"/>
+			<Precipitation range="90,100"/>
+			<Fog range="30,35"/>
+			<Wind range="35,50"/>
+			<spectrum name="Stormy"/>
+		</weather>
+
+		<!-- Swamps: Coal -->
+		<subbiome noise=".03, 0, .21" noiseoffset="1000, 111">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreCoal" prob=".7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_coal_vein" prob=".007" checkresource="-7" onslopes="true" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".01" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0042" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0078" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.014" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.026" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: Potassium Nitrate -->
+		<subbiome noise=".031, 0, .22" noiseoffset="2000, 222">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOrePotassiumNitrate" prob=".7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_nitrate_vein" prob=".007" checkresource="-7" onslopes="true" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".01" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0042" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0078" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.014" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.026" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: Iron -->
+		<subbiome noise=".032, 0, .23" noiseoffset="3000, 333">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreIron" prob=".7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_iron_vein" prob=".007" checkresource="-7" onslopes="true" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".01" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0042" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0078" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.014" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.026" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: Lead -->
+		<subbiome noise=".033, 0, .2" noiseoffset="5000, 555">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreLead" prob=".7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_lead_vein" prob=".007" checkresource="-7" onslopes="true" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".01" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0042" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0078" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.014" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.026" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: Bare mud with dead trees -->
+		<subbiome noise=".028, 0, .28">
+			<layers>
+				<layer depth="1" blockname="terrDirt,terrDirt,terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood3" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".015" rotatemax="7"/>
+				<decoration type="block" blockname="plantedLactariusIndigo3Harvest" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0105" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0195" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.0105" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.0195" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: Dense old trees -->
+		<subbiome noise=".016, 0, .42" noiseoffset="4000, 444">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".015" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".03" rotatemax="7"/>
+				<decoration type="block" blockname="plantedShroom3Harvest" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.0105" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.0195" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.042" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.078" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Swamps: everywhere else -->
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="4" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".001"/>
+				<decoration type="block" blockname="treeStump" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="plantedMushroom3Harvest" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="driftwood2" prob=".001" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".004" rotatemax="7"/>
+				<decoration type="block" blockname="treeDeadPineLeaf" prob=".01" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrub" prob=".006" rotatemax="7"/>
+				<decoration type="block" blockname="treeTallGrassDiagonal" prob=".45"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".15"/>
+				<decoration type="block" blockname="treeShortGrass" prob=".3"/>
+				<decoration type="block" blockname="swampMossRock" prob=".0012" rotatemax="3"/>
+				<decoration type="block" blockname="treeSwampWeeping" prob="0.00525" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampWeepingLarge" prob="0.00975" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypress" prob="0.0175" rotatemax="7"/>
+				<decoration type="block" blockname="treeSwampCypressLarge" prob="0.0325" rotatemax="7"/>
+			</decorations>
+		</biome>
+	</append>
+
+	<!-- *** THE PLAINS, after the Plains of Alpha 16: open dry grassland with a few trees and cactuses, wild crops, groups of
+	     trees, and lead, coal, nitrate and iron below. Chances are those of Alpha 16 where the game still has the same thing.
+	     Same difficulty as the burnt forest: half a skull -->
+	<append xpath="/worldgeneration/biomes">
+		<biomemap id="02" name="plains"/>
+		<biome name="plains" biomemapcolor="#78E43C"
+			lootstage_modifier="0.5" lootstage_bonus="5"
+			gamestage_modifier="0.5" gamestage_bonus="10"
+			difficulty="2">
+
+		<spectrum name="pine_forest"/>
+
+		<weather name="default" duration="5" prob="67">
+			<Temperature range="58,74"/>
+			<CloudThickness range="0,0" prob="20"/>
+			<CloudThickness range="10,70" prob="50"/>
+			<CloudThickness range="90,100" prob="30"/>
+			<Precipitation range="0,0"/>
+			<Fog range="0,2"/>
+			<Wind range="10,20"/>
+		</weather>
+		<weather name="windy" prob="9">
+			<Temperature range="56,70"/>
+			<CloudThickness range="0,0" prob="30"/>
+			<CloudThickness range="10,70" prob="70"/>
+			<Precipitation range="0,0"/>
+			<Fog range="0,2"/>
+			<Wind range="35,60"/>
+		</weather>
+		<weather name="fog" prob="9">
+			<Temperature range="52,62"/>
+			<CloudThickness range="35,70"/>
+			<Precipitation range="0,0"/>
+			<Fog range="18,28"/>
+			<Wind range="1,6"/>
+		</weather>
+		<weather name="rainlight" prob="9">
+			<Temperature range="56,68"/>
+			<CloudThickness range="70,90"/>
+			<Precipitation range="40,55"/>
+			<Fog range="1,4"/>
+			<Wind range="10,20"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="rainheavy" prob="6">
+			<Temperature range="54,66"/>
+			<CloudThickness range="90,98"/>
+			<Precipitation range="75,90"/>
+			<Fog range="3,7"/>
+			<Wind range="20,40"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="stormbuild" duration=".2" prob="0">
+			<Temperature range="54,62"/>
+			<CloudThickness range="98,100"/>
+			<Precipitation range="40,40"/>
+			<Fog range="5,5"/>
+			<Wind range="25,25"/>
+			<spectrum name="Stormy"/>
+		</weather>
+		<weather name="storm" duration="1.1" delay="26,36" prob="0">
+			<Temperature range="52,60"/>
+			<CloudThickness range="98,100"/>
+			<Precipitation range="90,95"/>
+			<Fog range="12,12"/>
+			<Wind range="45,45"/>
+			<spectrum name="Stormy"/>
+		</weather>
+		<weather name="bloodMoon" prob="0">
+			<Temperature range="58,66"/>
+			<CloudThickness range="50,50"/>
+			<Precipitation range="0,0"/>
+			<Fog range="7,7"/>
+			<Wind range="15,20"/>
+		</weather>
+		<weather name="twitch_fog" buff="twitch_fog" prob="0">
+			<Temperature range="58,68"/>
+			<CloudThickness range="35,70"/>
+			<Precipitation range="0,0"/>
+			<Fog range="35,45"/>
+			<Wind range="2,5"/>
+		</weather>
+		<weather name="twitch_rain" buff="twitch_rain" prob="0">
+			<Temperature range="58,68"/>
+			<CloudThickness range="70,90"/>
+			<Precipitation range="30,80"/>
+			<Fog range="1,3"/>
+			<Wind range="10,25"/>
+			<spectrum name="Rainy"/>
+		</weather>
+		<weather name="twitch_snow" buff="twitch_snow" prob="0">
+			<Temperature range="26,32"/>
+			<CloudThickness range="55,75"/>
+			<Precipitation range="30,60"/>
+			<Fog range="1,5"/>
+			<Wind range="18,25"/>
+			<spectrum name="Snowy"/>
+		</weather>
+		<weather name="twitch_storm" buff="twitch_storm" prob="0">
+			<Temperature range="56,66"/>
+			<CloudThickness range="90,100"/>
+			<Precipitation range="90,100"/>
+			<Fog range="2,8"/>
+			<Wind range="35,40"/>
+			<spectrum name="Stormy"/>
+		</weather>
+
+		<!-- Plains: clustered trees in deep grass -->
+		<subbiome noise=".02, 0, .25">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="treePlainsTree2" prob=".009" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".025" rotatemax="7"/>
+				<decoration type="block" blockname="resourceRock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".007"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".6"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".5"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: wild crops in thick grass, with extra dirt (clay) below -->
+		<subbiome noise=".0095, 0, .2" noiseoffset="4000, 444">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="7" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="treeDesertShrub" prob=".1" rotatemax="7"/>
+				<decoration type="block" blockname="plantedGoldenrod3Harvest" prob=".02" rotatemax="7"/>
+				<decoration type="block" blockname="plantedCotton3Harvest" prob=".03" rotatemax="7"/>
+				<decoration type="block" blockname="plantedCorn3Harvest" prob=".009" rotatemax="7"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".35"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".25"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: lead -->
+		<subbiome noise=".03, 0, .22" noiseoffset="1000, 111">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="1" blockname="terrStone">
+					<resource blockname="terrGravel" prob="0.75" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreLead" prob="0.7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_lead_vein" checkresource="-7" onslopes="true" prob=".007" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock01" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="rock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".0009"/>
+				<decoration type="block" blockname="treePlainsTree2" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".005" rotatemax="7"/>
+				<decoration type="block" blockname="treeDesertShrub" prob=".007" rotatemax="7"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".18"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".12"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: coal -->
+		<subbiome noise=".031, 0, .22" noiseoffset="2000, 222">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="1" blockname="terrStone">
+					<resource blockname="terrGravel" prob="0.75" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreCoal" prob="0.7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_coal_vein" checkresource="-7" onslopes="true" prob=".007" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock01" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="rock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".0009"/>
+				<decoration type="block" blockname="treePlainsTree2" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".005" rotatemax="7"/>
+				<decoration type="block" blockname="treeDesertShrub" prob=".007" rotatemax="7"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".18"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".12"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: potassium nitrate -->
+		<subbiome noise=".032, 0, .22" noiseoffset="3000, 333">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="1" blockname="terrStone">
+					<resource blockname="terrGravel" prob="0.75" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOrePotassiumNitrate" prob="0.7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_nitrate_vein" checkresource="-7" onslopes="true" prob=".007" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock01" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="rock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".0009"/>
+				<decoration type="block" blockname="treePlainsTree2" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".005" rotatemax="7"/>
+				<decoration type="block" blockname="treeDesertShrub" prob=".007" rotatemax="7"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".18"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".12"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: iron -->
+		<subbiome noise=".033, 0, .22" noiseoffset="5000, 555">
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="1" blockname="terrStone">
+					<resource blockname="terrGravel" prob="0.75" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOreIron" prob="0.7" rwgGenerationType="all"/>
+					<resource blockname="terrGravel" prob="1" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="prefab" name="deco_iron_vein" checkresource="-7" onslopes="true" prob=".007" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock01" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="rock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".0009"/>
+				<decoration type="block" blockname="treePlainsTree2" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".005" rotatemax="7"/>
+				<decoration type="block" blockname="treeDesertShrub" prob=".007" rotatemax="7"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".18"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".12"/>
+			</decorations>
+		</subbiome>
+
+		<!-- Plains: everywhere else -->
+			<layers>
+				<layer depth="1" blockname="terrForestGround"/>
+				<layer depth="5" blockname="terrDirt"/>
+				<layer depth="*" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="cntForestRandomLootHelper" prob=".00025"/>
+				<decoration type="block" blockname="treeBurntMaple01" prob=".00025" rotatemax="7"/>
+				<decoration type="block" blockname="treeBurntMaple02" prob=".00025" rotatemax="7"/>
+				<decoration type="block" blockname="treeBurntMaple03" prob=".00025" rotatemax="7"/>
+				<decoration type="block" blockname="treePlainsTree2" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="plantShrubDead" prob=".0005" rotatemax="7"/>
+				<decoration type="block" blockname="resourceRock01" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="resourceRock02" prob=".0004" rotatemax="3"/>
+				<decoration type="block" blockname="cntBirdnest" prob=".0009"/>
+				<decoration type="block" blockname="rock01" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock02" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="rock04" prob=".001" rotatemax="3"/>
+				<decoration type="block" blockname="plantedGoldenrod3Harvest" prob=".002" rotatemax="7"/>
+				<decoration type="block" blockname="treeCactus04" prob=".0025" rotatemax="3"/>
+				<decoration type="block" blockname="treeCactus05" prob=".0025" rotatemax="3"/>
+				<decoration type="block" blockname="treeCactus06" prob=".0025" rotatemax="3"/>
+				<decoration type="block" blockname="treePlainsTree" prob=".005" rotatemax="7"/>
+				<decoration type="block" blockname="treeDesertShrub" prob=".007" rotatemax="7"/>
+				<decoration type="block" blockname="treeGreenBrownGrassDiagonal" prob=".18"/>
+				<decoration type="block" blockname="treeBrownGrassDiagonal" prob=".12"/>
+			</decorations>
+		</biome>
+	</append>
+
 </configs> 
